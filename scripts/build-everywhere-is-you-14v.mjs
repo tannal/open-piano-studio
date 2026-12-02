@@ -24,7 +24,7 @@ const {
 const { buildSongObservabilityReport, formatReportAsMarkdown } = global.PianoStudio.linter;
 const { parseMidiBinary, extractHighFidelityBars } = global.PianoStudio.midiParserSota;
 
-const MIDI_PATH = '/home/a17/.gemini/antigravity-cli/brain/b81339cb-fb5d-416a-abfc-c9b492af51cf/.user_uploaded/media_1796200753981_39d84f3e.mid';
+const MIDI_PATH = '/home/a17/.gemini/antigravity-cli/brain/b81339cb-fb5d-416a-abfc-c9b492af51cf/.user_uploaded/media_1796202998328_e7ea2af2.mid';
 const OUT_SONG = path.join(ROOT, 'songs/everywhere-is-you-14v.js');
 
 const noteMidi = (n) => { const p = parseNote(n); return p ? p.midi : null; };
