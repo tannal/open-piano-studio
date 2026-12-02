@@ -43,6 +43,7 @@
       this._bindSplitters();
       this._bindSearch();
       this._bindQuickControls();
+      this._bindMobileShell();
       this._bindSettingsModal();
       this._bindCommentsComposer();
       this.switchTab(this.prefs.activeTab || 'stage', false);
@@ -63,6 +64,8 @@
     _applyUiTheme() {
       const theme = this.prefs.uiTheme === 'light' ? 'light' : 'dark';
       document.body.setAttribute('data-ui-theme', theme);
+      const themeMeta = document.querySelector('meta[name="theme-color"]');
+      if (themeMeta) themeMeta.setAttribute('content', theme === 'light' ? '#ffffff' : '#131314');
       const btn = document.getElementById('uiThemeToggleBtn');
       if (btn) {
         btn.title = theme === 'dark' ? 'Switch to Light Mode (ChatGPT/Zed style)' : 'Switch to Dark Mode (Antigravity/Gemini style)';
@@ -254,6 +257,77 @@
           this.renderScoreEditor();
           window.print();
         });
+      }
+    }
+
+    _bindMobileShell() {
+      const backdrop = document.getElementById('mobileDrawerBackdrop');
+      const sidebarToggle = document.getElementById('sidebarToggleBtn');
+      const foldInside = document.getElementById('foldSidebarInsideBtn');
+      const mobileTitleBtn = document.getElementById('mobileSongTitleBtn');
+      const sidebarList = document.getElementById('songSidebarList');
+
+      const setDrawer = (open) => {
+        document.body.classList.toggle('mobile-drawer-open', !!open);
+        if (backdrop) backdrop.classList.toggle('hidden', !open);
+      };
+
+      const isMobile = () => window.innerWidth < 1280;
+
+      if (sidebarToggle) {
+        sidebarToggle.addEventListener('click', (e) => {
+          if (!isMobile()) return;
+          e.stopImmediatePropagation();
+          setDrawer(!document.body.classList.contains('mobile-drawer-open'));
+        }, true);
+      }
+      if (foldInside) {
+        foldInside.addEventListener('click', (e) => {
+          if (!isMobile()) return;
+          e.stopImmediatePropagation();
+          setDrawer(false);
+        }, true);
+      }
+      if (mobileTitleBtn) {
+        mobileTitleBtn.addEventListener('click', () => setDrawer(true));
+      }
+      if (backdrop) {
+        backdrop.addEventListener('click', () => setDrawer(false));
+      }
+      if (sidebarList) {
+        sidebarList.addEventListener('click', () => {
+          if (isMobile()) setTimeout(() => setDrawer(false), 60);
+        });
+      }
+
+      // ChatGPT-style mobile segmented switcher: Practice | Score | Chat
+      const setMobileView = (view) => {
+        const v = ['practice', 'score', 'chat'].includes(view) ? view : 'practice';
+        document.body.setAttribute('data-mobile-view', v);
+        document.querySelectorAll('[data-mobile-nav]').forEach(btn => {
+          btn.classList.toggle('is-active', btn.dataset.mobileNav === v);
+        });
+        if (v === 'practice') this.switchTab('stage', false);
+        else if (v === 'score') this.switchTab('score', false);
+      };
+
+      document.querySelectorAll('[data-mobile-nav]').forEach(btn => {
+        btn.addEventListener('click', () => setMobileView(btn.dataset.mobileNav));
+      });
+    }
+
+    _syncMobileHeader() {
+      if (!this.app || !this.app.song) return;
+      const titleEl = document.getElementById('mobileSongTitle');
+      const verEl = document.getElementById('mobileVersionPill');
+      const keyEl = document.getElementById('mobileKeyBarPill');
+      const turn = this.app.historyManager ? this.app.historyManager.getActiveTurn() : null;
+      if (titleEl) titleEl.textContent = this.app.song.title;
+      if (verEl) verEl.textContent = turn ? turn.id : 'v1';
+      if (keyEl) {
+        const tonic = (this.app.song.keySignature && this.app.song.keySignature.tonic) || 'C';
+        const disp = PianoStudio.theory.formatDisplayNote(tonic);
+        keyEl.textContent = this.app.state.showJianpu ? `1 = ${disp}` : `${disp} Maj`;
       }
     }
 
@@ -576,6 +650,7 @@
 
     onSongOrVersionChanged() {
       this._updateSplitterOrder();
+      this._syncMobileHeader();
       this.renderComments();
       if (this.prefs.activeTab === 'score') {
         this.renderScoreEditor();

@@ -382,6 +382,100 @@ body.workspace-modern #pianoKeyboard {
 }
 .ws-scroll::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
 
+/* =========================================================================
+   MOBILE-FIRST APP SHELL (ChatGPT Mobile Segmented Pill + Slide-Over Drawer)
+   ========================================================================= */
+.ws-segmented {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border-radius: 9999px;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+.ws-segmented-btn {
+  padding: 0.32rem 0.85rem;
+  border-radius: 9999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: background-color 140ms ease, color 140ms ease, box-shadow 140ms ease;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.ws-segmented-btn.is-active {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14);
+}
+
+@media (max-width: 1279px) {
+  body.workspace-modern {
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  /* Left Library becomes a true ChatGPT-style slide-over drawer */
+  #songSidebar {
+    position: fixed !important;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 45;
+    width: 82vw !important;
+    max-width: 310px !important;
+    height: 100dvh !important;
+    max-height: none !important;
+    transform: translateX(-105%);
+    transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: 8px 0 32px rgba(0, 0, 0, 0.28);
+  }
+  body.mobile-drawer-open #songSidebar {
+    display: flex !important;
+    transform: translateX(0);
+  }
+
+  /* Center Stage fills the viewport cleanly */
+  #studioStagePane {
+    width: 100% !important;
+    height: 100dvh !important;
+    overflow: hidden !important;
+  }
+
+  /* AI Chatbox becomes a full-screen mobile view when user taps "Chat" in top pill */
+  #historyPanel {
+    position: fixed !important;
+    top: 52px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 30;
+    width: 100% !important;
+    height: calc(100dvh - 52px) !important;
+    max-height: none !important;
+    border: none !important;
+    display: none !important;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  body[data-mobile-view="chat"] #historyPanel {
+    display: flex !important;
+  }
+
+  /* Sticky thumb-friendly bottom transport bar for mobile piano practice */
+  #mobileTransportFooter {
+    position: sticky;
+    bottom: 0;
+    z-index: 20;
+    padding-bottom: calc(0.65rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  /* Smooth touch-friendly piano keyboard */
+  #pianoKeyboard {
+    height: 132px;
+    touch-action: pan-x;
+  }
+}
+
 /* Print / PDF Sheet Music Mode (Clean black-on-white Grand Staff output) */
 @media print {
   #songSidebar,
