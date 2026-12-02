@@ -59,7 +59,7 @@
       } catch (e) {}
 
       this.turns = [...authoredTurns, ...savedUserTurns];
-      this.activeIdx = this.turns.length - 1;
+      this.activeIdx = 0; // Always default to v1 (Original MIDI)
       return this.getActiveTurn();
     }
 

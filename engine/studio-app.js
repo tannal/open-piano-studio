@@ -215,8 +215,8 @@
       this._rebuildSections();
       this._applySongMetaToDom();
       this._renderSongSidebar();
-      this._renderHistoryPanel();
-      this._renderStemMixer();
+      this._renderHistoryPanel({ scrollMode: 'top' });
+      this._renderStemMixer(true);
 
       const select = document.getElementById('songSwitcher');
       if (select) select.value = songId;
@@ -384,7 +384,7 @@
       this._applyHistoryTurn(turn);
     }
 
-    _renderHistoryPanel() {
+    _renderHistoryPanel({ scrollMode = 'preserve' } = {}) {
       const badge = document.getElementById('historyVersionBadge');
       const thread = document.getElementById('historyThread');
       const chatSongTitle = document.getElementById('chatSongTitle');
@@ -402,11 +402,17 @@
       }
       if (!thread) return;
 
+      const prevScrollTop = thread.scrollTop;
       thread.innerHTML = '';
+      let activeCardEl = null;
       turns.forEach((turn, idx) => {
         const isActive = idx === activeIdx;
         const wrap = document.createElement('div');
         wrap.className = 'flex flex-col gap-1.5';
+        if (isActive) {
+          wrap.dataset.activeTurn = 'true';
+          activeCardEl = wrap;
+        }
 
         const tagsHtml = (turn.tags || [])
           .map(t => `<span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-slate-800/90 text-slate-300 border border-slate-700/70">${t}</span>`)
@@ -480,8 +486,17 @@
         thread.appendChild(wrap);
       });
 
-      // Scroll chat to bottom smoothly
-      thread.scrollTop = thread.scrollHeight;
+      // Keep focus on clicked version instead of jumping to bottom!
+      if (scrollMode === 'bottom') {
+        thread.scrollTop = thread.scrollHeight;
+      } else if (scrollMode === 'top') {
+        thread.scrollTop = 0;
+      } else {
+        thread.scrollTop = prevScrollTop;
+        if (activeCardEl && typeof activeCardEl.scrollIntoView === 'function') {
+          activeCardEl.scrollIntoView({ block: 'nearest' });
+        }
+      }
     }
 
     openObservabilityModal(selectedIdx) {
@@ -938,7 +953,8 @@
       scheduleHand(bar.lh, true, playLH);
       scheduleHand(bar.rh, false, playRH);
 
-      // Simultaneously trigger independent non-piano instrument stems (Strings, Guitar, Bass, Drums)
+      // Simultaneously trigger independent non-piano instrument stems (native MIDI extras OR live chord-driven backing stems!)
+      const nativeStems = new Set(bar.extras ? Object.keys(bar.extras) : []);
       if (bar.extras) {
         Object.entries(bar.extras).forEach(([inst, events]) => {
           (events || []).forEach(ev => {
@@ -964,38 +980,88 @@
           });
         });
       }
+
+      // Real-time chord-driven backing band stems when toggled ON for instruments not in raw MIDI
+      const { parseChordSymbol, midiToNote, buildAccompanyPad } = PianoStudio.theory;
+      const preferSharps = !!(this.song.keySignature && this.song.keySignature.preferSharps);
+      const chordParts = String(bar.chord || 'C').split('|').map(s => s.trim()).filter(Boolean);
+      const activeCh = (chordParts.length >= 2 && this.state.beatIdx >= 4) ? chordParts[1] : (chordParts[0] || 'C');
+      const parsedCh = parseChordSymbol(activeCh);
+
+      if (!nativeStems.has('bass') && this.pianoEngine.stemEnabled.bass && parsedCh) {
+        // Electric Bass: root on beat 0 & 4, fifth on beat 2 & 6
+        if (this.state.beatIdx === 0 || this.state.beatIdx === 4) {
+          const bassNote = midiToNote(36 + parsedCh.bassSemi, preferSharps);
+          this.pianoEngine.playInstrumentNotes('bass', [bassNote], { velocity: baseVel * 0.88, durationSec: stepSec * 2.2 });
+        } else if (this.state.beatIdx === 2 || this.state.beatIdx === 6) {
+          const fifthNote = midiToNote(36 + ((parsedCh.rootSemi + 7) % 12), preferSharps);
+          this.pianoEngine.playInstrumentNotes('bass', [fifthNote], { velocity: baseVel * 0.65, durationSec: stepSec * 1.5 });
+        }
+      }
+
+      if (!nativeStems.has('guitar') && this.pianoEngine.stemEnabled.guitar && parsedCh) {
+        // Acoustic Guitar: crisp plucked chord strum on beats 0, 3, 4, 6
+        if (this.state.beatIdx === 0 || this.state.beatIdx === 3 || this.state.beatIdx === 4 || this.state.beatIdx === 6) {
+          const gNotes = buildAccompanyPad(activeCh, 67, { preferSharps, minMidi: 52, maxMidi: 71 });
+          this.pianoEngine.playInstrumentNotes('guitar', gNotes, { velocity: baseVel * (this.state.beatIdx % 4 === 0 ? 0.78 : 0.56), durationSec: stepSec * 2.0 });
+        }
+      }
+
+      if (!nativeStems.has('strings') && this.pianoEngine.stemEnabled.strings && parsedCh) {
+        // Lush Strings Ensemble pad on beat 0 (and beat 4 if sub-bar chord changes)
+        if (this.state.beatIdx === 0 || (chordParts.length >= 2 && this.state.beatIdx === 4)) {
+          const sNotes = buildAccompanyPad(activeCh, 74, { preferSharps, minMidi: 60, maxMidi: 79 });
+          this.pianoEngine.playInstrumentNotes('strings', sNotes, { velocity: baseVel * 0.52, durationSec: stepSec * (chordParts.length >= 2 ? 4.2 : 8.0) });
+        }
+      }
+
+      if (!nativeStems.has('drums') && this.pianoEngine.stemEnabled.drums) {
+        // Pop / Ballad Drum Groove: Kick on 0 & 3, Snare on 4, Hi-Hat on every 8th
+        const hits = [42]; // Closed Hi-Hat
+        if (this.state.beatIdx === 0 || this.state.beatIdx === 3) hits.push(36);
+        if (this.state.beatIdx === 4) hits.push(38);
+        this.pianoEngine.playDrumHits(hits, baseVel * 0.75);
+      }
     }
 
-    _renderStemMixer() {
+    _renderStemMixer(resetDefaults = false) {
       const barEl = document.getElementById('stemMixerBar');
       const pillsEl = document.getElementById('stemMixerPills');
       if (!barEl || !pillsEl || !this.song) return;
 
-      const found = new Set();
+      const nativeFound = new Set();
       (this.song.bars || []).forEach(b => {
-        if (b.extras) Object.keys(b.extras).forEach(k => found.add(k));
+        if (b.extras) Object.keys(b.extras).forEach(k => nativeFound.add(k));
       });
-      if (found.size === 0) {
-        barEl.classList.add('hidden');
-        return;
+
+      if (resetDefaults) {
+        // Native MIDI stems default ON; synthetic backing stems (Guitar, Bass, Drums) start OFF and can be toggled ON anytime!
+        this.pianoEngine.setStemEnabled('piano', true);
+        ['strings', 'guitar', 'bass', 'drums'].forEach(st => {
+          this.pianoEngine.setStemEnabled(st, nativeFound.has(st));
+        });
       }
 
       barEl.classList.remove('hidden');
       pillsEl.innerHTML = '';
-      const stems = ['piano', ...['strings', 'guitar', 'bass', 'drums'].filter(k => found.has(k))];
+      const stems = ['piano', 'strings', 'guitar', 'bass', 'drums'];
       const labels = { piano: 'Piano', strings: 'Strings', guitar: 'Guitar', bass: 'Bass', drums: 'Drums' };
 
       stems.forEach(stem => {
         const enabled = this.pianoEngine.stemEnabled[stem] !== false;
+        const isNative = stem === 'piano' || nativeFound.has(stem);
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = enabled
           ? 'ws-pill-active px-2.5 py-0.5 rounded-full text-[11px] font-semibold cursor-pointer transition'
-          : 'ws-elevated ws-text-muted px-2.5 py-0.5 rounded-full text-[11px] font-semibold line-through opacity-60 cursor-pointer transition';
-        btn.textContent = labels[stem] || stem;
+          : 'ws-elevated ws-text-muted px-2.5 py-0.5 rounded-full text-[11px] font-semibold opacity-70 hover:opacity-100 cursor-pointer transition';
+        btn.textContent = labels[stem] + (isNative && stem !== 'piano' ? ' · MIDI' : '');
+        btn.title = isNative
+          ? `Toggle native ${labels[stem]} track`
+          : `Toggle live chord-driven ${labels[stem]} backing stem`;
         btn.addEventListener('click', () => {
           this.pianoEngine.setStemEnabled(stem, !this.pianoEngine.stemEnabled[stem]);
-          this._renderStemMixer();
+          this._renderStemMixer(false);
         });
         pillsEl.appendChild(btn);
       });

@@ -98861,6 +98861,31019 @@
         "bpm": 124,
         "theme": "taipei-nocturne"
       }
+    },
+    {
+      "id": "v11",
+      "version": 11,
+      "timestamp": "11 · 练琴① 左手单音 + 右手单音",
+      "userPrompt": "零基础入门：左手单音根音 + 右手单音旋律",
+      "assistantSummary": "【零基础第 1 步】左手每小节只弹 1 个稳定根音长音，右手纯单音主旋律，先把双手的节拍和位置配合顺滑。",
+      "tags": [
+        "practice-ladder",
+        "beginner-1",
+        "root-only"
+      ],
+      "snapshot": {
+        "bars": [
+          {
+            "section": "Intro",
+            "barNumber": 1,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Intro · Bar 1",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 2,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (D)",
+            "cue": "Intro · Bar 2",
+            "lh": [
+              {
+                "note": "D2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 3,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Intro · Bar 3",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 4,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C)",
+            "cue": "Intro · Bar 4",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 5,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Intro · Bar 5",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 6,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (D)",
+            "cue": "Intro · Bar 6",
+            "lh": [
+              {
+                "note": "D2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 7,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Intro · Bar 7",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 8,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C)",
+            "cue": "Intro · Bar 8",
+            "lh": [],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 9,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Verse 1 · Bar 9",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 10,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (D)",
+            "cue": "Verse 1 · Bar 10",
+            "lh": [
+              {
+                "note": "D2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 11,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Verse 1 · Bar 11",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 12,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C)",
+            "cue": "Verse 1 · Bar 12",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 13,
+            "key": "E",
+            "chord": "E | B/D#",
+            "roman": "E:I | E:V/7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E | B/D#)",
+            "cue": "Verse 1 · Bar 13",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "D#2",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 14,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Verse 1 · Bar 14",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 15,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (F#m7)",
+            "cue": "Verse 1 · Bar 15",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 16,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B)",
+            "cue": "Verse 1 · Bar 16",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 17,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Verse 1 · Bar 17",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 18,
+            "key": "E",
+            "chord": "E | D",
+            "roman": "E:I | E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E | D)",
+            "cue": "Verse 1 · Bar 18",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "D3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 19,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Verse 1 · Bar 19",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 20,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Verse 1 · Bar 20",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 21,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Verse 1 · Bar 21",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 22,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B)",
+            "cue": "Verse 1 · Bar 22",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 23,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Verse 1 · Bar 23",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 0,
+                "dur": 7,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 24,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Verse 1 · Bar 24",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 25,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Pre-Chorus 1 · Bar 25",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 26,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (D)",
+            "cue": "Pre-Chorus 1 · Bar 26",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 27,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Pre-Chorus 1 · Bar 27",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 28,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C)",
+            "cue": "Pre-Chorus 1 · Bar 28",
+            "lh": [
+              {
+                "note": "C3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 29,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B)",
+            "cue": "Pre-Chorus 1 · Bar 29",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 30,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Pre-Chorus 1 · Bar 30",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 31,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (F#m7)",
+            "cue": "Pre-Chorus 1 · Bar 31",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 32,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B)",
+            "cue": "Pre-Chorus 1 · Bar 32",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 33,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Pre-Chorus 1 · Bar 33",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 34,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (D)",
+            "cue": "Pre-Chorus 1 · Bar 34",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 35,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Pre-Chorus 1 · Bar 35",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 36,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Pre-Chorus 1 · Bar 36",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 1,
+                "dur": 5,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 37,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B)",
+            "cue": "Pre-Chorus 1 · Bar 37",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 38,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B)",
+            "cue": "Pre-Chorus 1 · Bar 38",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 39,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E | F#m7)",
+            "cue": "Pre-Chorus 1 · Bar 39",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 0,
+                "dur": 8,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 40,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B)",
+            "cue": "Pre-Chorus 1 · Bar 40",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 41,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Chorus 1 · Bar 41",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 42,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Chorus 1 · Bar 42",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 43,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (G#m7)",
+            "cue": "Chorus 1 · Bar 43",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 44,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Chorus 1 · Bar 44",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 45,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (F#m7)",
+            "cue": "Chorus 1 · Bar 45",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 46,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B | F#m7)",
+            "cue": "Chorus 1 · Bar 46",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 47,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E | F#m7)",
+            "cue": "Chorus 1 · Bar 47",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 48,
+            "key": "E",
+            "chord": "E | G#m7",
+            "roman": "E:I | E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E | G#m7)",
+            "cue": "Chorus 1 · Bar 48",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "G#2",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 49,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Chorus 1 · Bar 49",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "C#6",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 50,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Chorus 1 · Bar 50",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 0,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 51,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (G#m7)",
+            "cue": "Chorus 1 · Bar 51",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "D#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 52,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Chorus 1 · Bar 52",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 2,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 53,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (F#m7)",
+            "cue": "Chorus 1 · Bar 53",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 54,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B | F#m7)",
+            "cue": "Chorus 1 · Bar 54",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 55,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Chorus 1 · Bar 55",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 1,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 56,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Chorus 1 · Bar 56",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 57,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C)",
+            "cue": "Interlude · Bar 57",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#4",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C6",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 2,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "B5",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 58,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C)",
+            "cue": "Interlude · Bar 58",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "C5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 2,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "C5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 59,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Interlude · Bar 59",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 60,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Interlude · Bar 60",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 61,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (F#m7)",
+            "cue": "Interlude · Bar 61",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C#6",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#6",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 62,
+            "key": "E",
+            "chord": "G#m7 | B",
+            "roman": "E:iii7 | E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (G#m7 | B)",
+            "cue": "Interlude · Bar 62",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "B2",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 63,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Verse 2 · Bar 63",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 64,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (D)",
+            "cue": "Verse 2 · Bar 64",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 65,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Verse 2 · Bar 65",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 66,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C)",
+            "cue": "Verse 2 · Bar 66",
+            "lh": [
+              {
+                "note": "C3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 67,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B)",
+            "cue": "Verse 2 · Bar 67",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 68,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Verse 2 · Bar 68",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 69,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (F#m7)",
+            "cue": "Verse 2 · Bar 69",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 70,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B)",
+            "cue": "Verse 2 · Bar 70",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 71,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Verse 2 · Bar 71",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 72,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (D)",
+            "cue": "Verse 2 · Bar 72",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 73,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Verse 2 · Bar 73",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 74,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Verse 2 · Bar 74",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 5,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 75,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B)",
+            "cue": "Verse 2 · Bar 75",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 76,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B)",
+            "cue": "Verse 2 · Bar 76",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 77,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E | F#m7)",
+            "cue": "Verse 2 · Bar 77",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 1,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 78,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B)",
+            "cue": "Verse 2 · Bar 78",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 79,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Chorus 2 · Bar 79",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 80,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Chorus 2 · Bar 80",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 81,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (G#m7)",
+            "cue": "Chorus 2 · Bar 81",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 82,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Chorus 2 · Bar 82",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 0,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 83,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (F#m7)",
+            "cue": "Chorus 2 · Bar 83",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 84,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B | F#m7)",
+            "cue": "Chorus 2 · Bar 84",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 85,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E | F#m7)",
+            "cue": "Chorus 2 · Bar 85",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 86,
+            "key": "E",
+            "chord": "E | G#m7",
+            "roman": "E:I | E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E | G#m7)",
+            "cue": "Chorus 2 · Bar 86",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "G#2",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 87,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Chorus 2 · Bar 87",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "C#6",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 88,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Chorus 2 · Bar 88",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 89,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (G#m7)",
+            "cue": "Chorus 2 · Bar 89",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "D#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 90,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Chorus 2 · Bar 90",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 2,
+                "dur": 5,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 91,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (F#m7)",
+            "cue": "Chorus 2 · Bar 91",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 92,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B | F#m7)",
+            "cue": "Chorus 2 · Bar 92",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 93,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Chorus 2 · Bar 93",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 1,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 94,
+            "key": "E",
+            "chord": "E | G#m7",
+            "roman": "E:I | E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E | G#m7)",
+            "cue": "Chorus 2 · Bar 94",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "G#2",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 95,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Final Chorus · Bar 95",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 96,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Final Chorus · Bar 96",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 97,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (G#m7)",
+            "cue": "Final Chorus · Bar 97",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 98,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (C#m7)",
+            "cue": "Final Chorus · Bar 98",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 0,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 99,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (F#m7)",
+            "cue": "Final Chorus · Bar 99",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 100,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B)",
+            "cue": "Final Chorus · Bar 100",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 101,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Final Chorus · Bar 101",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 102,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Final Chorus · Bar 102",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 103,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Final Chorus · Bar 103",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "C#6",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 104,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Final Chorus · Bar 104",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 105,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (G#m7)",
+            "cue": "Final Chorus · Bar 105",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "B5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 106,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Final Chorus · Bar 106",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 6,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 2,
+                "dur": 6,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 107,
+            "key": "E",
+            "chord": "G",
+            "roman": "E:bIII",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (G)",
+            "cue": "Final Chorus · Bar 107",
+            "lh": [],
+            "rh": [
+              {
+                "note": "C5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 108,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (F#m7)",
+            "cue": "Final Chorus · Bar 108",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 109,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (B)",
+            "cue": "Outro · Bar 109",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 2,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 110,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Outro · Bar 110",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 1,
+                "dur": 7,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 111,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Outro · Bar 111",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "E6",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#6",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A#5",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C#6",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 112,
+            "key": "E",
+            "chord": "A | E",
+            "roman": "E:IV | E:I",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A | E)",
+            "cue": "Outro · Bar 112",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 4
+              },
+              {
+                "note": "E2",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C#6",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 113,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (A)",
+            "cue": "Outro · Bar 113",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E6",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C6",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 114,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "pp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (E)",
+            "cue": "Outro · Bar 114",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 8
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 0,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "B5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "ritFactor": 0.8,
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 115,
+            "key": "E",
+            "chord": "G",
+            "roman": "E:bIII",
+            "dynamic": "pp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手单音根音 (G)",
+            "cue": "Outro · Bar 115",
+            "lh": [],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "E6",
+                "beat": 2,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "ritFactor": 0.8,
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 116,
+            "key": "E",
+            "chord": "G",
+            "roman": "E:bIII",
+            "dynamic": "pp",
+            "pedal": "hold",
+            "lhLabel": "左手单音根音 (G)",
+            "cue": "Outro · Bar 116",
+            "lh": [],
+            "rh": [
+              {
+                "note": "E6",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "ritFactor": 0.56,
+            "isRolledEnd": true,
+            "rhRole": "melody"
+          }
+        ],
+        "bpm": 110,
+        "theme": "studio-dark"
+      }
+    },
+    {
+      "id": "v12",
+      "version": 12,
+      "timestamp": "12 · 练琴② 左手 1-5-1 万能骨架",
+      "userPrompt": "左手升级为 1 - 5 - 1 万能骨架（配右手单音）",
+      "assistantSummary": "【进阶第 2 步】左手升级为经典 1–5–8（1-5-1）万能分解骨架，右手保持清晰单音旋律，建立流行钢琴左手肌肉记忆。",
+      "tags": [
+        "practice-ladder",
+        "beginner-2",
+        "1-5-1-anchor"
+      ],
+      "snapshot": {
+        "bars": [
+          {
+            "section": "Intro",
+            "barNumber": 1,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Intro · Bar 1",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 2,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (D)",
+            "cue": "Intro · Bar 2",
+            "lh": [
+              {
+                "note": "D2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "A2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 3,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Intro · Bar 3",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 4,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C)",
+            "cue": "Intro · Bar 4",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 5,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Intro · Bar 5",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 6,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (D)",
+            "cue": "Intro · Bar 6",
+            "lh": [
+              {
+                "note": "D2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "A2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 7,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Intro · Bar 7",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 8,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C)",
+            "cue": "Intro · Bar 8",
+            "lh": [],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 9,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Verse 1 · Bar 9",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 10,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (D)",
+            "cue": "Verse 1 · Bar 10",
+            "lh": [
+              {
+                "note": "D2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "A2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 11,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Verse 1 · Bar 11",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 12,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C)",
+            "cue": "Verse 1 · Bar 12",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 13,
+            "key": "E",
+            "chord": "E | B/D#",
+            "roman": "E:I | E:V/7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E | B/D#)",
+            "cue": "Verse 1 · Bar 13",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 14,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Verse 1 · Bar 14",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 15,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (F#m7)",
+            "cue": "Verse 1 · Bar 15",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 16,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B)",
+            "cue": "Verse 1 · Bar 16",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 17,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Verse 1 · Bar 17",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 18,
+            "key": "E",
+            "chord": "E | D",
+            "roman": "E:I | E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E | D)",
+            "cue": "Verse 1 · Bar 18",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 19,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Verse 1 · Bar 19",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 20,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Verse 1 · Bar 20",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 21,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Verse 1 · Bar 21",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 22,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B)",
+            "cue": "Verse 1 · Bar 22",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 23,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Verse 1 · Bar 23",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 0,
+                "dur": 7,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 24,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Verse 1 · Bar 24",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 25,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Pre-Chorus 1 · Bar 25",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 26,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (D)",
+            "cue": "Pre-Chorus 1 · Bar 26",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 27,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Pre-Chorus 1 · Bar 27",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 28,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C)",
+            "cue": "Pre-Chorus 1 · Bar 28",
+            "lh": [
+              {
+                "note": "C3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 29,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B)",
+            "cue": "Pre-Chorus 1 · Bar 29",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 30,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Pre-Chorus 1 · Bar 30",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 31,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (F#m7)",
+            "cue": "Pre-Chorus 1 · Bar 31",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 32,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B)",
+            "cue": "Pre-Chorus 1 · Bar 32",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 33,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Pre-Chorus 1 · Bar 33",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 34,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (D)",
+            "cue": "Pre-Chorus 1 · Bar 34",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 35,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Pre-Chorus 1 · Bar 35",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 36,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Pre-Chorus 1 · Bar 36",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 1,
+                "dur": 5,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 37,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B)",
+            "cue": "Pre-Chorus 1 · Bar 37",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 38,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B)",
+            "cue": "Pre-Chorus 1 · Bar 38",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 39,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E | F#m7)",
+            "cue": "Pre-Chorus 1 · Bar 39",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 0,
+                "dur": 8,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 40,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B)",
+            "cue": "Pre-Chorus 1 · Bar 40",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 41,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Chorus 1 · Bar 41",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 42,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Chorus 1 · Bar 42",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 43,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (G#m7)",
+            "cue": "Chorus 1 · Bar 43",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "D#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 44,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Chorus 1 · Bar 44",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 45,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (F#m7)",
+            "cue": "Chorus 1 · Bar 45",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 46,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B | F#m7)",
+            "cue": "Chorus 1 · Bar 46",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 47,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E | F#m7)",
+            "cue": "Chorus 1 · Bar 47",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 48,
+            "key": "E",
+            "chord": "E | G#m7",
+            "roman": "E:I | E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E | G#m7)",
+            "cue": "Chorus 1 · Bar 48",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 49,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Chorus 1 · Bar 49",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "C#6",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 50,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Chorus 1 · Bar 50",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 0,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 51,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (G#m7)",
+            "cue": "Chorus 1 · Bar 51",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "D#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "D#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 52,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Chorus 1 · Bar 52",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 2,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 53,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (F#m7)",
+            "cue": "Chorus 1 · Bar 53",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 54,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B | F#m7)",
+            "cue": "Chorus 1 · Bar 54",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 55,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Chorus 1 · Bar 55",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 1,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 56,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Chorus 1 · Bar 56",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 57,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C)",
+            "cue": "Interlude · Bar 57",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#4",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C6",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 2,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "B5",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 58,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C)",
+            "cue": "Interlude · Bar 58",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "C5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 2,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "C5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 59,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Interlude · Bar 59",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 60,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Interlude · Bar 60",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 61,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (F#m7)",
+            "cue": "Interlude · Bar 61",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C#6",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#6",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 62,
+            "key": "E",
+            "chord": "G#m7 | B",
+            "roman": "E:iii7 | E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (G#m7 | B)",
+            "cue": "Interlude · Bar 62",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 63,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Verse 2 · Bar 63",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 64,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (D)",
+            "cue": "Verse 2 · Bar 64",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 65,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Verse 2 · Bar 65",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 66,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C)",
+            "cue": "Verse 2 · Bar 66",
+            "lh": [
+              {
+                "note": "C3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 67,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B)",
+            "cue": "Verse 2 · Bar 67",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 68,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Verse 2 · Bar 68",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 69,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (F#m7)",
+            "cue": "Verse 2 · Bar 69",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 70,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B)",
+            "cue": "Verse 2 · Bar 70",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 71,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Verse 2 · Bar 71",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 72,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (D)",
+            "cue": "Verse 2 · Bar 72",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 73,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Verse 2 · Bar 73",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 74,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Verse 2 · Bar 74",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 5,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 75,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B)",
+            "cue": "Verse 2 · Bar 75",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 76,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B)",
+            "cue": "Verse 2 · Bar 76",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 77,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E | F#m7)",
+            "cue": "Verse 2 · Bar 77",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 1,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 78,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B)",
+            "cue": "Verse 2 · Bar 78",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 79,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Chorus 2 · Bar 79",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 80,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Chorus 2 · Bar 80",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 81,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (G#m7)",
+            "cue": "Chorus 2 · Bar 81",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "D#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 82,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Chorus 2 · Bar 82",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 0,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 83,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (F#m7)",
+            "cue": "Chorus 2 · Bar 83",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 84,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B | F#m7)",
+            "cue": "Chorus 2 · Bar 84",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 85,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E | F#m7)",
+            "cue": "Chorus 2 · Bar 85",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 86,
+            "key": "E",
+            "chord": "E | G#m7",
+            "roman": "E:I | E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E | G#m7)",
+            "cue": "Chorus 2 · Bar 86",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 87,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Chorus 2 · Bar 87",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "C#6",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 88,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Chorus 2 · Bar 88",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 89,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (G#m7)",
+            "cue": "Chorus 2 · Bar 89",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "D#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "D#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 90,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Chorus 2 · Bar 90",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 2,
+                "dur": 5,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 91,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (F#m7)",
+            "cue": "Chorus 2 · Bar 91",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 92,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B | F#m7)",
+            "cue": "Chorus 2 · Bar 92",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 93,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Chorus 2 · Bar 93",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 1,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 94,
+            "key": "E",
+            "chord": "E | G#m7",
+            "roman": "E:I | E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E | G#m7)",
+            "cue": "Chorus 2 · Bar 94",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 95,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Final Chorus · Bar 95",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 96,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Final Chorus · Bar 96",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 97,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (G#m7)",
+            "cue": "Final Chorus · Bar 97",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "D#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B4",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 98,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (C#m7)",
+            "cue": "Final Chorus · Bar 98",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 0,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 99,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (F#m7)",
+            "cue": "Final Chorus · Bar 99",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 100,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B)",
+            "cue": "Final Chorus · Bar 100",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 101,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Final Chorus · Bar 101",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 102,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Final Chorus · Bar 102",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 103,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Final Chorus · Bar 103",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "C#6",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 104,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Final Chorus · Bar 104",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 105,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (G#m7)",
+            "cue": "Final Chorus · Bar 105",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "D#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "B5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 106,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Final Chorus · Bar 106",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 6,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 2,
+                "dur": 6,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 107,
+            "key": "E",
+            "chord": "G",
+            "roman": "E:bIII",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (G)",
+            "cue": "Final Chorus · Bar 107",
+            "lh": [],
+            "rh": [
+              {
+                "note": "C5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 108,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (F#m7)",
+            "cue": "Final Chorus · Bar 108",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "G#4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 109,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (B)",
+            "cue": "Outro · Bar 109",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 2,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 110,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Outro · Bar 110",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E5",
+                "beat": 1,
+                "dur": 7,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 111,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Outro · Bar 111",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "E6",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#6",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A#5",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C#6",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 112,
+            "key": "E",
+            "chord": "A | E",
+            "roman": "E:IV | E:I",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A | E)",
+            "cue": "Outro · Bar 112",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C#6",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 113,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (A)",
+            "cue": "Outro · Bar 113",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E6",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C6",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 114,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "pp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (E)",
+            "cue": "Outro · Bar 114",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "note": "A5",
+                "beat": 0,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "B5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "ritFactor": 0.8,
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 115,
+            "key": "E",
+            "chord": "G",
+            "roman": "E:bIII",
+            "dynamic": "pp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手 1-5-1 骨架 (G)",
+            "cue": "Outro · Bar 115",
+            "lh": [],
+            "rh": [
+              {
+                "note": "F#5",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "E6",
+                "beat": 2,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "ritFactor": 0.8,
+            "rhRole": "melody"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 116,
+            "key": "E",
+            "chord": "G",
+            "roman": "E:bIII",
+            "dynamic": "pp",
+            "pedal": "hold",
+            "lhLabel": "左手 1-5-1 骨架 (G)",
+            "cue": "Outro · Bar 116",
+            "lh": [],
+            "rh": [
+              {
+                "note": "E6",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "ritFactor": 0.56,
+            "isRolledEnd": true,
+            "rhRole": "melody"
+          }
+        ],
+        "bpm": 120,
+        "theme": "studio-dark"
+      }
+    },
+    {
+      "id": "v13",
+      "version": 13,
+      "timestamp": "13 · 练琴③ 左手自动挡 + 右手补和弦",
+      "userPrompt": "左手变成“自动挡”后，反过来补右手和弦",
+      "assistantSummary": "【进阶第 3 步】左手保持 1–5–1 自动挡骨架不变，右手在强拍旋律下方加入双音/三音和弦柱式，瞬间丰满立体。",
+      "tags": [
+        "practice-ladder",
+        "intermediate-3",
+        "rh-chords"
+      ],
+      "snapshot": {
+        "bars": [
+          {
+            "section": "Intro",
+            "barNumber": 1,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Intro · Bar 1",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 2,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (D)",
+            "cue": "Intro · Bar 2",
+            "lh": [
+              {
+                "note": "D2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "A2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 3,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Intro · Bar 3",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 4,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C)",
+            "cue": "Intro · Bar 4",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 5,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Intro · Bar 5",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 6,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (D)",
+            "cue": "Intro · Bar 6",
+            "lh": [
+              {
+                "note": "D2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "A2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A3",
+                  "E4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 7,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Intro · Bar 7",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 8,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C)",
+            "cue": "Intro · Bar 8",
+            "lh": [],
+            "rh": [
+              {
+                "notes": [
+                  "C4",
+                  "E4"
+                ],
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 9,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Verse 1 · Bar 9",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 10,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (D)",
+            "cue": "Verse 1 · Bar 10",
+            "lh": [
+              {
+                "note": "D2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "A2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 11,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Verse 1 · Bar 11",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "E4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 12,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C)",
+            "cue": "Verse 1 · Bar 12",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 13,
+            "key": "E",
+            "chord": "E | B/D#",
+            "roman": "E:I | E:V/7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E | B/D#)",
+            "cue": "Verse 1 · Bar 13",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "D#4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 14,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Verse 1 · Bar 14",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 15,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (F#m7)",
+            "cue": "Verse 1 · Bar 15",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "F#4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 16,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B)",
+            "cue": "Verse 1 · Bar 16",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#4",
+                  "F#4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 17,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Verse 1 · Bar 17",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 18,
+            "key": "E",
+            "chord": "E | D",
+            "roman": "E:I | E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E | D)",
+            "cue": "Verse 1 · Bar 18",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 19,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Verse 1 · Bar 19",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 20,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Verse 1 · Bar 20",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 21,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Verse 1 · Bar 21",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 22,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B)",
+            "cue": "Verse 1 · Bar 22",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "D#4",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 23,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Verse 1 · Bar 23",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4"
+                ],
+                "beat": 0,
+                "dur": 7,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 24,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Verse 1 · Bar 24",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 25,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Pre-Chorus 1 · Bar 25",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B3",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 26,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (D)",
+            "cue": "Pre-Chorus 1 · Bar 26",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A3",
+                  "D4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 27,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Pre-Chorus 1 · Bar 27",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B3",
+                  "C#4",
+                  "E4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 28,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C)",
+            "cue": "Pre-Chorus 1 · Bar 28",
+            "lh": [
+              {
+                "note": "C3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C4",
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 29,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B)",
+            "cue": "Pre-Chorus 1 · Bar 29",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#4",
+                  "F#4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B3",
+                  "D#4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 30,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Pre-Chorus 1 · Bar 30",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 31,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (F#m7)",
+            "cue": "Pre-Chorus 1 · Bar 31",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "F#4",
+                  "A#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "A3",
+                  "C#4",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 32,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B)",
+            "cue": "Pre-Chorus 1 · Bar 32",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#3",
+                  "B3",
+                  "E4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 33,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Pre-Chorus 1 · Bar 33",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B3",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 34,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (D)",
+            "cue": "Pre-Chorus 1 · Bar 34",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A3",
+                  "D4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "A3",
+                  "D4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 35,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Pre-Chorus 1 · Bar 35",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 36,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Pre-Chorus 1 · Bar 36",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "E5"
+                ],
+                "beat": 1,
+                "dur": 5,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 37,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B)",
+            "cue": "Pre-Chorus 1 · Bar 37",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#3",
+                  "B3",
+                  "E4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "F#4",
+                  "B4",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 38,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B)",
+            "cue": "Pre-Chorus 1 · Bar 38",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#3",
+                  "B3",
+                  "E4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "F#4",
+                  "B4",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 39,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E | F#m7)",
+            "cue": "Pre-Chorus 1 · Bar 39",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "G#4",
+                  "B4",
+                  "E5"
+                ],
+                "beat": 0,
+                "dur": 8,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 40,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B)",
+            "cue": "Pre-Chorus 1 · Bar 40",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#4",
+                  "F#4",
+                  "B4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 41,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Chorus 1 · Bar 41",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4",
+                  "C#5"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 42,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Chorus 1 · Bar 42",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "B4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "E3",
+                  "A3",
+                  "D#4"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 43,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (G#m7)",
+            "cue": "Chorus 1 · Bar 43",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "D#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#4",
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 44,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Chorus 1 · Bar 44",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "C#5",
+                  "E5"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 45,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (F#m7)",
+            "cue": "Chorus 1 · Bar 45",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 46,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B | F#m7)",
+            "cue": "Chorus 1 · Bar 46",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#5",
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 47,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E | F#m7)",
+            "cue": "Chorus 1 · Bar 47",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 48,
+            "key": "E",
+            "chord": "E | G#m7",
+            "roman": "E:I | E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E | G#m7)",
+            "cue": "Chorus 1 · Bar 48",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "D#5",
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 49,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Chorus 1 · Bar 49",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E5",
+                  "A5",
+                  "C#6"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 50,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Chorus 1 · Bar 50",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 51,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (G#m7)",
+            "cue": "Chorus 1 · Bar 51",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "D#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#5",
+                  "G#5",
+                  "B5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "D#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 52,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Chorus 1 · Bar 52",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 2,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 53,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (F#m7)",
+            "cue": "Chorus 1 · Bar 53",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 54,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B | F#m7)",
+            "cue": "Chorus 1 · Bar 54",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#5",
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 55,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Chorus 1 · Bar 55",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 1,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "E4",
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 56,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Chorus 1 · Bar 56",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "G#3",
+                  "B3",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 57,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C)",
+            "cue": "Interlude · Bar 57",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C4",
+                  "F#4"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C6",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 2,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "B5",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "E4",
+                  "G4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 58,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C)",
+            "cue": "Interlude · Bar 58",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "G4",
+                  "C5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 2,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "G4",
+                  "C5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 59,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Interlude · Bar 59",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B3",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 60,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Interlude · Bar 60",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 61,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (F#m7)",
+            "cue": "Interlude · Bar 61",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "F#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C#6",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#6",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 62,
+            "key": "E",
+            "chord": "G#m7 | B",
+            "roman": "E:iii7 | E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (G#m7 | B)",
+            "cue": "Interlude · Bar 62",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 63,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Verse 2 · Bar 63",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 64,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (D)",
+            "cue": "Verse 2 · Bar 64",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 65,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Verse 2 · Bar 65",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "E4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 66,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C)",
+            "cue": "Verse 2 · Bar 66",
+            "lh": [
+              {
+                "note": "C3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 67,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B)",
+            "cue": "Verse 2 · Bar 67",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "D#4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 68,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Verse 2 · Bar 68",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 69,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (F#m7)",
+            "cue": "Verse 2 · Bar 69",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#4",
+                  "A#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 70,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B)",
+            "cue": "Verse 2 · Bar 70",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#4",
+                  "F#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 71,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Verse 2 · Bar 71",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 72,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (D)",
+            "cue": "Verse 2 · Bar 72",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "D4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 73,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Verse 2 · Bar 73",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 74,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Verse 2 · Bar 74",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 5,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 75,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B)",
+            "cue": "Verse 2 · Bar 75",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 76,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B)",
+            "cue": "Verse 2 · Bar 76",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 77,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E | F#m7)",
+            "cue": "Verse 2 · Bar 77",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "E5"
+                ],
+                "beat": 1,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 78,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B)",
+            "cue": "Verse 2 · Bar 78",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#4",
+                  "B4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 79,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Chorus 2 · Bar 79",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4",
+                  "C#5"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 80,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Chorus 2 · Bar 80",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "B4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "E3",
+                  "A3",
+                  "D#4"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 81,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (G#m7)",
+            "cue": "Chorus 2 · Bar 81",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "D#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#4",
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 82,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Chorus 2 · Bar 82",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "C#5",
+                  "E5"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 83,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (F#m7)",
+            "cue": "Chorus 2 · Bar 83",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 84,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B | F#m7)",
+            "cue": "Chorus 2 · Bar 84",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#5",
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 85,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E | F#m7)",
+            "cue": "Chorus 2 · Bar 85",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 86,
+            "key": "E",
+            "chord": "E | G#m7",
+            "roman": "E:I | E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E | G#m7)",
+            "cue": "Chorus 2 · Bar 86",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "D#5",
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 87,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Chorus 2 · Bar 87",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E5",
+                  "A5",
+                  "C#6"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 88,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Chorus 2 · Bar 88",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 89,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (G#m7)",
+            "cue": "Chorus 2 · Bar 89",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "D#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#5",
+                  "G#5",
+                  "B5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "D#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 90,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Chorus 2 · Bar 90",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 2,
+                "dur": 5,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 91,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (F#m7)",
+            "cue": "Chorus 2 · Bar 91",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 92,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B | F#m7)",
+            "cue": "Chorus 2 · Bar 92",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#5",
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 93,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Chorus 2 · Bar 93",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 1,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 94,
+            "key": "E",
+            "chord": "E | G#m7",
+            "roman": "E:I | E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E | G#m7)",
+            "cue": "Chorus 2 · Bar 94",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "G#3",
+                  "B3",
+                  "D4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 95,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Final Chorus · Bar 95",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4",
+                  "C#5"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 96,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Final Chorus · Bar 96",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "A4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "E3",
+                  "A3",
+                  "D#4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 97,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (G#m7)",
+            "cue": "Final Chorus · Bar 97",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "D#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#4",
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 98,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (C#m7)",
+            "cue": "Final Chorus · Bar 98",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "C#5",
+                  "E5"
+                ],
+                "beat": 0,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 99,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (F#m7)",
+            "cue": "Final Chorus · Bar 99",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 100,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B)",
+            "cue": "Final Chorus · Bar 100",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#5",
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 101,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Final Chorus · Bar 101",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "G#4",
+                  "B4",
+                  "E5"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 102,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Final Chorus · Bar 102",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "E5",
+                  "A5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 103,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Final Chorus · Bar 103",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E5",
+                  "A5",
+                  "C#6"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 104,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Final Chorus · Bar 104",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 105,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (G#m7)",
+            "cue": "Final Chorus · Bar 105",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "D#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#5",
+                  "G#5",
+                  "B5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 106,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Final Chorus · Bar 106",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 6,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 2,
+                "dur": 6,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 107,
+            "key": "E",
+            "chord": "G",
+            "roman": "E:bIII",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (G)",
+            "cue": "Final Chorus · Bar 107",
+            "lh": [],
+            "rh": [
+              {
+                "notes": [
+                  "D4",
+                  "G4",
+                  "C5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 108,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (F#m7)",
+            "cue": "Final Chorus · Bar 108",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 109,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (B)",
+            "cue": "Outro · Bar 109",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 2,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 110,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Outro · Bar 110",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "E5"
+                ],
+                "beat": 1,
+                "dur": 7,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 111,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Outro · Bar 111",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B5",
+                  "E6"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#6",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "E5",
+                  "A#5"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C#6",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 112,
+            "key": "E",
+            "chord": "A | E",
+            "roman": "E:IV | E:I",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A | E)",
+            "cue": "Outro · Bar 112",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E5",
+                  "A5"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C#6",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 113,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (A)",
+            "cue": "Outro · Bar 113",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E6",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C6",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 114,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "pp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (E)",
+            "cue": "Outro · Bar 114",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 2
+              },
+              {
+                "note": "B2",
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E5",
+                  "A5"
+                ],
+                "beat": 0,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "G#5",
+                  "B5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "ritFactor": 0.8,
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 115,
+            "key": "E",
+            "chord": "G",
+            "roman": "E:bIII",
+            "dynamic": "pp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手自动挡 + 右手补和弦 (G)",
+            "cue": "Outro · Bar 115",
+            "lh": [],
+            "rh": [
+              {
+                "notes": [
+                  "D5",
+                  "F#5"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "E6",
+                "beat": 2,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "D5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "ritFactor": 0.8,
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 116,
+            "key": "E",
+            "chord": "G",
+            "roman": "E:bIII",
+            "dynamic": "pp",
+            "pedal": "hold",
+            "lhLabel": "左手自动挡 + 右手补和弦 (G)",
+            "cue": "Outro · Bar 116",
+            "lh": [],
+            "rh": [
+              {
+                "notes": [
+                  "B5",
+                  "E6"
+                ],
+                "beat": 1,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "ritFactor": 0.56,
+            "isRolledEnd": true,
+            "rhRole": "melody+harmony"
+          }
+        ],
+        "bpm": 120,
+        "theme": "studio-dark"
+      }
+    },
+    {
+      "id": "v14",
+      "version": 14,
+      "timestamp": "14 · 练琴④ 左手加密织体（半拍流动）",
+      "userPrompt": "加密左手织体（半拍流动）",
+      "assistantSummary": "【进阶第 4 步】左手升级为流畅八分音符（半拍）1-5-8-9-10 波浪织体，搭配右手丰满和弦，达到完整流行弹奏水准。",
+      "tags": [
+        "practice-ladder",
+        "intermediate-4",
+        "half-beat-flow"
+      ],
+      "snapshot": {
+        "bars": [
+          {
+            "section": "Intro",
+            "barNumber": 1,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Intro · Bar 1",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 2,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (D)",
+            "cue": "Intro · Bar 2",
+            "lh": [
+              {
+                "note": "D2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "A2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "D3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "A2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "D3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 3,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Intro · Bar 3",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 4,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C)",
+            "cue": "Intro · Bar 4",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 5,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Intro · Bar 5",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 6,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (D)",
+            "cue": "Intro · Bar 6",
+            "lh": [
+              {
+                "note": "D2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "A2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "D3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "A2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "D3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A3",
+                  "E4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 7,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Intro · Bar 7",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Intro",
+            "barNumber": 8,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C)",
+            "cue": "Intro · Bar 8",
+            "lh": [],
+            "rh": [
+              {
+                "notes": [
+                  "C4",
+                  "E4"
+                ],
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 9,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Verse 1 · Bar 9",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 10,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (D)",
+            "cue": "Verse 1 · Bar 10",
+            "lh": [
+              {
+                "note": "D2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "A2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "D3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "A2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "D3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 11,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Verse 1 · Bar 11",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "E4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 12,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C)",
+            "cue": "Verse 1 · Bar 12",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 13,
+            "key": "E",
+            "chord": "E | B/D#",
+            "roman": "E:I | E:V/7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E | B/D#)",
+            "cue": "Verse 1 · Bar 13",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "D#4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 14,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Verse 1 · Bar 14",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 15,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (F#m7)",
+            "cue": "Verse 1 · Bar 15",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "F#4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 16,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B)",
+            "cue": "Verse 1 · Bar 16",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#4",
+                  "F#4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 17,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Verse 1 · Bar 17",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 18,
+            "key": "E",
+            "chord": "E | D",
+            "roman": "E:I | E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E | D)",
+            "cue": "Verse 1 · Bar 18",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 19,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Verse 1 · Bar 19",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 20,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Verse 1 · Bar 20",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 21,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Verse 1 · Bar 21",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 22,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B)",
+            "cue": "Verse 1 · Bar 22",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "D#4",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 23,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Verse 1 · Bar 23",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4"
+                ],
+                "beat": 0,
+                "dur": 7,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 1",
+            "barNumber": 24,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Verse 1 · Bar 24",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 25,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Pre-Chorus 1 · Bar 25",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B3",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 26,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (D)",
+            "cue": "Pre-Chorus 1 · Bar 26",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A3",
+                  "D4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 27,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Pre-Chorus 1 · Bar 27",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B3",
+                  "C#4",
+                  "E4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 28,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C)",
+            "cue": "Pre-Chorus 1 · Bar 28",
+            "lh": [
+              {
+                "note": "C3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C4",
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 29,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B)",
+            "cue": "Pre-Chorus 1 · Bar 29",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#4",
+                  "F#4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B3",
+                  "D#4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 30,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Pre-Chorus 1 · Bar 30",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 31,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (F#m7)",
+            "cue": "Pre-Chorus 1 · Bar 31",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "F#4",
+                  "A#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "A3",
+                  "C#4",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 32,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B)",
+            "cue": "Pre-Chorus 1 · Bar 32",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#3",
+                  "B3",
+                  "E4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 33,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Pre-Chorus 1 · Bar 33",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B3",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 34,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (D)",
+            "cue": "Pre-Chorus 1 · Bar 34",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A3",
+                  "D4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "A3",
+                  "D4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 35,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Pre-Chorus 1 · Bar 35",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 36,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Pre-Chorus 1 · Bar 36",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "E5"
+                ],
+                "beat": 1,
+                "dur": 5,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 37,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B)",
+            "cue": "Pre-Chorus 1 · Bar 37",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#3",
+                  "B3",
+                  "E4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "F#4",
+                  "B4",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 38,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B)",
+            "cue": "Pre-Chorus 1 · Bar 38",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#3",
+                  "B3",
+                  "E4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "F#4",
+                  "B4",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 39,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E | F#m7)",
+            "cue": "Pre-Chorus 1 · Bar 39",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "G#4",
+                  "B4",
+                  "E5"
+                ],
+                "beat": 0,
+                "dur": 8,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Pre-Chorus 1",
+            "barNumber": 40,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B)",
+            "cue": "Pre-Chorus 1 · Bar 40",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#4",
+                  "F#4",
+                  "B4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 41,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Chorus 1 · Bar 41",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4",
+                  "C#5"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 42,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Chorus 1 · Bar 42",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "B4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "E3",
+                  "A3",
+                  "D#4"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 43,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (G#m7)",
+            "cue": "Chorus 1 · Bar 43",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#4",
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 44,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Chorus 1 · Bar 44",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "C#5",
+                  "E5"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 45,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (F#m7)",
+            "cue": "Chorus 1 · Bar 45",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 46,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B | F#m7)",
+            "cue": "Chorus 1 · Bar 46",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#5",
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 47,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E | F#m7)",
+            "cue": "Chorus 1 · Bar 47",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 48,
+            "key": "E",
+            "chord": "E | G#m7",
+            "roman": "E:I | E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E | G#m7)",
+            "cue": "Chorus 1 · Bar 48",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "D#5",
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 49,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Chorus 1 · Bar 49",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E5",
+                  "A5",
+                  "C#6"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 50,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Chorus 1 · Bar 50",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 51,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (G#m7)",
+            "cue": "Chorus 1 · Bar 51",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#5",
+                  "G#5",
+                  "B5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "D#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 52,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Chorus 1 · Bar 52",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 2,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 53,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (F#m7)",
+            "cue": "Chorus 1 · Bar 53",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 54,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B | F#m7)",
+            "cue": "Chorus 1 · Bar 54",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#5",
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 55,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Chorus 1 · Bar 55",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 1,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "E4",
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 56,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Chorus 1 · Bar 56",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "G#3",
+                  "B3",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 57,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C)",
+            "cue": "Interlude · Bar 57",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C4",
+                  "F#4"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C6",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 2,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "B5",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "E4",
+                  "G4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 58,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C)",
+            "cue": "Interlude · Bar 58",
+            "lh": [
+              {
+                "note": "C2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "G4",
+                  "C5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 2,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "G4",
+                  "C5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 59,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Interlude · Bar 59",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B3",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 60,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Interlude · Bar 60",
+            "lh": [
+              {
+                "note": "C#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 61,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (F#m7)",
+            "cue": "Interlude · Bar 61",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "F#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C#6",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "D#6",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 62,
+            "key": "E",
+            "chord": "G#m7 | B",
+            "roman": "E:iii7 | E:V",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (G#m7 | B)",
+            "cue": "Interlude · Bar 62",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 63,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Verse 2 · Bar 63",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 64,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (D)",
+            "cue": "Verse 2 · Bar 64",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 65,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Verse 2 · Bar 65",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "E4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 66,
+            "key": "E",
+            "chord": "C",
+            "roman": "E:bVI",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C)",
+            "cue": "Verse 2 · Bar 66",
+            "lh": [
+              {
+                "note": "C3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 67,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B)",
+            "cue": "Verse 2 · Bar 67",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "D#4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 68,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Verse 2 · Bar 68",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 69,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (F#m7)",
+            "cue": "Verse 2 · Bar 69",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#4",
+                  "A#4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "F#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A#4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 70,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B)",
+            "cue": "Verse 2 · Bar 70",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#4",
+                  "F#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 71,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Verse 2 · Bar 71",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 72,
+            "key": "E",
+            "chord": "D",
+            "roman": "E:bVII",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (D)",
+            "cue": "Verse 2 · Bar 72",
+            "lh": [
+              {
+                "note": "D3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "D4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 73,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Verse 2 · Bar 73",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 74,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Verse 2 · Bar 74",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 5,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 75,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B)",
+            "cue": "Verse 2 · Bar 75",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 76,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B)",
+            "cue": "Verse 2 · Bar 76",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 77,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E | F#m7)",
+            "cue": "Verse 2 · Bar 77",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "E5"
+                ],
+                "beat": 1,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 78,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B)",
+            "cue": "Verse 2 · Bar 78",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#4",
+                  "B4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 79,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Chorus 2 · Bar 79",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4",
+                  "C#5"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 80,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Chorus 2 · Bar 80",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "B4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "E3",
+                  "A3",
+                  "D#4"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 81,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (G#m7)",
+            "cue": "Chorus 2 · Bar 81",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#4",
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 82,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Chorus 2 · Bar 82",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "C#5",
+                  "E5"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 83,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (F#m7)",
+            "cue": "Chorus 2 · Bar 83",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 84,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B | F#m7)",
+            "cue": "Chorus 2 · Bar 84",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#5",
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 85,
+            "key": "E",
+            "chord": "E | F#m7",
+            "roman": "E:I | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E | F#m7)",
+            "cue": "Chorus 2 · Bar 85",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 86,
+            "key": "E",
+            "chord": "E | G#m7",
+            "roman": "E:I | E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E | G#m7)",
+            "cue": "Chorus 2 · Bar 86",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "D#5",
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 87,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Chorus 2 · Bar 87",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E5",
+                  "A5",
+                  "C#6"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 88,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Chorus 2 · Bar 88",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 89,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (G#m7)",
+            "cue": "Chorus 2 · Bar 89",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#5",
+                  "G#5",
+                  "B5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "D#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 90,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Chorus 2 · Bar 90",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 2,
+                "dur": 5,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 91,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (F#m7)",
+            "cue": "Chorus 2 · Bar 91",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 92,
+            "key": "E",
+            "chord": "B | F#m7",
+            "roman": "E:V | E:ii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B | F#m7)",
+            "cue": "Chorus 2 · Bar 92",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#5",
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 93,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Chorus 2 · Bar 93",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 1,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 94,
+            "key": "E",
+            "chord": "E | G#m7",
+            "roman": "E:I | E:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E | G#m7)",
+            "cue": "Chorus 2 · Bar 94",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B3",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "G#3",
+                  "B3",
+                  "D4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 95,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Final Chorus · Bar 95",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E4",
+                  "A4",
+                  "C#5"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 96,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Final Chorus · Bar 96",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "A4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "E3",
+                  "A3",
+                  "D#4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 97,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (G#m7)",
+            "cue": "Final Chorus · Bar 97",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#4",
+                  "G#4",
+                  "B4"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 98,
+            "key": "E",
+            "chord": "C#m7",
+            "roman": "E:vi7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (C#m7)",
+            "cue": "Final Chorus · Bar 98",
+            "lh": [
+              {
+                "note": "C#3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "C#5",
+                  "E5"
+                ],
+                "beat": 0,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 99,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (F#m7)",
+            "cue": "Final Chorus · Bar 99",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C#5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 100,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B)",
+            "cue": "Final Chorus · Bar 100",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "D#5",
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 101,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Final Chorus · Bar 101",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "G#4",
+                  "B4",
+                  "E5"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 102,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Final Chorus · Bar 102",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "E5",
+                  "A5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "B4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 103,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Final Chorus · Bar 103",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E5",
+                  "A5",
+                  "C#6"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "="
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 104,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Final Chorus · Bar 104",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C#5",
+                  "E5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 105,
+            "key": "E",
+            "chord": "G#m7",
+            "roman": "E:iii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (G#m7)",
+            "cue": "Final Chorus · Bar 105",
+            "lh": [
+              {
+                "note": "G#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "D#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#5",
+                  "G#5",
+                  "B5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "B4",
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "D#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 106,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Final Chorus · Bar 106",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F#4",
+                "beat": 1,
+                "dur": 6,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 2,
+                "dur": 6,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 107,
+            "key": "E",
+            "chord": "G",
+            "roman": "E:bIII",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (G)",
+            "cue": "Final Chorus · Bar 107",
+            "lh": [],
+            "rh": [
+              {
+                "notes": [
+                  "D4",
+                  "G4",
+                  "C5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 108,
+            "key": "E",
+            "chord": "F#m7",
+            "roman": "E:ii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (F#m7)",
+            "cue": "Final Chorus · Bar 108",
+            "lh": [
+              {
+                "note": "F#2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "C#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#4",
+                  "E4",
+                  "G#4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "A4",
+                  "C#5",
+                  "E5"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "C#4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 109,
+            "key": "E",
+            "chord": "B",
+            "roman": "E:V",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (B)",
+            "cue": "Outro · Bar 109",
+            "lh": [
+              {
+                "note": "B2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "D#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "F#3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F#5",
+                  "A5"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "A4",
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 2,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "D#5",
+                  "F#5"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C#5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 110,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Outro · Bar 110",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B4",
+                  "E5"
+                ],
+                "beat": 1,
+                "dur": 7,
+                "motion": "="
+              },
+              {
+                "note": "G#4",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 111,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Outro · Bar 111",
+            "lh": [
+              {
+                "note": "E3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E4",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "B5",
+                  "E6"
+                ],
+                "beat": 1,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "D#6",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "E5",
+                  "A#5"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C#6",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "B5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 112,
+            "key": "E",
+            "chord": "A | E",
+            "roman": "E:IV | E:I",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A | E)",
+            "cue": "Outro · Bar 112",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "E2",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E5",
+                  "A5"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C#6",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "A5",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "G#5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 113,
+            "key": "E",
+            "chord": "A",
+            "roman": "E:IV",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (A)",
+            "cue": "Outro · Bar 113",
+            "lh": [
+              {
+                "note": "A2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "C#4",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C#5",
+                  "F#5"
+                ],
+                "beat": 1,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "E6",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C6",
+                "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "B5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 114,
+            "key": "E",
+            "chord": "E",
+            "roman": "E:I",
+            "dynamic": "pp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (E)",
+            "cue": "Outro · Bar 114",
+            "lh": [
+              {
+                "note": "E2",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "G#3",
+                "beat": 4,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 5,
+                "dur": 1
+              },
+              {
+                "note": "B2",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "E3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "E5",
+                  "A5"
+                ],
+                "beat": 0,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "G#4",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "G#5",
+                  "B5"
+                ],
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "E4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "B4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "E5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "ritFactor": 0.8,
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 115,
+            "key": "E",
+            "chord": "G",
+            "roman": "E:bIII",
+            "dynamic": "pp",
+            "pedal": "clean-bar",
+            "lhLabel": "左手半拍流动织体 (G)",
+            "cue": "Outro · Bar 115",
+            "lh": [],
+            "rh": [
+              {
+                "notes": [
+                  "D5",
+                  "F#5"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "E6",
+                "beat": 2,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F#5",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "D5",
+                  "G#5"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "B5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "ritFactor": 0.8,
+            "rhRole": "melody+harmony"
+          },
+          {
+            "section": "Outro",
+            "barNumber": 116,
+            "key": "E",
+            "chord": "G",
+            "roman": "E:bIII",
+            "dynamic": "pp",
+            "pedal": "hold",
+            "lhLabel": "左手半拍流动织体 (G)",
+            "cue": "Outro · Bar 116",
+            "lh": [],
+            "rh": [
+              {
+                "notes": [
+                  "B5",
+                  "E6"
+                ],
+                "beat": 1,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "ritFactor": 0.56,
+            "isRolledEnd": true,
+            "rhRole": "melody+harmony"
+          }
+        ],
+        "bpm": 120,
+        "theme": "taipei-nocturne"
+      }
     }
   ]
 });
