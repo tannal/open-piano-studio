@@ -151,211 +151,395 @@
       "section": "Intro",
       "barNumber": 1,
       "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
+      "dynamic": "mp",
+      "pedal": "clean-bar",
+      "lhLabel": "Breath (Db)",
+      "cue": "Intro · Bar 1",
+      "lh": [],
+      "rh": [
+        {
+          "note": "F4",
+          "beat": 7,
+          "dur": 1,
+          "motion": "↓"
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F4",
+            "beat": 7,
+            "dur": 1
+          }
+        ]
+      }
+    },
+    {
+      "section": "Intro",
+      "barNumber": 2,
+      "key": "Db",
       "chord": "Bbm7",
       "roman": "Db:vi7",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7)",
-      "cue": "Intro · Bar 1 (Bbm7)",
-      "lh": [
-        {
-          "note": "Bb3",
-          "beat": 1,
-          "dur": 1
-        }
-      ],
+      "lhLabel": "Breath (Bbm7)",
+      "cue": "Intro · Bar 2",
+      "lh": [],
       "rh": [
         {
-          "note": "F4",
-          "beat": 0,
-          "dur": 1,
-          "motion": "="
-        },
-        {
           "note": "Bb3",
-          "beat": 1,
+          "beat": 0.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "F4",
+          "beat": 1.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Db5",
           "beat": 3,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Db5",
-          "beat": 4,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
           "note": "C5",
-          "beat": 5,
+          "beat": 4,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 6,
+          "note": "Db5",
+          "beat": 4.5,
           "dur": 1,
           "motion": "↑"
+        },
+        {
+          "note": "Eb5",
+          "beat": 5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F5",
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↑"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Bb3",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 1.5,
+            "dur": 2
+          },
+          {
+            "note": "Db5",
+            "beat": 3,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 4,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 5.5,
+            "dur": 3
+          }
+        ]
+      }
     },
     {
       "section": "Intro",
-      "barNumber": 2,
+      "barNumber": 3,
       "key": "Db",
       "chord": "Db",
       "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
       "lhLabel": "Breath (Db)",
-      "cue": "Intro · Bar 2 (Db)",
+      "cue": "Intro · Bar 3",
       "lh": [],
       "rh": [
         {
           "note": "Bb4",
-          "beat": 3,
+          "beat": 2,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Db5",
-          "beat": 4,
+          "note": "C5",
+          "beat": 2.5,
           "dur": 1,
           "motion": "↑"
         },
         {
+          "note": "Db5",
+          "beat": 3,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
           "note": "C5",
-          "beat": 5,
+          "beat": 4.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Db5",
-          "beat": 6,
+          "notes": [
+            "C5",
+            "Db5"
+          ],
+          "beat": 5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Bb4",
+          "beat": 6,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F4",
           "beat": 7,
           "dur": 1,
           "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Intro",
-      "barNumber": 3,
-      "key": "Db",
-      "chord": "Ab/C",
-      "roman": "Db:V/7",
-      "dynamic": "mp",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab/C)",
-      "cue": "Intro · Bar 3 (Ab/C)",
-      "lh": [
+        },
         {
-          "notes": [
-            "Bb3",
-            "C4"
-          ],
-          "beat": 4,
-          "dur": 4
+          "note": "Eb4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↓"
         }
       ],
-      "rh": [
-        {
-          "note": "F4",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Eb4",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Eb4",
-          "beat": 2,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "C4",
-          "beat": 4,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
+      "extras": {
+        "strings": [
+          {
+            "note": "Bb4",
+            "beat": 2,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 3,
+            "dur": 2
+          },
+          {
+            "note": "C5",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "C5",
+              "Db5"
+            ],
+            "beat": 5,
+            "dur": 1
+          },
+          {
+            "note": "Bb4",
+            "beat": 6,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 7,
+            "dur": 1
+          },
+          {
+            "note": "Eb4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Intro",
       "barNumber": 4,
       "key": "Db",
-      "chord": "Bbm7 | Fm7",
-      "roman": "Db:vi7 | Db:iii7",
+      "chord": "Bbm7",
+      "roman": "Db:vi7",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7 | Fm7)",
-      "cue": "Intro · Bar 4 (Bbm7 | Fm7)",
-      "lh": [
-        {
-          "note": "C4",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "Bb3",
-          "beat": 4,
-          "dur": 4
-        },
-        {
-          "note": "F3",
-          "beat": 7,
-          "dur": 1
-        }
-      ],
+      "lhLabel": "Breath (Bbm7)",
+      "cue": "Intro · Bar 4",
+      "lh": [],
       "rh": [
         {
-          "note": "Bb4",
-          "beat": 3,
+          "note": "F4",
+          "beat": 0.5,
           "dur": 1,
           "motion": "↑"
         },
         {
+          "note": "Eb4",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db4",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
           "note": "Bb3",
-          "beat": 4,
-          "dur": 4,
+          "beat": 3.5,
+          "dur": 5,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F4",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 3,
+            "dur": 1
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 5
+          }
+        ]
+      }
     },
     {
       "section": "Intro",
       "barNumber": 5,
       "key": "Db",
+      "chord": "Bbm7 | Fm7",
+      "roman": "Db:vi7 | Db:iii7",
+      "dynamic": "mp",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Bbm7 | Fm7)",
+      "cue": "Intro · Bar 5",
+      "lh": [
+        {
+          "note": "F3",
+          "beat": 6.5,
+          "dur": 2
+        }
+      ],
+      "rh": [
+        {
+          "note": "Bb4",
+          "beat": 2,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Bb3",
+            "C4",
+            "Db4"
+          ],
+          "beat": 2.5,
+          "dur": 4,
+          "motion": "↓"
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Bb4",
+            "beat": 2,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Bb3",
+              "C4",
+              "Db4"
+            ],
+            "beat": 2.5,
+            "dur": 4
+          },
+          {
+            "note": "F3",
+            "beat": 6.5,
+            "dur": 2
+          }
+        ]
+      }
+    },
+    {
+      "section": "Intro",
+      "barNumber": 6,
+      "key": "Db",
       "chord": "Ab/C",
       "roman": "Db:V/7",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab/C)",
-      "cue": "Intro · Bar 5 (Ab/C)",
+      "lhLabel": "Full Piano (Ab/C)",
+      "cue": "Intro · Bar 6",
       "lh": [
         {
           "note": "C3",
-          "beat": 1,
+          "beat": 0,
           "dur": 1
         },
         {
@@ -363,309 +547,449 @@
             "F3",
             "G3"
           ],
-          "beat": 2,
+          "beat": 1,
           "dur": 1
-        },
-        {
-          "note": "A3",
-          "beat": 3,
-          "dur": 4
         }
       ],
       "rh": [
         {
           "note": "A3",
-          "beat": 3,
+          "beat": 2,
           "dur": 4,
           "motion": "↓"
         },
         {
           "note": "F5",
-          "beat": 6,
+          "beat": 5.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Gb5",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↑"
-        }
-      ]
-    },
-    {
-      "section": "Intro",
-      "barNumber": 6,
-      "key": "Db",
-      "chord": "Ab/C | Fm7",
-      "roman": "Db:V/7 | Db:iii7",
-      "dynamic": "mp",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab/C | Fm7)",
-      "cue": "Intro · Bar 6 (Ab/C | Fm7)",
-      "lh": [
-        {
-          "note": "C3",
-          "beat": 2,
-          "dur": 3
-        },
-        {
-          "note": "F3",
-          "beat": 5,
-          "dur": 3
-        }
-      ],
-      "rh": [
-        {
-          "note": "Db5",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "C5",
-          "beat": 2,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb4",
-          "beat": 4,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb4",
-          "beat": 5,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "F5",
+          "notes": [
+            "F5",
+            "Gb5"
+          ],
           "beat": 6,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 7,
-          "dur": 1,
+          "beat": 6.5,
+          "dur": 2,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "C3",
+            "beat": 0,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "F3",
+              "G3"
+            ],
+            "beat": 1,
+            "dur": 1
+          },
+          {
+            "note": "A3",
+            "beat": 2,
+            "dur": 4
+          },
+          {
+            "note": "F5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "F5",
+              "Gb5"
+            ],
+            "beat": 6,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 6.5,
+            "dur": 2
+          }
+        ]
+      }
     },
     {
       "section": "Intro",
       "barNumber": 7,
       "key": "Db",
-      "chord": "Ab | Gb",
-      "roman": "Db:V | Db:IV",
-      "dynamic": "mp",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Gb)",
-      "cue": "Intro · Bar 7 (Ab | Gb)",
-      "lh": [
-        {
-          "note": "Bb2",
-          "beat": 0,
-          "dur": 2
-        },
-        {
-          "note": "Ab2",
-          "beat": 2,
-          "dur": 2
-        },
-        {
-          "note": "Gb2",
-          "beat": 4,
-          "dur": 4
-        }
-      ],
-      "rh": [
-        {
-          "note": "Eb5",
-          "beat": 0,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Db5",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "C5",
-          "beat": 2,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "C5",
-          "beat": 3,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Db5",
-          "beat": 4,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb4",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb4",
-          "beat": 6,
-          "dur": 2,
-          "motion": "="
-        }
-      ]
-    },
-    {
-      "section": "Intro",
-      "barNumber": 8,
-      "key": "Db",
-      "chord": "Bbm7",
-      "roman": "Db:vi7",
-      "dynamic": "mp",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7)",
-      "cue": "Intro · Bar 8 (Bbm7)",
-      "lh": [
-        {
-          "notes": [
-            "Bb2",
-            "Bb3"
-          ],
-          "beat": 4,
-          "dur": 4
-        }
-      ],
-      "rh": [
-        {
-          "note": "Bb4",
-          "beat": 2,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "C4",
-          "beat": 4,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Verse 1A",
-      "barNumber": 9,
-      "key": "Db",
-      "chord": "Db",
-      "roman": "Db:I",
-      "dynamic": "mp",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Db)",
-      "cue": "Verse 1A · Bar 9 (Db)",
-      "lh": [
-        {
-          "notes": [
-            "Db3",
-            "Ab3"
-          ],
-          "beat": 6,
-          "dur": 2
-        }
-      ],
-      "rh": [
-        {
-          "note": "Db4",
-          "beat": 4,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Db4",
-            "Eb4"
-          ],
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Eb4",
-            "F4"
-          ],
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "F4",
-          "beat": 7,
-          "dur": 1,
-          "motion": "="
-        }
-      ]
-    },
-    {
-      "section": "Verse 1A",
-      "barNumber": 10,
-      "key": "Db",
       "chord": "Ab/C | Bbm7",
       "roman": "Db:V/7 | Db:vi7",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab/C | Bbm7)",
-      "cue": "Verse 1A · Bar 10 (Ab/C | Bbm7)",
+      "lhLabel": "Full Piano (Ab/C | Bbm7)",
+      "cue": "Intro · Bar 7",
       "lh": [
         {
-          "notes": [
-            "C3",
-            "Ab3"
-          ],
-          "beat": 2,
-          "dur": 4
+          "note": "C3",
+          "beat": 1,
+          "dur": 3
         },
         {
-          "notes": [
-            "Bb2",
-            "F3"
-          ],
-          "beat": 6,
-          "dur": 2
+          "note": "F3",
+          "beat": 4,
+          "dur": 3
         },
         {
-          "note": "Bb3",
-          "beat": 7,
+          "note": "Bb2",
+          "beat": 7.5,
           "dur": 1
         }
       ],
       "rh": [
         {
+          "note": "Db5",
+          "beat": 0,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 1,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Bb4",
+            "C5"
+          ],
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "A4",
+          "beat": 4,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
           "note": "F4",
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb5",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb5",
+          "beat": 7,
+          "dur": 1,
+          "motion": "="
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Db5",
+            "beat": 0,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "C3",
+              "C5"
+            ],
+            "beat": 1,
+            "dur": 3
+          },
+          {
+            "notes": [
+              "Bb4",
+              "C5"
+            ],
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "F3",
+              "A4"
+            ],
+            "beat": 4,
+            "dur": 3
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 7,
+            "dur": 1
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
+    },
+    {
+      "section": "Intro",
+      "barNumber": 8,
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
+      "dynamic": "mp",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Intro · Bar 8",
+      "lh": [
+        {
+          "note": "Ab2",
+          "beat": 1.5,
+          "dur": 2
+        },
+        {
+          "note": "Gb2",
+          "beat": 3.5,
+          "dur": 5
+        }
+      ],
+      "rh": [
+        {
+          "note": "Db5",
+          "beat": 0,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 1,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Bb4",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 2,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Db5",
           "beat": 3,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "C5",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Bb4",
+          "beat": 4,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Bb4",
+          "beat": 5,
+          "dur": 3,
+          "motion": "="
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Db5",
+            "beat": 0,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 1,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Ab3",
+              "Bb4"
+            ],
+            "beat": 1.5,
+            "dur": 2
+          },
+          {
+            "note": "C5",
+            "beat": 2,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 3,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Gb3",
+              "C5"
+            ],
+            "beat": 3.5,
+            "dur": 5
+          },
+          {
+            "note": "Bb4",
+            "beat": 4,
+            "dur": 1
+          },
+          {
+            "note": "Bb4",
+            "beat": 5,
+            "dur": 3
+          }
+        ]
+      }
+    },
+    {
+      "section": "Verse 1A",
+      "barNumber": 9,
+      "key": "Db",
+      "chord": "Bbm7",
+      "roman": "Db:vi7",
+      "dynamic": "mp",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Bbm7)",
+      "cue": "Verse 1A · Bar 9",
+      "lh": [
+        {
+          "note": "Bb2",
+          "beat": 3,
+          "dur": 5
+        }
+      ],
+      "rh": [
+        {
+          "note": "Bb4",
+          "beat": 1.5,
           "dur": 1,
           "motion": "="
         },
         {
           "notes": [
-            "Eb4",
-            "F4"
+            "C4",
+            "Db4"
           ],
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Bb3",
+          "beat": 3,
+          "dur": 5,
+          "motion": "↓"
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Bb4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "C4",
+              "Db4"
+            ],
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb3",
+            "beat": 3,
+            "dur": 5
+          }
+        ]
+      }
+    },
+    {
+      "section": "Verse 1A",
+      "barNumber": 10,
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
+      "dynamic": "mp",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 1A · Bar 10",
+      "lh": [
+        {
+          "note": "Db3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Ab3",
+          "beat": 5,
+          "dur": 3
+        }
+      ],
+      "rh": [
+        {
+          "note": "Db4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Eb4",
           "beat": 4,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 4.5,
           "dur": 1,
           "motion": "="
         },
@@ -673,16 +997,25 @@
           "note": "F4",
           "beat": 5,
           "dur": 1,
-          "motion": "="
+          "motion": "↑"
         },
         {
-          "note": "Eb4",
-          "beat": 6,
+          "note": "Db4",
+          "beat": 5.5,
           "dur": 2,
           "motion": "↓"
         },
         {
-          "note": "Db4",
+          "notes": [
+            "F4",
+            "Ab4"
+          ],
+          "beat": 6,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
           "beat": 7,
           "dur": 1,
           "motion": "↓"
@@ -693,89 +1026,96 @@
       "section": "Verse 1A",
       "barNumber": 11,
       "key": "Db",
-      "chord": "Bbm7 | Gb",
-      "roman": "Db:vi7 | Db:IV",
+      "chord": "Ab/C | Bbm7",
+      "roman": "Db:V/7 | Db:vi7",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7 | Gb)",
-      "cue": "Verse 1A · Bar 11 (Bbm7 | Gb)",
+      "lhLabel": "Full Piano (Ab/C | Bbm7)",
+      "cue": "Verse 1A · Bar 11",
       "lh": [
         {
-          "notes": [
-            "Bb2",
-            "F3"
-          ],
-          "beat": 2,
+          "note": "C3",
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "Ab3",
+          "beat": 1,
+          "dur": 3
+        },
+        {
+          "note": "Bb2",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "F3",
+          "beat": 5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "F3",
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "note": "Bb3",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Gb2",
-            "Db3"
-          ],
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "Gb3",
-          "beat": 7,
-          "dur": 1
+          "beat": 5.5,
+          "dur": 3
         }
       ],
       "rh": [
         {
-          "note": "Db4",
-          "beat": 3,
+          "note": "Eb4",
+          "beat": 1.5,
           "dur": 1,
           "motion": "="
-        },
-        {
-          "notes": [
-            "Db4",
-            "Eb4"
-          ],
-          "beat": 4,
-          "dur": 1,
-          "motion": "↑"
         },
         {
           "notes": [
             "F4",
             "Ab4"
           ],
-          "beat": 5,
+          "beat": 2,
+          "dur": 3,
+          "motion": "↑"
+        },
+        {
+          "note": "F4",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 4,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Bb4",
+          "note": "Eb4",
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Bb4"
+          ],
           "beat": 6,
-          "dur": 1,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "notes": [
-            "Ab4",
-            "Bb4"
+            "Eb4",
+            "F4"
           ],
           "beat": 7,
           "dur": 1,
-          "motion": "="
+          "motion": "↓"
         }
       ]
     },
@@ -783,61 +1123,106 @@
       "section": "Verse 1A",
       "barNumber": 12,
       "key": "Db",
-      "chord": "Ab | Db",
-      "roman": "Db:V | Db:I",
+      "chord": "Bbm7 | Gb",
+      "roman": "Db:vi7 | Db:IV",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Db)",
-      "cue": "Verse 1A · Bar 12 (Ab | Db)",
+      "lhLabel": "Full Piano (Bbm7 | Gb)",
+      "cue": "Verse 1A · Bar 12",
       "lh": [
         {
-          "notes": [
-            "Ab2",
-            "Eb3"
-          ],
-          "beat": 2,
+          "note": "Bb2",
+          "beat": 0.5,
           "dur": 3
         },
         {
-          "note": "Ab3",
+          "note": "F3",
+          "beat": 1,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 1.5,
+          "dur": 1
+        },
+        {
+          "note": "F3",
           "beat": 3,
           "dur": 1
         },
         {
-          "note": "Ab3",
-          "beat": 4,
+          "note": "Bb3",
+          "beat": 3.5,
           "dur": 1
         },
         {
-          "note": "C4",
+          "note": "Gb2",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Db3",
           "beat": 5,
-          "dur": 1
+          "dur": 3
         },
         {
-          "notes": [
-            "Db3",
-            "Ab3"
-          ],
-          "beat": 6,
-          "dur": 2
+          "note": "Gb3",
+          "beat": 5.5,
+          "dur": 3
         }
       ],
       "rh": [
         {
-          "note": "Bb4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "="
+          "note": "Db4",
+          "beat": 0,
+          "dur": 2,
+          "motion": "↓"
         },
         {
-          "note": "Bb4",
-          "beat": 4,
+          "notes": [
+            "Db4",
+            "Ab4"
+          ],
+          "beat": 2,
+          "dur": 3,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 2.5,
           "dur": 1,
-          "motion": "="
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "↑"
         },
         {
           "note": "F4",
-          "beat": 5,
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Ab4"
+          ],
+          "beat": 4,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Bb4",
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 5.5,
           "dur": 1,
           "motion": "↓"
         },
@@ -847,12 +1232,12 @@
             "Bb4"
           ],
           "beat": 6,
-          "dur": 1,
+          "dur": 2,
           "motion": "↑"
         },
         {
-          "note": "Ab4",
-          "beat": 7,
+          "note": "Db4",
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
@@ -862,68 +1247,48 @@
       "section": "Verse 1A",
       "barNumber": 13,
       "key": "Db",
-      "chord": "Db | Gb",
-      "roman": "Db:I | Db:IV",
+      "chord": "Ab | Db",
+      "roman": "Db:V | Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Db | Gb)",
-      "cue": "Verse 1A · Bar 13 (Db | Gb)",
+      "lhLabel": "Full Piano (Ab | Db)",
+      "cue": "Verse 1A · Bar 13",
       "lh": [
         {
-          "notes": [
-            "Db3",
-            "Ab3"
-          ],
-          "beat": 2,
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 3
+        },
+        {
+          "note": "Eb3",
+          "beat": 1,
           "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 4,
+          "beat": 1.5,
           "dur": 1
         },
         {
-          "notes": [
-            "Gb2",
-            "Db3"
-          ],
-          "beat": 6,
-          "dur": 2
+          "note": "Ab3",
+          "beat": 3,
+          "dur": 1
         },
         {
-          "note": "Gb3",
-          "beat": 7,
-          "dur": 1
+          "note": "Db3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Ab3",
+          "beat": 5,
+          "dur": 3
         }
       ],
       "rh": [
         {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Db4",
-            "Eb4"
-          ],
-          "beat": 4,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "F4",
-            "Ab4"
-          ],
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
           "note": "Bb4",
-          "beat": 6,
+          "beat": 1.5,
           "dur": 1,
           "motion": "↑"
         },
@@ -932,9 +1297,75 @@
             "Ab4",
             "Bb4"
           ],
-          "beat": 7,
+          "beat": 2,
+          "dur": 3,
+          "motion": "="
+        },
+        {
+          "note": "Bb4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "="
+        },
+        {
+          "note": "Bb4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Eb4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "F4"
+          ],
+          "beat": 4,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Bb4",
+          "beat": 5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Ab4"
+          ],
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "note": "Ab4",
+          "beat": 6,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Db4",
+          "beat": 7,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↑"
         }
       ]
     },
@@ -942,88 +1373,116 @@
       "section": "Verse 1A",
       "barNumber": 14,
       "key": "Db",
-      "chord": "Ab | Fm7",
-      "roman": "Db:V | Db:iii7",
+      "chord": "Db | Gb",
+      "roman": "Db:I | Db:IV",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Fm7)",
-      "cue": "Verse 1A · Bar 14 (Ab | Fm7)",
+      "lhLabel": "Full Piano (Db | Gb)",
+      "cue": "Verse 1A · Bar 14",
       "lh": [
         {
-          "note": "Bb3",
-          "beat": 0,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab2",
-            "Eb3"
-          ],
-          "beat": 2,
+          "note": "Db3",
+          "beat": 0.5,
           "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "Ab3",
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "F2",
-            "F3"
-          ],
-          "beat": 6,
+          "beat": 1,
           "dur": 2
         },
         {
-          "note": "C4",
+          "note": "Ab3",
+          "beat": 2.5,
+          "dur": 1
+        },
+        {
+          "note": "Gb2",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Db3",
+          "beat": 5,
+          "dur": 3
+        },
+        {
+          "note": "Gb3",
+          "beat": 5.5,
+          "dur": 3
+        },
+        {
+          "note": "Bb3",
           "beat": 7,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Bb4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Bb4",
-          "beat": 4,
-          "dur": 1,
-          "motion": "="
-        },
-        {
           "note": "F4",
-          "beat": 5,
+          "beat": 0,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 1.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Ab4",
-          "beat": 6,
+          "notes": [
+            "Db4",
+            "Ab4"
+          ],
+          "beat": 2,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "notes": [
-            "F4",
-            "Ab4"
-          ],
-          "beat": 7,
+          "note": "Db4",
+          "beat": 2.5,
           "dur": 1,
-          "motion": "="
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Bb4",
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Ab4",
+            "Bb4"
+          ],
+          "beat": 6,
+          "dur": 2,
+          "motion": "↑"
         }
       ]
     },
@@ -1031,83 +1490,124 @@
       "section": "Verse 1A",
       "barNumber": 15,
       "key": "Db",
-      "chord": "Bbm7 | Ebm7",
-      "roman": "Db:vi7 | Db:ii7",
+      "chord": "Ab | Fm7",
+      "roman": "Db:V | Db:iii7",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7 | Ebm7)",
-      "cue": "Verse 1A · Bar 15 (Bbm7 | Ebm7)",
+      "lhLabel": "Full Piano (Ab | Fm7)",
+      "cue": "Verse 1A · Bar 15",
       "lh": [
         {
-          "note": "F3",
-          "beat": 0,
-          "dur": 1
-        },
-        {
-          "note": "F3",
-          "beat": 1,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Bb2",
-            "F3"
-          ],
-          "beat": 2,
+          "note": "Ab2",
+          "beat": 0.5,
           "dur": 4
         },
         {
-          "note": "Bb3",
+          "note": "Eb3",
+          "beat": 1,
+          "dur": 3
+        },
+        {
+          "note": "Ab3",
+          "beat": 1.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
           "beat": 3,
           "dur": 1
         },
         {
-          "note": "Bb3",
-          "beat": 4,
+          "note": "F2",
+          "beat": 4.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 5,
           "dur": 1
         },
         {
-          "notes": [
-            "Eb3",
-            "Bb3"
-          ],
-          "beat": 6,
-          "dur": 2
+          "note": "F3",
+          "beat": 7,
+          "dur": 1
         }
       ],
       "rh": [
+        {
+          "note": "Db4",
+          "beat": 0,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Bb4",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Ab4",
+            "Bb4"
+          ],
+          "beat": 2,
+          "dur": 3,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "Eb4",
+            "Bb4"
+          ],
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "C4",
+            "F4"
+          ],
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "F4"
+          ],
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Ab4",
+          "beat": 6,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "="
+        },
         {
           "notes": [
             "F4",
             "Bb4"
           ],
-          "beat": 1,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "F4",
-          "beat": 4,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Db4",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "F4",
-          "beat": 6,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↑"
-        },
-        {
-          "note": "Eb4",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
         }
       ]
     },
@@ -1115,62 +1615,106 @@
       "section": "Verse 1A",
       "barNumber": 16,
       "key": "Db",
-      "chord": "Ebm7 | Ab",
-      "roman": "Db:ii7 | Db:V",
+      "chord": "Bbm7 | Ebm7",
+      "roman": "Db:vi7 | Db:ii7",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ebm7 | Ab)",
-      "cue": "Verse 1A · Bar 16 (Ebm7 | Ab)",
+      "lhLabel": "Full Piano (Bbm7 | Ebm7)",
+      "cue": "Verse 1A · Bar 16",
       "lh": [
         {
-          "notes": [
-            "Eb3",
-            "Bb3"
-          ],
-          "beat": 2,
+          "note": "F3",
+          "beat": 0,
+          "dur": 1
+        },
+        {
+          "note": "Bb2",
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "F3",
+          "beat": 1,
           "dur": 3
         },
         {
-          "notes": [
-            "Ab2",
-            "Eb3"
-          ],
-          "beat": 6,
-          "dur": 2
+          "note": "Bb3",
+          "beat": 1.5,
+          "dur": 1
         },
         {
-          "note": "Ab3",
-          "beat": 7,
+          "note": "Bb3",
+          "beat": 3,
           "dur": 1
+        },
+        {
+          "note": "Eb3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Bb3",
+          "beat": 5,
+          "dur": 3
         }
       ],
       "rh": [
         {
           "note": "F4",
-          "beat": 4,
+          "beat": 0,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "note": "Ab4",
+          "beat": 2,
           "dur": 1,
           "motion": "↑"
-        },
-        {
-          "note": "Db4",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb3",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↓"
         },
         {
           "notes": [
-            "Eb4",
+            "Db4",
             "F4"
           ],
-          "beat": 7,
+          "beat": 2.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Db4",
+          "beat": 4,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 4.5,
           "dur": 1,
           "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "note": "Gb4",
+          "beat": 6,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 7,
+          "dur": 1,
+          "motion": "↓"
         }
       ]
     },
@@ -1178,109 +1722,63 @@
       "section": "Verse 1B",
       "barNumber": 17,
       "key": "Db",
-      "chord": "Ab | Db",
-      "roman": "Db:V | Db:I",
+      "chord": "Ebm7 | Ab",
+      "roman": "Db:ii7 | Db:V",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Db)",
-      "cue": "Verse 1B · Bar 17 (Ab | Db)",
+      "lhLabel": "Full Piano (Ebm7 | Ab)",
+      "cue": "Verse 1B · Bar 17",
       "lh": [
         {
-          "note": "Ab3",
-          "beat": 0,
-          "dur": 1
+          "note": "Eb3",
+          "beat": 0.5,
+          "dur": 4
         },
         {
-          "note": "Ab2",
-          "beat": 2,
+          "note": "Bb3",
+          "beat": 1,
           "dur": 3
         },
         {
-          "notes": [
-            "Db3",
-            "Ab3"
-          ],
-          "beat": 6,
-          "dur": 2
+          "note": "Ab2",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Eb3",
+          "beat": 5,
+          "dur": 3
+        },
+        {
+          "note": "Ab3",
+          "beat": 5.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 7,
+          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Db4",
-          "beat": 4,
+          "note": "Eb4",
+          "beat": 1.5,
           "dur": 1,
-          "motion": "↓"
+          "motion": "="
         },
         {
-          "notes": [
-            "Db4",
-            "Eb4"
-          ],
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Eb4",
-            "F4"
-          ],
-          "beat": 6,
-          "dur": 1,
+          "note": "Ab4",
+          "beat": 2,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "F4",
-          "beat": 7,
+          "beat": 2.5,
           "dur": 1,
-          "motion": "="
-        }
-      ]
-    },
-    {
-      "section": "Verse 1B",
-      "barNumber": 18,
-      "key": "Db",
-      "chord": "Ab/C | Bbm7",
-      "roman": "Db:V/7 | Db:vi7",
-      "dynamic": "mf",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab/C | Bbm7)",
-      "cue": "Verse 1B · Bar 18 (Ab/C | Bbm7)",
-      "lh": [
-        {
-          "note": "Ab3",
-          "beat": 0,
-          "dur": 2
+          "motion": "↓"
         },
-        {
-          "notes": [
-            "C3",
-            "Ab3"
-          ],
-          "beat": 2,
-          "dur": 4
-        },
-        {
-          "note": "Ab3",
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Bb2",
-            "F3"
-          ],
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "Bb3",
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
         {
           "note": "F4",
           "beat": 3,
@@ -1289,18 +1787,24 @@
         },
         {
           "notes": [
-            "Eb4",
-            "F4"
+            "Db4",
+            "Eb4"
           ],
           "beat": 4,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "Bb3",
+          "beat": 4.5,
           "dur": 1,
-          "motion": "="
+          "motion": "↓"
         },
         {
           "note": "F4",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
-          "motion": "="
+          "motion": "↑"
         },
         {
           "note": "Eb4",
@@ -1310,7 +1814,7 @@
         },
         {
           "note": "Db4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
@@ -1318,162 +1822,73 @@
     },
     {
       "section": "Verse 1B",
-      "barNumber": 19,
-      "key": "Db",
-      "chord": "Ab | Gb",
-      "roman": "Db:V | Db:IV",
-      "dynamic": "mf",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Gb)",
-      "cue": "Verse 1B · Bar 19 (Ab | Gb)",
-      "lh": [
-        {
-          "note": "Bb3",
-          "beat": 0,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab2",
-            "F3"
-          ],
-          "beat": 2,
-          "dur": 3
-        },
-        {
-          "note": "C4",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "Ab3",
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Gb2",
-            "Db3"
-          ],
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "Gb3",
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "notes": [
-            "Db4",
-            "Eb4"
-          ],
-          "beat": 4,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "F4",
-            "Ab4"
-          ],
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Ab4",
-            "Bb4"
-          ],
-          "beat": 7,
-          "dur": 1,
-          "motion": "="
-        }
-      ]
-    },
-    {
-      "section": "Verse 1B",
-      "barNumber": 20,
+      "barNumber": 18,
       "key": "Db",
       "chord": "Ab | Db",
       "roman": "Db:V | Db:I",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Db)",
-      "cue": "Verse 1B · Bar 20 (Ab | Db)",
+      "lhLabel": "Full Piano (Ab | Db)",
+      "cue": "Verse 1B · Bar 18",
       "lh": [
         {
-          "note": "Gb3",
-          "beat": 0,
-          "dur": 1
-        },
-        {
-          "note": "Bb3",
-          "beat": 1,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab2",
-            "Eb3"
-          ],
-          "beat": 2,
+          "note": "Ab2",
+          "beat": 0.5,
           "dur": 3
         },
         {
-          "note": "C4",
-          "beat": 3,
-          "dur": 1
+          "note": "Db3",
+          "beat": 4.5,
+          "dur": 4
         },
         {
           "note": "Ab3",
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "note": "C4",
           "beat": 5,
-          "dur": 1
+          "dur": 2
         },
         {
-          "notes": [
-            "Db3",
-            "Ab3"
-          ],
-          "beat": 6,
-          "dur": 2
+          "note": "Ab3",
+          "beat": 7,
+          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Bb4",
+          "note": "Eb4",
+          "beat": 0,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "Ab4"
+          ],
+          "beat": 0.5,
+          "dur": 3,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
           "beat": 3,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db4",
+          "beat": 3.5,
           "dur": 1,
           "motion": "="
         },
         {
-          "note": "Bb4",
+          "note": "Eb4",
           "beat": 4,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 4.5,
           "dur": 1,
           "motion": "="
         },
@@ -1481,6 +1896,259 @@
           "note": "F4",
           "beat": 5,
           "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "F4",
+            "Ab4"
+          ],
+          "beat": 6,
+          "dur": 2,
+          "motion": "↑"
+        }
+      ]
+    },
+    {
+      "section": "Verse 1B",
+      "barNumber": 19,
+      "key": "Db",
+      "chord": "Ab/C | Bbm7",
+      "roman": "Db:V/7 | Db:vi7",
+      "dynamic": "mf",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Ab/C | Bbm7)",
+      "cue": "Verse 1B · Bar 19",
+      "lh": [
+        {
+          "note": "C3",
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "Ab3",
+          "beat": 1,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 3,
+          "dur": 1
+        },
+        {
+          "note": "Bb2",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "F3",
+          "beat": 5,
+          "dur": 3
+        },
+        {
+          "note": "Bb3",
+          "beat": 5.5,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 7,
+          "dur": 1
+        }
+      ],
+      "rh": [
+        {
+          "note": "F4",
+          "beat": 0,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "F4"
+          ],
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "F4",
+            "Ab4"
+          ],
+          "beat": 2,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "F4",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "F4",
+            "Ab4"
+          ],
+          "beat": 4,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "Db4",
+          "beat": 6,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↓"
+        }
+      ]
+    },
+    {
+      "section": "Verse 1B",
+      "barNumber": 20,
+      "key": "Db",
+      "chord": "Ab | Gb",
+      "roman": "Db:V | Db:IV",
+      "dynamic": "mf",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Ab | Gb)",
+      "cue": "Verse 1B · Bar 20",
+      "lh": [
+        {
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 1,
+          "dur": 3
+        },
+        {
+          "note": "Ab3",
+          "beat": 2.5,
+          "dur": 1
+        },
+        {
+          "note": "Gb2",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Db3",
+          "beat": 5,
+          "dur": 3
+        },
+        {
+          "note": "Gb3",
+          "beat": 5.5,
+          "dur": 1
+        },
+        {
+          "note": "Gb3",
+          "beat": 7,
+          "dur": 1
+        }
+      ],
+      "rh": [
+        {
+          "note": "Ab4",
+          "beat": 0,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "C4",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Ab4"
+          ],
+          "beat": 2,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "F4"
+          ],
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Bb4"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 5.5,
+          "dur": 1,
           "motion": "↓"
         },
         {
@@ -1489,12 +2157,12 @@
             "Bb4"
           ],
           "beat": 6,
-          "dur": 1,
+          "dur": 2,
           "motion": "↑"
         },
         {
-          "note": "Ab4",
-          "beat": 7,
+          "note": "Db4",
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
@@ -1504,76 +2172,51 @@
       "section": "Verse 1B",
       "barNumber": 21,
       "key": "Db",
-      "chord": "Db | Gb",
-      "roman": "Db:I | Db:IV",
+      "chord": "Ab | Db",
+      "roman": "Db:V | Db:I",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Db | Gb)",
-      "cue": "Verse 1B · Bar 21 (Db | Gb)",
+      "lhLabel": "Full Piano (Ab | Db)",
+      "cue": "Verse 1B · Bar 21",
       "lh": [
         {
-          "notes": [
-            "Db3",
-            "Ab3"
-          ],
-          "beat": 2,
+          "note": "Bb3",
+          "beat": 0,
+          "dur": 1
+        },
+        {
+          "note": "Ab2",
+          "beat": 0.5,
           "dur": 3
         },
         {
-          "notes": [
-            "Ab3",
-            "C4"
-          ],
-          "beat": 4,
-          "dur": 1
+          "note": "Eb3",
+          "beat": 1,
+          "dur": 3
         },
         {
-          "note": "B3",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Gb2",
-            "Gb3"
-          ],
-          "beat": 6,
+          "note": "Ab3",
+          "beat": 3,
           "dur": 2
         },
         {
-          "note": "Bb3",
-          "beat": 7,
-          "dur": 1
+          "note": "Db3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Ab3",
+          "beat": 5,
+          "dur": 3
         }
       ],
       "rh": [
         {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "notes": [
-            "Db4",
-            "Eb4"
+            "C4",
+            "Bb4"
           ],
-          "beat": 4,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "F4",
-            "Ab4"
-          ],
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb4",
-          "beat": 6,
+          "beat": 1.5,
           "dur": 1,
           "motion": "↑"
         },
@@ -1582,9 +2225,81 @@
             "Ab4",
             "Bb4"
           ],
-          "beat": 7,
+          "beat": 2,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Bb4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "="
+        },
+        {
+          "note": "Bb4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "C4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "F4"
+          ],
+          "beat": 4,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "F4",
+            "Ab4"
+          ],
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Bb4",
+          "beat": 5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Ab4"
+          ],
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "Ab4"
+          ],
+          "beat": 6,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Db4",
+          "beat": 7,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↑"
         }
       ]
     },
@@ -1592,102 +2307,132 @@
       "section": "Verse 1B",
       "barNumber": 22,
       "key": "Db",
-      "chord": "Ab | Fm7",
-      "roman": "Db:V | Db:iii7",
+      "chord": "Db | Gb",
+      "roman": "Db:I | Db:IV",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Fm7)",
-      "cue": "Verse 1B · Bar 22 (Ab | Fm7)",
+      "lhLabel": "Full Piano (Db | Gb)",
+      "cue": "Verse 1B · Bar 22",
       "lh": [
         {
-          "note": "Gb3",
-          "beat": 0,
-          "dur": 2
+          "note": "Db3",
+          "beat": 0.5,
+          "dur": 3
         },
         {
-          "note": "Bb3",
+          "note": "Ab3",
           "beat": 1,
           "dur": 1
         },
         {
-          "notes": [
-            "Ab2",
-            "Eb3"
-          ],
-          "beat": 2,
-          "dur": 3
-        },
-        {
-          "note": "C4",
-          "beat": 3,
-          "dur": 1
-        },
-        {
           "note": "Ab3",
-          "beat": 4,
+          "beat": 2.5,
           "dur": 1
         },
         {
-          "note": "C4",
+          "note": "B3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
+          "note": "Gb2",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Gb3",
           "beat": 5,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "F2",
-            "F3"
-          ],
-          "beat": 6,
           "dur": 2
         },
         {
-          "note": "C4",
+          "note": "Bb3",
+          "beat": 5.5,
+          "dur": 1
+        },
+        {
+          "note": "Gb3",
           "beat": 7,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "F5",
+          "note": "Ab4",
           "beat": 0,
-          "dur": 3,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db4",
+          "beat": 2,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db4",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb4"
+          ],
+          "beat": 3,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4,
+          "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Bb4",
-          "beat": 3,
+          "beat": 4.5,
           "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb4",
-          "beat": 4,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "notes": [
-            "F4",
-            "Bb4"
-          ],
-          "beat": 5,
-          "dur": 1,
-          "motion": "="
+          "motion": "↑"
         },
         {
           "note": "Ab4",
-          "beat": 6,
+          "beat": 5.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "notes": [
-            "F4",
-            "Ab4"
+            "Gb4",
+            "Bb4"
           ],
+          "beat": 6,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "F5",
           "beat": 7,
           "dur": 1,
-          "motion": "="
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↓"
         }
       ]
     },
@@ -1695,90 +2440,129 @@
       "section": "Verse 1B",
       "barNumber": 23,
       "key": "Db",
-      "chord": "Bbm7 | Ebm7",
-      "roman": "Db:vi7 | Db:ii7",
+      "chord": "Ab | Fm7",
+      "roman": "Db:V | Db:iii7",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7 | Ebm7)",
-      "cue": "Verse 1B · Bar 23 (Bbm7 | Ebm7)",
+      "lhLabel": "Full Piano (Ab | Fm7)",
+      "cue": "Verse 1B · Bar 23",
       "lh": [
         {
-          "note": "F3",
+          "note": "Bb3",
           "beat": 0,
-          "dur": 2
+          "dur": 1
         },
         {
-          "notes": [
-            "Bb2",
-            "F3"
-          ],
-          "beat": 2,
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "Eb3",
+          "beat": 1,
           "dur": 3
         },
         {
-          "notes": [
-            "Bb3",
-            "C4"
-          ],
+          "note": "Ab3",
           "beat": 3,
           "dur": 1
         },
         {
-          "note": "Bb3",
-          "beat": 4,
+          "note": "F2",
+          "beat": 4.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 5,
           "dur": 1
         },
         {
-          "note": "Eb3",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "Bb3",
+          "note": "F3",
           "beat": 7,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Bb4",
-          "beat": 0,
+          "notes": [
+            "C4",
+            "Bb4"
+          ],
+          "beat": 1.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "F4",
-          "beat": 1,
-          "dur": 3,
-          "motion": "↓"
-        },
-        {
           "notes": [
-            "Bb3",
-            "F4"
+            "C4",
+            "Ab4",
+            "Bb4"
           ],
-          "beat": 4,
-          "dur": 1,
+          "beat": 2,
+          "dur": 2,
           "motion": "="
         },
         {
-          "note": "F4",
-          "beat": 5,
+          "note": "Bb4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "="
         },
         {
           "notes": [
             "Eb4",
+            "Bb4"
+          ],
+          "beat": 3.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "C4",
             "F4"
           ],
+          "beat": 4,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "F4"
+          ],
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Ab4",
           "beat": 6,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "="
         },
         {
-          "note": "Eb4",
+          "note": "Bb4",
           "beat": 7,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F4",
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
@@ -1788,81 +2572,127 @@
       "section": "Verse 1B",
       "barNumber": 24,
       "key": "Db",
-      "chord": "Ab | Db",
-      "roman": "Db:V | Db:I",
+      "chord": "Bbm7 | Ebm7",
+      "roman": "Db:vi7 | Db:ii7",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Db)",
-      "cue": "Verse 1B · Bar 24 (Ab | Db)",
+      "lhLabel": "Full Piano (Bbm7 | Ebm7)",
+      "cue": "Verse 1B · Bar 24",
       "lh": [
         {
-          "note": "Bb3",
-          "beat": 0,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab2",
-            "Eb3"
-          ],
-          "beat": 2,
+          "note": "Bb2",
+          "beat": 0.5,
           "dur": 3
         },
         {
-          "notes": [
-            "Ab3",
-            "C4"
-          ],
+          "note": "F3",
+          "beat": 1,
+          "dur": 3
+        },
+        {
+          "note": "Bb3",
+          "beat": 1.5,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
           "beat": 3,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab3",
-            "C4"
-          ],
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Db3",
-            "Ab3"
-          ],
-          "beat": 6,
           "dur": 2
+        },
+        {
+          "note": "Eb3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Bb3",
+          "beat": 5.5,
+          "dur": 2
+        },
+        {
+          "note": "Bb3",
+          "beat": 7,
+          "dur": 1
         }
       ],
       "rh": [
         {
-          "notes": [
-            "Db4",
-            "Eb4"
-          ],
-          "beat": 1,
+          "note": "F4",
+          "beat": 0,
           "dur": 3,
           "motion": "="
         },
         {
+          "note": "C4",
+          "beat": 2,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Bb3",
+            "Db4"
+          ],
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
           "note": "F4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "F4",
+            "Ab4"
+          ],
           "beat": 4,
           "dur": 1,
           "motion": "↑"
         },
         {
           "notes": [
-            "Bb3",
-            "Eb4"
+            "Eb4",
+            "F4"
           ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
           "beat": 5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "Gb4",
+          "beat": 6,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Db4",
-          "beat": 6,
-          "dur": 2,
-          "motion": "↓"
+          "notes": [
+            "Db4",
+            "Eb4"
+          ],
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
         }
       ]
     },
@@ -1870,64 +2700,113 @@
       "section": "Chorus 1",
       "barNumber": 25,
       "key": "Db",
-      "chord": "Db | Bbm7",
-      "roman": "Db:I | Db:vi7",
+      "chord": "Ab | Db",
+      "roman": "Db:V | Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Db | Bbm7)",
-      "cue": "Chorus 1 · Bar 25 (Db | Bbm7)",
+      "lhLabel": "Full Piano (Ab | Db)",
+      "cue": "Chorus 1 · Bar 25",
       "lh": [
         {
-          "note": "Db3",
-          "beat": 2,
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "Eb3",
+          "beat": 1,
           "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 3,
-          "dur": 2
-        },
-        {
-          "note": "Bb2",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "Bb3",
-          "beat": 7,
+          "beat": 1.5,
           "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
+          "note": "Db3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Ab3",
+          "beat": 5,
+          "dur": 3
         }
       ],
       "rh": [
         {
-          "note": "Db5",
+          "notes": [
+            "Eb4",
+            "Gb4"
+          ],
+          "beat": 0,
+          "dur": 3,
+          "motion": "↑"
+        },
+        {
+          "note": "C4",
+          "beat": 2,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "F4"
+          ],
+          "beat": 2.5,
+          "dur": 3,
+          "motion": "↑"
+        },
+        {
+          "note": "Bb3",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb4"
+          ],
           "beat": 4,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Eb5",
+          "note": "Db4",
           "beat": 5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 5.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "notes": [
-            "Db5",
-            "F5"
-          ],
+          "note": "Ab4",
           "beat": 6,
-          "dur": 1,
+          "dur": 2,
           "motion": "↑"
         },
         {
-          "notes": [
-            "Bb4",
-            "Db5"
-          ],
+          "note": "Db4",
           "beat": 7,
           "dur": 1,
           "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↑"
         }
       ]
     },
@@ -1935,147 +2814,36 @@
       "section": "Chorus 1",
       "barNumber": 26,
       "key": "Db",
-      "chord": "Ab | Fm7",
-      "roman": "Db:V | Db:iii7",
+      "chord": "Db | Bbm7",
+      "roman": "Db:I | Db:vi7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Fm7)",
-      "cue": "Chorus 1 · Bar 26 (Ab | Fm7)",
+      "lhLabel": "Full Piano (Db | Bbm7)",
+      "cue": "Chorus 1 · Bar 26",
       "lh": [
         {
-          "note": "Ab2",
-          "beat": 2,
+          "note": "Db3",
+          "beat": 0.5,
           "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab3",
-            "C4"
-          ],
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "note": "F2",
-          "beat": 6,
+          "beat": 2,
           "dur": 2
         },
         {
-          "notes": [
-            "F3",
-            "C4"
-          ],
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Gb4",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Gb4",
-            "F5"
-          ],
-          "beat": 1,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "F5",
-            "Gb5"
-          ],
-          "beat": 2,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Eb5",
-            "F5"
-          ],
-          "beat": 3,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "C5",
-            "Eb5"
-          ],
-          "beat": 6,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Ab4",
-            "C5"
-          ],
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Chorus 1",
-      "barNumber": 27,
-      "key": "Db",
-      "chord": "Bbm7 | Ebm7",
-      "roman": "Db:vi7 | Db:ii7",
-      "dynamic": "f",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7 | Ebm7)",
-      "cue": "Chorus 1 · Bar 27 (Bbm7 | Ebm7)",
-      "lh": [
-        {
-          "note": "F3",
-          "beat": 0,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Bb2",
-            "Bb3"
-          ],
-          "beat": 2,
-          "dur": 3
-        },
-        {
-          "note": "F3",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "F3",
-            "Bb3"
-          ],
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Eb3",
-            "Bb3"
-          ],
-          "beat": 6,
-          "dur": 2
+          "note": "Bb2",
+          "beat": 4.5,
+          "dur": 4
         },
         {
           "note": "Bb3",
-          "beat": 7,
+          "beat": 6,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 6.5,
           "dur": 1
         }
       ],
@@ -2083,6 +2851,27 @@
         {
           "note": "F4",
           "beat": 0,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 0.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Db5"
+          ],
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3,
           "dur": 1,
           "motion": "↓"
         },
@@ -2091,51 +2880,217 @@
             "F4",
             "Eb5"
           ],
-          "beat": 1,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↑"
         },
         {
+          "note": "Ab4",
+          "beat": 4,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
           "notes": [
-            "Db5",
-            "Eb5"
+            "F4",
+            "Bb4",
+            "F5"
           ],
-          "beat": 2,
+          "beat": 4.5,
+          "dur": 3,
+          "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Bb4",
+          "beat": 6,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Bb4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "="
         },
         {
           "notes": [
-            "C5",
-            "Db5"
-          ],
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Db5",
-            "Eb5"
-          ],
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Eb5",
-            "F5"
+            "Db4",
+            "Gb4"
           ],
           "beat": 7,
           "dur": 1,
           "motion": "↓"
+        },
+        {
+          "notes": [
+            "F4",
+            "Gb4"
+          ],
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
+        }
+      ]
+    },
+    {
+      "section": "Chorus 1",
+      "barNumber": 27,
+      "key": "Db",
+      "chord": "Ab | Fm7",
+      "roman": "Db:V | Db:iii7",
+      "dynamic": "f",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Ab | Fm7)",
+      "cue": "Chorus 1 · Bar 27",
+      "lh": [
+        {
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 3
+        },
+        {
+          "note": "Ab3",
+          "beat": 2,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 3,
+          "dur": 1
+        },
+        {
+          "note": "F2",
+          "beat": 4.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 6,
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 7,
+          "dur": 1
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "Bb4",
+            "F5"
+          ],
+          "beat": 0,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "Ab4",
+            "F5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Gb5",
+          "beat": 1,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F5",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb5",
+          "beat": 2,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "note": "C4",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "F4",
+            "Ab4",
+            "Eb5"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "C5",
+          "beat": 5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Ab4",
+          "beat": 6,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "Ab4"
+          ],
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "F4",
+          "beat": 7,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
         }
       ]
     },
@@ -2143,53 +3098,100 @@
       "section": "Chorus 1",
       "barNumber": 28,
       "key": "Db",
-      "chord": "Bbm7 | Fm7",
-      "roman": "Db:vi7 | Db:iii7",
+      "chord": "Bbm7 | Ebm7",
+      "roman": "Db:vi7 | Db:ii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7 | Fm7)",
-      "cue": "Chorus 1 · Bar 28 (Bbm7 | Fm7)",
+      "lhLabel": "Full Piano (Bbm7 | Ebm7)",
+      "cue": "Chorus 1 · Bar 28",
       "lh": [
         {
-          "note": "Bb3",
-          "beat": 1,
-          "dur": 2
+          "notes": [
+            "Bb2",
+            "Bb3"
+          ],
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "F3",
+          "beat": 2,
+          "dur": 1
         },
         {
           "note": "Bb3",
-          "beat": 4,
+          "beat": 2.5,
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 3,
           "dur": 1
         },
         {
           "notes": [
-            "F2",
-            "C3"
-          ],
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "notes": [
-            "F3",
+            "Eb3",
             "Bb3"
           ],
-          "beat": 7,
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Bb3",
+          "beat": 6,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Bb4",
+          "notes": [
+            "Ab4",
+            "Eb5"
+          ],
+          "beat": 0,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Ab4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Db5",
+          "beat": 1,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db5",
           "beat": 2,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "notes": [
-            "C5",
+            "Db4",
             "Db5"
           ],
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↑"
         },
@@ -2200,10 +3202,33 @@
           "motion": "↑"
         },
         {
-          "note": "F5",
-          "beat": 5,
-          "dur": 3,
+          "note": "Bb5",
+          "beat": 4.5,
+          "dur": 2,
           "motion": "↑"
+        },
+        {
+          "note": "F5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F5",
+          "beat": 6,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "Eb4",
+            "F4",
+            "Gb4",
+            "Eb5"
+          ],
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "↓"
         }
       ]
     },
@@ -2211,88 +3236,70 @@
       "section": "Chorus 1",
       "barNumber": 29,
       "key": "Db",
-      "chord": "Fm7 | Bbm7",
-      "roman": "Db:iii7 | Db:vi7",
+      "chord": "Bbm7 | Fm7",
+      "roman": "Db:vi7 | Db:iii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Fm7 | Bbm7)",
-      "cue": "Chorus 1 · Bar 29 (Fm7 | Bbm7)",
+      "lhLabel": "Full Piano (Bbm7 | Fm7)",
+      "cue": "Chorus 1 · Bar 29",
       "lh": [
         {
-          "note": "F3",
+          "note": "Bb3",
           "beat": 0,
-          "dur": 1
+          "dur": 2
         },
         {
-          "notes": [
-            "Bb3",
-            "C4"
-          ],
-          "beat": 1,
+          "note": "Bb3",
+          "beat": 2.5,
           "dur": 1
         },
         {
           "note": "F2",
-          "beat": 2,
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "C3",
+          "beat": 5,
           "dur": 3
         },
         {
           "note": "F3",
-          "beat": 3,
+          "beat": 5.5,
           "dur": 1
         },
         {
-          "notes": [
-            "F3",
-            "A3"
-          ],
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "A3",
-            "C4"
-          ],
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Bb2",
-            "Bb3"
-          ],
+          "note": "Bb3",
           "beat": 6,
-          "dur": 2
+          "dur": 1
         },
         {
-          "notes": [
-            "F3",
-            "Bb3"
-          ],
+          "note": "F3",
           "beat": 7,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 7.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Db5",
-          "beat": 4,
-          "dur": 1,
+          "notes": [
+            "Eb4",
+            "Bb4"
+          ],
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
           "notes": [
-            "Db5",
-            "F5"
+            "Gb4",
+            "C5"
           ],
-          "beat": 6,
+          "beat": 1.5,
           "dur": 1,
           "motion": "↑"
         },
@@ -2301,7 +3308,28 @@
             "Bb4",
             "Db5"
           ],
-          "beat": 7,
+          "beat": 2,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "Eb5"
+          ],
+          "beat": 3,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F5",
+          "beat": 4,
+          "dur": 4,
+          "motion": "↑"
+        },
+        {
+          "note": "C4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         }
@@ -2311,118 +3339,36 @@
       "section": "Chorus 1",
       "barNumber": 30,
       "key": "Db",
-      "chord": "Ab | Fm7",
-      "roman": "Db:V | Db:iii7",
+      "chord": "Fm7 | Bbm7",
+      "roman": "Db:iii7 | Db:vi7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Fm7)",
-      "cue": "Chorus 1 · Bar 30 (Ab | Fm7)",
+      "lhLabel": "Full Piano (Fm7 | Bbm7)",
+      "cue": "Chorus 1 · Bar 30",
       "lh": [
         {
-          "note": "F3",
-          "beat": 1,
-          "dur": 1
-        },
-        {
-          "note": "Ab2",
-          "beat": 2,
+          "note": "F2",
+          "beat": 0.5,
           "dur": 3
         },
         {
           "note": "F3",
-          "beat": 3,
-          "dur": 2
-        },
-        {
-          "notes": [
-            "Ab3",
-            "C4"
-          ],
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "note": "F2",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "notes": [
-            "F3",
-            "C4"
-          ],
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Gb4",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Gb4",
-            "F5"
-          ],
-          "beat": 1,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "F5",
-            "Gb5"
-          ],
           "beat": 2,
-          "dur": 1,
-          "motion": "↑"
+          "dur": 1
         },
         {
-          "notes": [
-            "Eb5",
-            "F5"
-          ],
-          "beat": 3,
-          "dur": 2,
-          "motion": "↓"
+          "note": "A3",
+          "beat": 2.5,
+          "dur": 1
         },
-        {
-          "notes": [
-            "C5",
-            "Eb5"
-          ],
-          "beat": 6,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Ab4",
-            "C5"
-          ],
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Chorus 1",
-      "barNumber": 31,
-      "key": "Db",
-      "chord": "Bbm7 | Gb",
-      "roman": "Db:vi7 | Db:IV",
-      "dynamic": "f",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7 | Gb)",
-      "cue": "Chorus 1 · Bar 31 (Bbm7 | Gb)",
-      "lh": [
         {
           "note": "F3",
-          "beat": 1,
+          "beat": 3,
+          "dur": 2
+        },
+        {
+          "note": "A3",
+          "beat": 3.5,
           "dur": 1
         },
         {
@@ -2430,400 +3376,151 @@
             "Bb2",
             "Bb3"
           ],
-          "beat": 2,
-          "dur": 3
+          "beat": 4.5,
+          "dur": 4
         },
         {
           "note": "F3",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "F3",
-            "Bb3"
-          ],
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "note": "Gb2",
           "beat": 6,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 6.5,
           "dur": 2
         },
         {
-          "notes": [
-            "Gb3",
-            "Bb3"
-          ],
-          "beat": 7,
+          "note": "F3",
+          "beat": 7.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "F4",
+          "note": "C4",
           "beat": 0,
           "dur": 1,
-          "motion": "↓"
+          "motion": "="
+        },
+        {
+          "note": "F4",
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↑"
         },
         {
           "notes": [
             "F4",
-            "Eb5"
+            "Db5"
           ],
-          "beat": 1,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "notes": [
-            "Db5",
+            "C4",
             "Eb5"
           ],
-          "beat": 2,
+          "beat": 3.5,
           "dur": 1,
-          "motion": "="
+          "motion": "↑"
         },
         {
-          "notes": [
-            "C5",
-            "Db5"
-          ],
-          "beat": 3,
+          "note": "F4",
+          "beat": 4,
           "dur": 1,
           "motion": "↓"
         },
         {
           "notes": [
             "F4",
-            "Db5"
+            "F5"
           ],
-          "beat": 5,
-          "dur": 1,
-          "motion": "="
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
         },
         {
-          "note": "Gb4",
-          "beat": 6,
+          "note": "Db5",
+          "beat": 5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Db5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Bb4",
+          "beat": 6,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "F4",
+            "Bb4"
+          ],
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Gb4",
           "beat": 7,
           "dur": 1,
-          "motion": "↑"
+          "motion": "↓"
+        },
+        {
+          "note": "Gb4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
         }
       ]
     },
     {
       "section": "Chorus 1",
-      "barNumber": 32,
-      "key": "Db",
-      "chord": "Ab | Db",
-      "roman": "Db:V | Db:I",
-      "dynamic": "f",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Db)",
-      "cue": "Chorus 1 · Bar 32 (Ab | Db)",
-      "lh": [
-        {
-          "note": "Gb3",
-          "beat": 1,
-          "dur": 1
-        },
-        {
-          "note": "Ab2",
-          "beat": 2,
-          "dur": 3
-        },
-        {
-          "note": "Ab3",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "note": "Ab3",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "note": "Db3",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "Ab3",
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Db5",
-          "beat": 2,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "C5",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb4",
-          "beat": 4,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "C5",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Db5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        }
-      ]
-    },
-    {
-      "section": "Interlude",
-      "barNumber": 33,
-      "key": "Db",
-      "chord": "Bbm7",
-      "roman": "Db:vi7",
-      "dynamic": "mp",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7)",
-      "cue": "Interlude · Bar 33 (Bbm7)",
-      "lh": [
-        {
-          "note": "Bb2",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "notes": [
-            "F3",
-            "Bb3"
-          ],
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Bb4",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Interlude",
-      "barNumber": 34,
+      "barNumber": 31,
       "key": "Db",
       "chord": "Ab | Fm7",
       "roman": "Db:V | Db:iii7",
-      "dynamic": "mp",
+      "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Fm7)",
-      "cue": "Interlude · Bar 34 (Ab | Fm7)",
+      "lhLabel": "Full Piano (Ab | Fm7)",
+      "cue": "Chorus 1 · Bar 31",
       "lh": [
         {
           "note": "Ab2",
-          "beat": 2,
+          "beat": 0.5,
           "dur": 3
         },
         {
           "note": "F3",
-          "beat": 3,
-          "dur": 2
-        },
-        {
-          "note": "C4",
-          "beat": 4,
-          "dur": 2
-        },
-        {
-          "note": "F2",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "notes": [
-            "F3",
-            "C4"
-          ],
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Bb4",
-          "beat": 0,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Bb4",
-          "beat": 1,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Bb4",
-          "beat": 2,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "C5",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Eb5",
-          "beat": 4,
-          "dur": 3,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab4",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Interlude",
-      "barNumber": 35,
-      "key": "Db",
-      "chord": "Bbm7 | Ebm7",
-      "roman": "Db:vi7 | Db:ii7",
-      "dynamic": "mp",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7 | Ebm7)",
-      "cue": "Interlude · Bar 35 (Bbm7 | Ebm7)",
-      "lh": [
-        {
-          "note": "F3",
-          "beat": 0,
-          "dur": 2
-        },
-        {
-          "note": "C4",
-          "beat": 1,
-          "dur": 1
-        },
-        {
-          "note": "Bb2",
-          "beat": 2,
-          "dur": 3
-        },
-        {
-          "notes": [
-            "F3",
-            "Bb3"
-          ],
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "F3",
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "note": "Eb3",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "Bb3",
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Ab4",
-          "beat": 0,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Ab4",
-          "beat": 2,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Bb4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Db5",
-          "beat": 4,
-          "dur": 4,
-          "motion": "↑"
-        }
-      ]
-    },
-    {
-      "section": "Interlude",
-      "barNumber": 36,
-      "key": "Db",
-      "chord": "Ab | Db",
-      "roman": "Db:V | Db:I",
-      "dynamic": "mp",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Db)",
-      "cue": "Interlude · Bar 36 (Ab | Db)",
-      "lh": [
-        {
-          "note": "Ab2",
-          "beat": 2,
-          "dur": 3
-        },
-        {
-          "notes": [
-            "Eb3",
-            "Ab3"
-          ],
-          "beat": 3,
-          "dur": 2
-        },
-        {
-          "note": "C4",
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "note": "Db3",
-          "beat": 6,
+          "beat": 1.5,
           "dur": 2
         },
         {
           "note": "Ab3",
-          "beat": 7,
+          "beat": 3,
+          "dur": 1
+        },
+        {
+          "note": "F2",
+          "beat": 4.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 6,
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 7.5,
           "dur": 1
         }
       ],
@@ -2835,36 +3532,729 @@
           "motion": "↑"
         },
         {
-          "note": "Eb5",
+          "notes": [
+            "Eb4",
+            "Ab4",
+            "F5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Gb5",
           "beat": 1,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F5",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb5",
+          "beat": 2,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "note": "C4",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "F4",
+            "Eb5"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "C5",
+          "beat": 5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Ab4",
+          "beat": 6,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "F4",
+            "Ab4"
+          ],
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "F4",
+          "beat": 7,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
+        }
+      ]
+    },
+    {
+      "section": "Chorus 1",
+      "barNumber": 32,
+      "key": "Db",
+      "chord": "Bbm7 | Gb",
+      "roman": "Db:vi7 | Db:IV",
+      "dynamic": "f",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Bbm7 | Gb)",
+      "cue": "Chorus 1 · Bar 32",
+      "lh": [
+        {
+          "notes": [
+            "Bb2",
+            "Bb3"
+          ],
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "F3",
+          "beat": 2,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 2.5,
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 3,
+          "dur": 1
+        },
+        {
+          "note": "Gb2",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Gb3",
+          "beat": 6,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 6.5,
+          "dur": 2
+        },
+        {
+          "note": "Gb3",
+          "beat": 7.5,
+          "dur": 1
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "F4",
+            "Ab4",
+            "Eb5"
+          ],
+          "beat": 0,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "F4",
+            "Ab4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Db5",
+          "beat": 1,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 1.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Db5",
           "beat": 2,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "F4",
+            "Ab4"
+          ],
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Db4",
+            "F4",
+            "Db5"
+          ],
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F4",
+          "beat": 4,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Gb4"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 6,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Gb4",
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "↓"
+        }
+      ]
+    },
+    {
+      "section": "Interlude",
+      "barNumber": 33,
+      "key": "Db",
+      "chord": "Ab | Db",
+      "roman": "Db:V | Db:I",
+      "dynamic": "mp",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Ab | Db)",
+      "cue": "Interlude · Bar 33",
+      "lh": [
+        {
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 3
+        },
+        {
+          "note": "Ab3",
+          "beat": 2,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
+          "note": "Db3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Ab3",
+          "beat": 6,
+          "dur": 2
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "C4",
+            "Eb4",
+            "Ab4",
+            "Db5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "C5",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb4",
+            "Ab4",
+            "Bb4"
+          ],
+          "beat": 2.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "F4",
+            "Ab4",
+            "Db5"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 7,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↑"
+        }
+      ]
+    },
+    {
+      "section": "Interlude",
+      "barNumber": 34,
+      "key": "Db",
+      "chord": "Bbm7",
+      "roman": "Db:vi7",
+      "dynamic": "mp",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Bbm7)",
+      "cue": "Interlude · Bar 34",
+      "lh": [
+        {
+          "note": "Bb2",
+          "beat": 4.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 5.5,
+          "dur": 3
+        },
+        {
+          "note": "Bb3",
+          "beat": 6,
+          "dur": 2
+        }
+      ],
+      "rh": [
+        {
+          "note": "Gb4",
+          "beat": 0,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "F4"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Ab4",
+            "Bb4"
+          ],
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Bb4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Bb4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
+    },
+    {
+      "section": "Interlude",
+      "barNumber": 35,
+      "key": "Db",
+      "chord": "Ab | Fm7",
+      "roman": "Db:V | Db:iii7",
+      "dynamic": "mp",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Ab | Fm7)",
+      "cue": "Interlude · Bar 35",
+      "lh": [
+        {
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "F3",
+          "beat": 1.5,
+          "dur": 2
+        },
+        {
+          "note": "F2",
+          "beat": 4.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 5.5,
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 7,
+          "dur": 1
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "F4",
+            "Bb4"
+          ],
+          "beat": 0,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Bb4",
+          "beat": 0.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "C5",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "Db5"
+          ],
+          "beat": 2,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 3,
+          "dur": 3,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "Ab4",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "C4",
+            "Ab4"
+          ],
+          "beat": 6,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "F4",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Ab4",
+          "beat": 7,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "C4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↓"
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Bb4",
+            "beat": 0,
+            "dur": 1
+          },
+          {
+            "note": "Bb4",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 2,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 3,
+            "dur": 3
+          },
+          {
+            "note": "Ab4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 6,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 7,
+            "dur": 1
+          }
+        ]
+      }
+    },
+    {
+      "section": "Interlude",
+      "barNumber": 36,
+      "key": "Db",
+      "chord": "Bbm7 | Ebm7",
+      "roman": "Db:vi7 | Db:ii7",
+      "dynamic": "mp",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Bbm7 | Ebm7)",
+      "cue": "Interlude · Bar 36",
+      "lh": [
+        {
+          "note": "Bb2",
+          "beat": 0.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 1.5,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 2,
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 3,
+          "dur": 1
+        },
+        {
+          "note": "Eb3",
+          "beat": 4.5,
+          "dur": 3
+        },
+        {
+          "note": "Bb3",
+          "beat": 6,
+          "dur": 2
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "F4",
+            "Ab4"
+          ],
+          "beat": 0,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 0.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Bb4",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "C5",
+          "beat": 2,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Db5",
           "beat": 3,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Eb5",
-          "beat": 4,
-          "dur": 1,
+          "dur": 4,
           "motion": "↑"
         },
         {
-          "note": "Ab4",
-          "beat": 5,
+          "note": "F4",
+          "beat": 3.5,
           "dur": 1,
           "motion": "↓"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "Gb4"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Gb4",
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "F5",
+          "beat": 7,
+          "dur": 1,
+          "motion": "↑"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Ab4",
+            "beat": 0,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 2,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 3,
+            "dur": 4
+          },
+          {
+            "note": "F5",
+            "beat": 7,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
@@ -2874,100 +4264,169 @@
       "roman": "Db:V | Db:I",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Db)",
-      "cue": "Verse 2 · Bar 37 (Ab | Db)",
+      "lhLabel": "Full Piano (Ab | Db)",
+      "cue": "Verse 2 · Bar 37",
       "lh": [
         {
-          "note": "Ab3",
-          "beat": 1,
+          "note": "Ab2",
+          "beat": 0.5,
           "dur": 3
         },
         {
+          "note": "Eb3",
+          "beat": 1.5,
+          "dur": 2
+        },
+        {
           "note": "Ab3",
-          "beat": 4,
+          "beat": 2,
+          "dur": 2
+        },
+        {
+          "note": "Db3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Ab3",
+          "beat": 6,
           "dur": 1
         },
         {
-          "notes": [
-            "Db3",
-            "Ab3"
-          ],
-          "beat": 6,
-          "dur": 2
+          "note": "Ab3",
+          "beat": 7.5,
+          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Db4",
-          "beat": 4,
+          "note": "Eb5",
+          "beat": 0,
           "dur": 1,
           "motion": "↓"
         },
         {
           "notes": [
-            "Db4",
-            "Eb4"
+            "C4",
+            "Ab4"
           ],
-          "beat": 5,
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "Db5",
+          "beat": 1,
           "dur": 1,
           "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 2,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "C4",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
         },
         {
           "notes": [
             "Eb4",
-            "F4"
+            "Eb5"
           ],
-          "beat": 6,
-          "dur": 1,
+          "beat": 3,
+          "dur": 2,
           "motion": "↑"
         },
         {
-          "note": "F4",
-          "beat": 7,
+          "note": "Ab4",
+          "beat": 3.5,
           "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4,
+          "dur": 2,
           "motion": "="
+        },
+        {
+          "notes": [
+            "Db4",
+            "F4"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb5",
+            "beat": 0,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 1,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 2,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 3,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 4,
+            "dur": 2
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 38,
       "key": "Db",
-      "chord": "Ab/C | Bbm7",
-      "roman": "Db:V/7 | Db:vi7",
+      "chord": "Ab | Db",
+      "roman": "Db:V | Db:I",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab/C | Bbm7)",
-      "cue": "Verse 2 · Bar 38 (Ab/C | Bbm7)",
+      "lhLabel": "Full Piano (Ab | Db)",
+      "cue": "Verse 2 · Bar 38",
       "lh": [
         {
           "note": "Ab3",
-          "beat": 0,
-          "dur": 2
+          "beat": 2.5,
+          "dur": 1
         },
         {
-          "notes": [
-            "C3",
-            "Ab3"
-          ],
-          "beat": 2,
+          "note": "Db3",
+          "beat": 4.5,
           "dur": 4
         },
         {
           "note": "Ab3",
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Bb2",
-            "F3"
-          ],
-          "beat": 6,
+          "beat": 5,
           "dur": 2
         },
         {
-          "note": "Bb3",
+          "note": "Ab3",
           "beat": 7,
           "dur": 1
         }
@@ -2975,16 +4434,34 @@
       "rh": [
         {
           "note": "F4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "="
+          "beat": 0,
+          "dur": 3,
+          "motion": "↑"
         },
         {
           "notes": [
-            "Eb4",
-            "F4"
+            "Db4",
+            "Ab4"
           ],
+          "beat": 3,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
           "beat": 4,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 4.5,
           "dur": 1,
           "motion": "="
         },
@@ -2992,16 +4469,22 @@
           "note": "F4",
           "beat": 5,
           "dur": 1,
-          "motion": "="
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
         },
         {
           "notes": [
-            "Db4",
-            "Eb4"
+            "F4",
+            "Ab4"
           ],
           "beat": 6,
           "dur": 2,
-          "motion": "↓"
+          "motion": "↑"
         }
       ]
     },
@@ -3009,260 +4492,348 @@
       "section": "Verse 2",
       "barNumber": 39,
       "key": "Db",
-      "chord": "Ab | Gb",
-      "roman": "Db:V | Db:IV",
+      "chord": "Ab/C | Bbm7",
+      "roman": "Db:V/7 | Db:vi7",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Gb)",
-      "cue": "Verse 2 · Bar 39 (Ab | Gb)",
+      "lhLabel": "Full Piano (Ab/C | Bbm7)",
+      "cue": "Verse 2 · Bar 39",
       "lh": [
         {
-          "note": "Bb3",
-          "beat": 0,
-          "dur": 1
+          "note": "C3",
+          "beat": 0.5,
+          "dur": 4
         },
         {
-          "notes": [
-            "Ab2",
-            "F3"
-          ],
-          "beat": 2,
-          "dur": 3
+          "note": "Ab3",
+          "beat": 1,
+          "dur": 2
         },
         {
-          "note": "C4",
+          "note": "Ab3",
           "beat": 3,
           "dur": 1
         },
         {
-          "note": "Ab3",
-          "beat": 4,
-          "dur": 1
+          "note": "Bb2",
+          "beat": 4.5,
+          "dur": 4
         },
         {
-          "note": "C4",
+          "note": "F3",
           "beat": 5,
+          "dur": 3
+        },
+        {
+          "note": "Bb3",
+          "beat": 5.5,
           "dur": 1
         },
         {
-          "notes": [
-            "Gb2",
-            "Db3"
-          ],
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "Gb3",
+          "note": "Bb3",
           "beat": 7,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 1,
+          "note": "F4",
+          "beat": 0,
+          "dur": 2,
           "motion": "↓"
         },
         {
           "notes": [
-            "Db4",
-            "Eb4"
+            "Eb4",
+            "F4"
           ],
-          "beat": 4,
+          "beat": 1.5,
           "dur": 1,
-          "motion": "↑"
+          "motion": "="
         },
         {
           "notes": [
             "F4",
             "Ab4"
           ],
-          "beat": 5,
-          "dur": 1,
+          "beat": 2,
+          "dur": 2,
           "motion": "↑"
         },
         {
-          "note": "Bb4",
-          "beat": 6,
+          "note": "F4",
+          "beat": 2.5,
           "dur": 1,
-          "motion": "↑"
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "="
         },
         {
           "notes": [
-            "Ab4",
-            "Bb4"
+            "F4",
+            "Ab4"
           ],
-          "beat": 7,
+          "beat": 4,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db4",
+          "beat": 5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "note": "Db4",
+          "beat": 6,
           "dur": 1,
           "motion": "="
+        },
+        {
+          "note": "Eb4",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Db5",
+            "beat": 4.5,
+            "dur": 2
+          },
+          {
+            "note": "Db5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 40,
       "key": "Db",
-      "chord": "Ab | Db",
-      "roman": "Db:V | Db:I",
+      "chord": "Ab | Gb",
+      "roman": "Db:V | Db:IV",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Db)",
-      "cue": "Verse 2 · Bar 40 (Ab | Db)",
+      "lhLabel": "Full Piano (Ab | Gb)",
+      "cue": "Verse 2 · Bar 40",
       "lh": [
         {
-          "note": "Gb3",
-          "beat": 0,
-          "dur": 1
-        },
-        {
-          "note": "Bb3",
-          "beat": 1,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab2",
-            "Eb3"
-          ],
-          "beat": 2,
+          "note": "Ab2",
+          "beat": 0.5,
           "dur": 3
         },
         {
-          "note": "C4",
-          "beat": 3,
-          "dur": 1
+          "note": "F3",
+          "beat": 1,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 4,
+          "beat": 2.5,
           "dur": 1
         },
         {
-          "note": "C4",
+          "note": "Gb2",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Db3",
           "beat": 5,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Db3",
-            "Ab3"
-          ],
-          "beat": 6,
-          "dur": 2
-        }
-      ],
-      "rh": [
-        {
-          "note": "Bb4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Bb4",
-          "beat": 4,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "F4",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Ab4",
-            "Bb4"
-          ],
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab4",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Verse 2",
-      "barNumber": 41,
-      "key": "Db",
-      "chord": "Db | Gb",
-      "roman": "Db:I | Db:IV",
-      "dynamic": "mf",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Db | Gb)",
-      "cue": "Verse 2 · Bar 41 (Db | Gb)",
-      "lh": [
-        {
-          "notes": [
-            "Db3",
-            "Ab3"
-          ],
-          "beat": 2,
           "dur": 3
         },
         {
-          "notes": [
-            "Ab3",
-            "C4"
-          ],
-          "beat": 4,
+          "note": "Gb3",
+          "beat": 5.5,
           "dur": 1
         },
         {
-          "note": "B3",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Gb2",
-            "Gb3"
-          ],
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "Bb3",
+          "note": "Gb3",
           "beat": 7,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Db4",
-          "beat": 3,
+          "note": "Ab4",
+          "beat": 0,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "C4",
+          "beat": 1.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "notes": [
             "Db4",
-            "Eb4"
+            "Ab4"
           ],
-          "beat": 4,
+          "beat": 2,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3,
           "dur": 1,
           "motion": "↑"
         },
         {
           "notes": [
-            "F4",
-            "Ab4"
+            "C4",
+            "F4"
           ],
-          "beat": 5,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Bb4",
+          "note": "Ab4",
+          "beat": 4,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Bb4"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Ab4",
+            "Bb4"
+          ],
           "beat": 6,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↓"
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F5",
+            "beat": 0.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab5",
+            "beat": 3,
+            "dur": 2
+          },
+          {
+            "note": "Bb5",
+            "beat": 4.5,
+            "dur": 1
+          }
+        ]
+      }
+    },
+    {
+      "section": "Verse 2",
+      "barNumber": 41,
+      "key": "Db",
+      "chord": "Ab | Db",
+      "roman": "Db:V | Db:I",
+      "dynamic": "mf",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Ab | Db)",
+      "cue": "Verse 2 · Bar 41",
+      "lh": [
+        {
+          "note": "Bb3",
+          "beat": 0,
+          "dur": 1
+        },
+        {
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 3
+        },
+        {
+          "note": "Eb3",
+          "beat": 1,
+          "dur": 3
+        },
+        {
+          "note": "Ab3",
+          "beat": 3,
+          "dur": 2
+        },
+        {
+          "note": "Db3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Ab3",
+          "beat": 5,
+          "dur": 3
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "C4",
+            "Bb4"
+          ],
+          "beat": 1.5,
           "dur": 1,
           "motion": "↑"
         },
@@ -3271,112 +4842,223 @@
             "Ab4",
             "Bb4"
           ],
-          "beat": 7,
-          "dur": 1,
-          "motion": "="
-        }
-      ]
-    },
-    {
-      "section": "Verse 2",
-      "barNumber": 42,
-      "key": "Db",
-      "chord": "Ab | Fm7",
-      "roman": "Db:V | Db:iii7",
-      "dynamic": "mf",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Fm7)",
-      "cue": "Verse 2 · Bar 42 (Ab | Fm7)",
-      "lh": [
-        {
-          "note": "Gb3",
-          "beat": 0,
-          "dur": 2
-        },
-        {
-          "note": "Bb3",
-          "beat": 1,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab2",
-            "Eb3"
-          ],
           "beat": 2,
-          "dur": 3
+          "dur": 2,
+          "motion": "="
         },
         {
-          "note": "C4",
+          "note": "Bb4",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Bb4",
           "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "Ab3",
-          "beat": 4,
-          "dur": 1
+          "dur": 1,
+          "motion": "="
         },
         {
           "note": "C4",
-          "beat": 5,
-          "dur": 1
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↓"
         },
         {
           "notes": [
-            "F2",
-            "F3"
+            "Eb4",
+            "F4"
           ],
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "C4",
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "F5",
-          "beat": 0,
-          "dur": 3,
+          "beat": 4,
+          "dur": 1,
           "motion": "↑"
-        },
-        {
-          "note": "Bb4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb4",
-          "beat": 4,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "notes": [
-            "F4",
-            "Bb4"
-          ],
-          "beat": 5,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Ab4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↓"
         },
         {
           "notes": [
             "F4",
             "Ab4"
           ],
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Bb4",
+          "beat": 5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Ab4"
+          ],
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "Ab4"
+          ],
+          "beat": 6,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Db4",
           "beat": 7,
           "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↑"
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Ab5",
+            "beat": 0.5,
+            "dur": 1
+          }
+        ]
+      }
+    },
+    {
+      "section": "Verse 2",
+      "barNumber": 42,
+      "key": "Db",
+      "chord": "Db | Gb",
+      "roman": "Db:I | Db:IV",
+      "dynamic": "mf",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Db | Gb)",
+      "cue": "Verse 2 · Bar 42",
+      "lh": [
+        {
+          "note": "Db3",
+          "beat": 0.5,
+          "dur": 3
+        },
+        {
+          "note": "Ab3",
+          "beat": 1,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 2.5,
+          "dur": 1
+        },
+        {
+          "note": "B3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
+          "note": "Gb2",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Gb3",
+          "beat": 5,
+          "dur": 2
+        },
+        {
+          "note": "Bb3",
+          "beat": 5.5,
+          "dur": 1
+        },
+        {
+          "note": "Gb3",
+          "beat": 7,
+          "dur": 1
+        }
+      ],
+      "rh": [
+        {
+          "note": "Ab4",
+          "beat": 0,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db4",
+          "beat": 2,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db4",
+          "beat": 2.5,
+          "dur": 1,
           "motion": "="
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb4"
+          ],
+          "beat": 3,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Bb4",
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Gb4",
+            "Bb4"
+          ],
+          "beat": 6,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "F5",
+          "beat": 7,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↓"
         }
       ]
     },
@@ -3384,90 +5066,129 @@
       "section": "Verse 2",
       "barNumber": 43,
       "key": "Db",
-      "chord": "Bbm7 | Ebm7",
-      "roman": "Db:vi7 | Db:ii7",
+      "chord": "Ab | Fm7",
+      "roman": "Db:V | Db:iii7",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7 | Ebm7)",
-      "cue": "Verse 2 · Bar 43 (Bbm7 | Ebm7)",
+      "lhLabel": "Full Piano (Ab | Fm7)",
+      "cue": "Verse 2 · Bar 43",
       "lh": [
         {
-          "note": "F3",
+          "note": "Bb3",
           "beat": 0,
-          "dur": 2
+          "dur": 1
         },
         {
-          "notes": [
-            "Bb2",
-            "F3"
-          ],
-          "beat": 2,
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "Eb3",
+          "beat": 1,
           "dur": 3
         },
         {
-          "notes": [
-            "Bb3",
-            "C4"
-          ],
+          "note": "Ab3",
           "beat": 3,
           "dur": 1
         },
         {
-          "note": "Bb3",
-          "beat": 4,
+          "note": "F2",
+          "beat": 4.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 5,
           "dur": 1
         },
         {
-          "note": "Eb3",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "Bb3",
+          "note": "F3",
           "beat": 7,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Bb4",
-          "beat": 0,
+          "notes": [
+            "C4",
+            "Bb4"
+          ],
+          "beat": 1.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "F4",
-          "beat": 1,
-          "dur": 3,
-          "motion": "↓"
-        },
-        {
           "notes": [
-            "Bb3",
-            "F4"
+            "C4",
+            "Ab4",
+            "Bb4"
           ],
-          "beat": 4,
-          "dur": 1,
+          "beat": 2,
+          "dur": 2,
           "motion": "="
         },
         {
-          "note": "F4",
-          "beat": 5,
+          "note": "Bb4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "="
         },
         {
           "notes": [
             "Eb4",
+            "Bb4"
+          ],
+          "beat": 3.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "C4",
             "F4"
           ],
+          "beat": 4,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "F4"
+          ],
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Ab4",
           "beat": 6,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "="
         },
         {
-          "note": "Eb4",
+          "note": "Bb4",
           "beat": 7,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F4",
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
@@ -3477,81 +5198,127 @@
       "section": "Verse 2",
       "barNumber": 44,
       "key": "Db",
-      "chord": "Ab | Db",
-      "roman": "Db:V | Db:I",
+      "chord": "Bbm7 | Ebm7",
+      "roman": "Db:vi7 | Db:ii7",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Db)",
-      "cue": "Verse 2 · Bar 44 (Ab | Db)",
+      "lhLabel": "Full Piano (Bbm7 | Ebm7)",
+      "cue": "Verse 2 · Bar 44",
       "lh": [
         {
-          "note": "Bb3",
-          "beat": 0,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab2",
-            "Eb3"
-          ],
-          "beat": 2,
+          "note": "Bb2",
+          "beat": 0.5,
           "dur": 3
         },
         {
-          "notes": [
-            "Ab3",
-            "C4"
-          ],
+          "note": "F3",
+          "beat": 1,
+          "dur": 3
+        },
+        {
+          "note": "Bb3",
+          "beat": 1.5,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
           "beat": 3,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab3",
-            "C4"
-          ],
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Db3",
-            "Ab3"
-          ],
-          "beat": 6,
           "dur": 2
+        },
+        {
+          "note": "Eb3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Bb3",
+          "beat": 5.5,
+          "dur": 2
+        },
+        {
+          "note": "Bb3",
+          "beat": 7,
+          "dur": 1
         }
       ],
       "rh": [
         {
-          "notes": [
-            "Db4",
-            "Eb4"
-          ],
-          "beat": 1,
+          "note": "F4",
+          "beat": 0,
           "dur": 3,
           "motion": "="
         },
         {
+          "note": "C4",
+          "beat": 2,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Bb3",
+            "Db4"
+          ],
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
           "note": "F4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "F4",
+            "Ab4"
+          ],
           "beat": 4,
           "dur": 1,
           "motion": "↑"
         },
         {
           "notes": [
-            "Bb3",
-            "Eb4"
+            "Eb4",
+            "F4"
           ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
           "beat": 5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "Gb4",
+          "beat": 6,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Db4",
-          "beat": 6,
-          "dur": 2,
-          "motion": "↓"
+          "notes": [
+            "Db4",
+            "Eb4"
+          ],
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
         }
       ]
     },
@@ -3559,64 +5326,113 @@
       "section": "Chorus 2",
       "barNumber": 45,
       "key": "Db",
-      "chord": "Db | Bbm7",
-      "roman": "Db:I | Db:vi7",
+      "chord": "Ab | Db",
+      "roman": "Db:V | Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Db | Bbm7)",
-      "cue": "Chorus 2 · Bar 45 (Db | Bbm7)",
+      "lhLabel": "Full Piano (Ab | Db)",
+      "cue": "Chorus 2 · Bar 45",
       "lh": [
         {
-          "note": "Db3",
-          "beat": 2,
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "Eb3",
+          "beat": 1,
           "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 3,
-          "dur": 2
-        },
-        {
-          "note": "Bb2",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "Bb3",
-          "beat": 7,
+          "beat": 1.5,
           "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
+          "note": "Db3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Ab3",
+          "beat": 5,
+          "dur": 3
         }
       ],
       "rh": [
         {
-          "note": "Db5",
+          "notes": [
+            "Eb4",
+            "Gb4"
+          ],
+          "beat": 0,
+          "dur": 3,
+          "motion": "↑"
+        },
+        {
+          "note": "C4",
+          "beat": 2,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "F4"
+          ],
+          "beat": 2.5,
+          "dur": 3,
+          "motion": "↑"
+        },
+        {
+          "note": "Bb3",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb4"
+          ],
           "beat": 4,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Eb5",
+          "note": "Db4",
           "beat": 5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 5.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "notes": [
-            "Db5",
-            "F5"
-          ],
+          "note": "Ab4",
           "beat": 6,
-          "dur": 1,
+          "dur": 2,
           "motion": "↑"
         },
         {
-          "notes": [
-            "Bb4",
-            "Db5"
-          ],
+          "note": "Db4",
           "beat": 7,
           "dur": 1,
           "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↑"
         }
       ]
     },
@@ -3624,147 +5440,36 @@
       "section": "Chorus 2",
       "barNumber": 46,
       "key": "Db",
-      "chord": "Ab | Fm7",
-      "roman": "Db:V | Db:iii7",
+      "chord": "Db | Bbm7",
+      "roman": "Db:I | Db:vi7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Fm7)",
-      "cue": "Chorus 2 · Bar 46 (Ab | Fm7)",
+      "lhLabel": "Full Piano (Db | Bbm7)",
+      "cue": "Chorus 2 · Bar 46",
       "lh": [
         {
-          "note": "Ab2",
-          "beat": 2,
+          "note": "Db3",
+          "beat": 0.5,
           "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab3",
-            "C4"
-          ],
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "note": "F2",
-          "beat": 6,
+          "beat": 2,
           "dur": 2
         },
         {
-          "notes": [
-            "F3",
-            "C4"
-          ],
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Gb4",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Gb4",
-            "F5"
-          ],
-          "beat": 1,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "F5",
-            "Gb5"
-          ],
-          "beat": 2,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Eb5",
-            "F5"
-          ],
-          "beat": 3,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "C5",
-            "Eb5"
-          ],
-          "beat": 6,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Ab4",
-            "C5"
-          ],
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Chorus 2",
-      "barNumber": 47,
-      "key": "Db",
-      "chord": "Bbm7 | Ebm7",
-      "roman": "Db:vi7 | Db:ii7",
-      "dynamic": "f",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7 | Ebm7)",
-      "cue": "Chorus 2 · Bar 47 (Bbm7 | Ebm7)",
-      "lh": [
-        {
-          "note": "F3",
-          "beat": 0,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Bb2",
-            "Bb3"
-          ],
-          "beat": 2,
-          "dur": 3
-        },
-        {
-          "note": "F3",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "F3",
-            "Bb3"
-          ],
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Eb3",
-            "Bb3"
-          ],
-          "beat": 6,
-          "dur": 2
+          "note": "Bb2",
+          "beat": 4.5,
+          "dur": 4
         },
         {
           "note": "Bb3",
-          "beat": 7,
+          "beat": 6,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 6.5,
           "dur": 1
         }
       ],
@@ -3772,6 +5477,27 @@
         {
           "note": "F4",
           "beat": 0,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 0.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Db5"
+          ],
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3,
           "dur": 1,
           "motion": "↓"
         },
@@ -3780,51 +5506,217 @@
             "F4",
             "Eb5"
           ],
-          "beat": 1,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↑"
         },
         {
+          "note": "Ab4",
+          "beat": 4,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
           "notes": [
-            "Db5",
-            "Eb5"
+            "F4",
+            "Bb4",
+            "F5"
           ],
-          "beat": 2,
+          "beat": 4.5,
+          "dur": 3,
+          "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Bb4",
+          "beat": 6,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Bb4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "="
         },
         {
           "notes": [
-            "C5",
-            "Db5"
-          ],
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Db5",
-            "Eb5"
-          ],
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Eb5",
-            "F5"
+            "Db4",
+            "Gb4"
           ],
           "beat": 7,
           "dur": 1,
           "motion": "↓"
+        },
+        {
+          "notes": [
+            "F4",
+            "Gb4"
+          ],
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
+        }
+      ]
+    },
+    {
+      "section": "Chorus 2",
+      "barNumber": 47,
+      "key": "Db",
+      "chord": "Ab | Fm7",
+      "roman": "Db:V | Db:iii7",
+      "dynamic": "f",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Ab | Fm7)",
+      "cue": "Chorus 2 · Bar 47",
+      "lh": [
+        {
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 3
+        },
+        {
+          "note": "Ab3",
+          "beat": 2,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 3,
+          "dur": 1
+        },
+        {
+          "note": "F2",
+          "beat": 4.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 6,
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 7,
+          "dur": 1
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "Bb4",
+            "F5"
+          ],
+          "beat": 0,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "Ab4",
+            "F5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Gb5",
+          "beat": 1,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F5",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb5",
+          "beat": 2,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "note": "C4",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "F4",
+            "Ab4",
+            "Eb5"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "C5",
+          "beat": 5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Ab4",
+          "beat": 6,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "Ab4"
+          ],
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "F4",
+          "beat": 7,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
         }
       ]
     },
@@ -3832,53 +5724,100 @@
       "section": "Chorus 2",
       "barNumber": 48,
       "key": "Db",
-      "chord": "Bbm7 | Fm7",
-      "roman": "Db:vi7 | Db:iii7",
+      "chord": "Bbm7 | Ebm7",
+      "roman": "Db:vi7 | Db:ii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7 | Fm7)",
-      "cue": "Chorus 2 · Bar 48 (Bbm7 | Fm7)",
+      "lhLabel": "Full Piano (Bbm7 | Ebm7)",
+      "cue": "Chorus 2 · Bar 48",
       "lh": [
         {
-          "note": "Bb3",
-          "beat": 1,
-          "dur": 2
+          "notes": [
+            "Bb2",
+            "Bb3"
+          ],
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "F3",
+          "beat": 2,
+          "dur": 1
         },
         {
           "note": "Bb3",
-          "beat": 4,
+          "beat": 2.5,
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 3,
           "dur": 1
         },
         {
           "notes": [
-            "F2",
-            "C3"
-          ],
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "notes": [
-            "F3",
+            "Eb3",
             "Bb3"
           ],
-          "beat": 7,
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Bb3",
+          "beat": 6,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Bb4",
+          "notes": [
+            "Ab4",
+            "Eb5"
+          ],
+          "beat": 0,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Ab4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Db5",
+          "beat": 1,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db5",
           "beat": 2,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "notes": [
-            "C5",
+            "Db4",
             "Db5"
           ],
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↑"
         },
@@ -3889,10 +5828,33 @@
           "motion": "↑"
         },
         {
-          "note": "F5",
-          "beat": 5,
-          "dur": 3,
+          "note": "Bb5",
+          "beat": 4.5,
+          "dur": 2,
           "motion": "↑"
+        },
+        {
+          "note": "F5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F5",
+          "beat": 6,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "Eb4",
+            "F4",
+            "Gb4",
+            "Eb5"
+          ],
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "↓"
         }
       ]
     },
@@ -3900,88 +5862,70 @@
       "section": "Chorus 2",
       "barNumber": 49,
       "key": "Db",
-      "chord": "Fm7 | Bbm7",
-      "roman": "Db:iii7 | Db:vi7",
+      "chord": "Bbm7 | Fm7",
+      "roman": "Db:vi7 | Db:iii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Fm7 | Bbm7)",
-      "cue": "Chorus 2 · Bar 49 (Fm7 | Bbm7)",
+      "lhLabel": "Full Piano (Bbm7 | Fm7)",
+      "cue": "Chorus 2 · Bar 49",
       "lh": [
         {
-          "note": "F3",
+          "note": "Bb3",
           "beat": 0,
-          "dur": 1
+          "dur": 2
         },
         {
-          "notes": [
-            "Bb3",
-            "C4"
-          ],
-          "beat": 1,
+          "note": "Bb3",
+          "beat": 2.5,
           "dur": 1
         },
         {
           "note": "F2",
-          "beat": 2,
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "C3",
+          "beat": 5,
           "dur": 3
         },
         {
           "note": "F3",
-          "beat": 3,
+          "beat": 5.5,
           "dur": 1
         },
         {
-          "notes": [
-            "F3",
-            "A3"
-          ],
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "A3",
-            "C4"
-          ],
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Bb2",
-            "Bb3"
-          ],
+          "note": "Bb3",
           "beat": 6,
-          "dur": 2
+          "dur": 1
         },
         {
-          "notes": [
-            "F3",
-            "Bb3"
-          ],
+          "note": "F3",
           "beat": 7,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 7.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Db5",
-          "beat": 4,
-          "dur": 1,
+          "notes": [
+            "Eb4",
+            "Bb4"
+          ],
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
           "notes": [
-            "Db5",
-            "F5"
+            "Gb4",
+            "C5"
           ],
-          "beat": 6,
+          "beat": 1.5,
           "dur": 1,
           "motion": "↑"
         },
@@ -3990,7 +5934,28 @@
             "Bb4",
             "Db5"
           ],
-          "beat": 7,
+          "beat": 2,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "Eb5"
+          ],
+          "beat": 3,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F5",
+          "beat": 4,
+          "dur": 4,
+          "motion": "↑"
+        },
+        {
+          "note": "C4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         }
@@ -4000,22 +5965,27 @@
       "section": "Chorus 2",
       "barNumber": 50,
       "key": "Db",
-      "chord": "Ab | Fm7",
-      "roman": "Db:V | Db:iii7",
+      "chord": "Fm7 | Bbm7",
+      "roman": "Db:iii7 | Db:vi7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Fm7)",
-      "cue": "Chorus 2 · Bar 50 (Ab | Fm7)",
+      "lhLabel": "Full Piano (Fm7 | Bbm7)",
+      "cue": "Chorus 2 · Bar 50",
       "lh": [
         {
+          "note": "F2",
+          "beat": 0.5,
+          "dur": 3
+        },
+        {
           "note": "F3",
-          "beat": 1,
+          "beat": 2,
           "dur": 1
         },
         {
-          "note": "Ab2",
-          "beat": 2,
-          "dur": 3
+          "note": "A3",
+          "beat": 2.5,
+          "dur": 1
         },
         {
           "note": "F3",
@@ -4023,24 +5993,567 @@
           "dur": 2
         },
         {
+          "note": "A3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
           "notes": [
-            "Ab3",
-            "C4"
+            "Bb2",
+            "Bb3"
           ],
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "F3",
+          "beat": 6,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 6.5,
+          "dur": 2
+        },
+        {
+          "note": "F3",
+          "beat": 7.5,
+          "dur": 1
+        }
+      ],
+      "rh": [
+        {
+          "note": "C4",
+          "beat": 0,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "F4",
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "F4",
+            "Db5"
+          ],
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F4",
           "beat": 4,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "F4",
+            "F5"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Bb4",
+          "beat": 6,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "F4",
+            "Bb4"
+          ],
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Gb4",
+          "beat": 7,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Gb4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F4",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "A4",
+            "beat": 1,
+            "dur": 1
+          },
+          {
+            "note": "Bb4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 2,
+            "dur": 1
+          }
+        ]
+      }
+    },
+    {
+      "section": "Chorus 2",
+      "barNumber": 51,
+      "key": "Db",
+      "chord": "Ab | Fm7",
+      "roman": "Db:V | Db:iii7",
+      "dynamic": "f",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Ab | Fm7)",
+      "cue": "Chorus 2 · Bar 51",
+      "lh": [
+        {
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 1.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 3,
           "dur": 1
         },
         {
           "note": "F2",
+          "beat": 4.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
           "beat": 6,
-          "dur": 2
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 7.5,
+          "dur": 1
+        }
+      ],
+      "rh": [
+        {
+          "note": "F5",
+          "beat": 0,
+          "dur": 1,
+          "motion": "↑"
         },
         {
           "notes": [
-            "F3",
-            "C4"
+            "Eb4",
+            "Ab4",
+            "F5"
           ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Gb5",
+          "beat": 1,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F5",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb5",
+          "beat": 2,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "note": "C4",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "F4",
+            "Eb5"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "C5",
+          "beat": 5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Ab4",
+          "beat": 6,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "F4",
+            "Ab4"
+          ],
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "F4",
           "beat": 7,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
+        }
+      ]
+    },
+    {
+      "section": "Chorus 2",
+      "barNumber": 52,
+      "key": "Db",
+      "chord": "Bbm7 | Gb",
+      "roman": "Db:vi7 | Db:IV",
+      "dynamic": "f",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Bbm7 | Gb)",
+      "cue": "Chorus 2 · Bar 52",
+      "lh": [
+        {
+          "notes": [
+            "Bb2",
+            "Bb3"
+          ],
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "F3",
+          "beat": 2,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 2.5,
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 3,
+          "dur": 1
+        },
+        {
+          "note": "Gb2",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Gb3",
+          "beat": 6,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 6.5,
+          "dur": 2
+        },
+        {
+          "note": "Gb3",
+          "beat": 7.5,
+          "dur": 1
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "F4",
+            "Ab4",
+            "Eb5"
+          ],
+          "beat": 0,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "F4",
+            "Ab4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Db5",
+          "beat": 1,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db5",
+          "beat": 2,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "F4",
+            "Ab4"
+          ],
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Db4",
+            "F4",
+            "Db5"
+          ],
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F4",
+          "beat": 4,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Gb4"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 6,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Gb4",
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "↓"
+        }
+      ]
+    },
+    {
+      "section": "Final Chorus",
+      "barNumber": 53,
+      "key": "Db",
+      "chord": "Ab | Db",
+      "roman": "Db:V | Db:I",
+      "dynamic": "ff",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Ab | Db)",
+      "cue": "Final Chorus · Bar 53",
+      "lh": [
+        {
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 3
+        },
+        {
+          "note": "Ab3",
+          "beat": 2,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
+          "note": "Db3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Ab3",
+          "beat": 6,
+          "dur": 2
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "C4",
+            "Eb4",
+            "Ab4",
+            "Db5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "C5",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb4",
+            "Ab4",
+            "Bb4"
+          ],
+          "beat": 2.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 4,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "F4",
+            "Ab4"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "Db4",
+          "beat": 7,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↑"
+        }
+      ]
+    },
+    {
+      "section": "Final Chorus",
+      "barNumber": 54,
+      "key": "Db",
+      "chord": "Bbm7",
+      "roman": "Db:vi7",
+      "dynamic": "ff",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Bbm7)",
+      "cue": "Final Chorus · Bar 54",
+      "lh": [
+        {
+          "note": "Bb2",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Bb3",
+          "beat": 6,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 6.5,
           "dur": 1
         }
       ],
@@ -4049,78 +6562,477 @@
           "note": "Gb4",
           "beat": 0,
           "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Gb4",
-            "F5"
-          ],
-          "beat": 1,
-          "dur": 1,
           "motion": "↑"
         },
         {
           "notes": [
-            "F5",
-            "Gb5"
+            "Db4",
+            "F4"
           ],
-          "beat": 2,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Eb5",
-            "F5"
-          ],
-          "beat": 3,
+          "beat": 0.5,
           "dur": 2,
           "motion": "↓"
         },
         {
+          "note": "Db5",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb5",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
           "notes": [
-            "C5",
-            "Eb5"
+            "F4",
+            "Bb4",
+            "F5"
           ],
+          "beat": 4.5,
+          "dur": 3,
+          "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Bb4",
           "beat": 6,
           "dur": 1,
           "motion": "↓"
         },
         {
+          "note": "Bb4",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
           "notes": [
-            "Ab4",
-            "C5"
+            "Db4",
+            "Gb4"
           ],
           "beat": 7,
           "dur": 1,
           "motion": "↓"
+        },
+        {
+          "notes": [
+            "F4",
+            "Gb4"
+          ],
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
         }
       ]
     },
     {
-      "section": "Chorus 2",
-      "barNumber": 51,
+      "section": "Final Chorus",
+      "barNumber": 55,
       "key": "Db",
-      "chord": "Bbm7 | Gb",
-      "roman": "Db:vi7 | Db:IV",
-      "dynamic": "f",
+      "chord": "Ab",
+      "roman": "Db:V",
+      "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7 | Gb)",
-      "cue": "Chorus 2 · Bar 51 (Bbm7 | Gb)",
+      "lhLabel": "Full Piano (Ab)",
+      "cue": "Final Chorus · Bar 55",
       "lh": [
         {
-          "note": "F3",
-          "beat": 1,
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 3
+        },
+        {
+          "note": "Ab3",
+          "beat": 2,
           "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 3,
+          "dur": 1
+        },
+        {
+          "notes": [
+            "Ab2",
+            "Ab3"
+          ],
+          "beat": 4.5,
+          "dur": 4
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "Bb4",
+            "F5"
+          ],
+          "beat": 0,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "Ab4",
+            "F5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Gb5",
+          "beat": 1,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F5",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb5",
+          "beat": 2,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "note": "C4",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 4,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb4",
+            "Ab4"
+          ],
+          "beat": 4.5,
+          "dur": 4,
+          "motion": "="
+        }
+      ]
+    },
+    {
+      "section": "Final Chorus",
+      "barNumber": 56,
+      "key": "Db",
+      "chord": "Fm7 | Bbm7",
+      "roman": "Db:iii7 | Db:vi7",
+      "dynamic": "ff",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Fm7 | Bbm7)",
+      "cue": "Final Chorus · Bar 56",
+      "lh": [
+        {
+          "note": "F2",
+          "beat": 0.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 2,
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 3,
+          "dur": 2
         },
         {
           "notes": [
             "Bb2",
             "Bb3"
           ],
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "F3",
+          "beat": 6,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 6.5,
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 7,
+          "dur": 1
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "C4",
+            "F4",
+            "Ab4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "C5",
+          "beat": 1,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Ab4",
           "beat": 2,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "Ab4"
+          ],
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "F4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "Ab4",
+            "Eb5"
+          ],
+          "beat": 4,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Ab4",
+            "Eb5"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Db5",
+          "beat": 5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db5",
+          "beat": 6,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Db5"
+          ],
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↑"
+        }
+      ]
+    },
+    {
+      "section": "Final Chorus",
+      "barNumber": 57,
+      "key": "Db",
+      "chord": "Ebm7",
+      "roman": "Db:ii7",
+      "dynamic": "ff",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Ebm7)",
+      "cue": "Final Chorus · Bar 57",
+      "lh": [
+        {
+          "notes": [
+            "Eb3",
+            "Bb3"
+          ],
+          "beat": 0.5,
+          "dur": 7
+        },
+        {
+          "note": "Bb3",
+          "beat": 2,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 4,
+          "dur": 2
+        },
+        {
+          "note": "Bb3",
+          "beat": 6.5,
+          "dur": 1
+        }
+      ],
+      "rh": [
+        {
+          "note": "Eb5",
+          "beat": 0,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Bb5",
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "F5",
+          "beat": 1.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F5",
+          "beat": 2,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "Eb4",
+            "F4",
+            "Gb4",
+            "Eb5"
+          ],
+          "beat": 2.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "Bb4"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Gb4",
+            "C5"
+          ],
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Bb4",
+            "Db5"
+          ],
+          "beat": 6,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab5",
+          "beat": 7,
+          "dur": 1,
+          "motion": "↑"
+        }
+      ]
+    },
+    {
+      "section": "Final Chorus",
+      "barNumber": 58,
+      "key": "Db",
+      "chord": "Fm7",
+      "roman": "Db:iii7",
+      "dynamic": "ff",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Fm7)",
+      "cue": "Final Chorus · Bar 58",
+      "lh": [
+        {
+          "note": "F2",
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "C3",
+          "beat": 1,
           "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 1.5,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 2,
+          "dur": 1
         },
         {
           "note": "F3",
@@ -4128,23 +7040,139 @@
           "dur": 1
         },
         {
-          "notes": [
-            "F3",
-            "Bb3"
-          ],
-          "beat": 4,
+          "note": "Bb3",
+          "beat": 3.5,
           "dur": 1
         },
         {
-          "note": "Gb2",
+          "note": "F2",
+          "beat": 4.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
           "beat": 6,
-          "dur": 2
+          "dur": 1
+        },
+        {
+          "note": "A3",
+          "beat": 6.5,
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 7,
+          "dur": 1
+        },
+        {
+          "note": "A3",
+          "beat": 7.5,
+          "dur": 1
+        }
+      ],
+      "rh": [
+        {
+          "note": "Ab5",
+          "beat": 0,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Eb5",
+          "beat": 1,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F5",
+          "beat": 1.5,
+          "dur": 5,
+          "motion": "↑"
+        },
+        {
+          "note": "C4",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C4",
+          "beat": 4,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "F4",
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
         },
         {
           "notes": [
-            "Gb3",
+            "F4",
+            "Db5"
+          ],
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↑"
+        }
+      ]
+    },
+    {
+      "section": "Final Chorus",
+      "barNumber": 59,
+      "key": "Db",
+      "chord": "Bbm7 | Ab",
+      "roman": "Db:vi7 | Db:V",
+      "dynamic": "ff",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Bbm7 | Ab)",
+      "cue": "Final Chorus · Bar 59",
+      "lh": [
+        {
+          "notes": [
+            "Bb2",
             "Bb3"
           ],
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "F3",
+          "beat": 2,
+          "dur": 1
+        },
+        {
+          "note": "Bb3",
+          "beat": 2.5,
+          "dur": 2
+        },
+        {
+          "note": "F3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab2",
+          "beat": 4.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 5.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
           "beat": 7,
           "dur": 1
         }
@@ -4159,768 +7187,96 @@
         {
           "notes": [
             "F4",
-            "Eb5"
+            "F5"
           ],
-          "beat": 1,
-          "dur": 1,
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
-          "notes": [
-            "Db5",
-            "Eb5"
-          ],
-          "beat": 2,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "notes": [
-            "C5",
-            "Db5"
-          ],
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "F4",
-            "Db5"
-          ],
-          "beat": 5,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Gb4",
-          "beat": 6,
+          "note": "Db5",
+          "beat": 1,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↑"
-        }
-      ]
-    },
-    {
-      "section": "Chorus 2",
-      "barNumber": 52,
-      "key": "Db",
-      "chord": "Ab | Db",
-      "roman": "Db:V | Db:I",
-      "dynamic": "f",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab | Db)",
-      "cue": "Chorus 2 · Bar 52 (Ab | Db)",
-      "lh": [
-        {
-          "note": "Gb3",
-          "beat": 1,
-          "dur": 1
-        },
-        {
-          "note": "Ab2",
-          "beat": 2,
-          "dur": 3
-        },
-        {
-          "note": "Ab3",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "note": "Ab3",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "note": "Db3",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "Ab3",
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Db5",
-          "beat": 2,
+          "beat": 1.5,
           "dur": 1,
           "motion": "="
-        },
-        {
-          "note": "C5",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
         },
         {
           "note": "Bb4",
-          "beat": 4,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "C5",
-            "Db5"
-          ],
-          "beat": 5,
-          "dur": 2,
-          "motion": "↑"
-        }
-      ]
-    },
-    {
-      "section": "Final Chorus",
-      "barNumber": 53,
-      "key": "Db",
-      "chord": "Bbm7",
-      "roman": "Db:vi7",
-      "dynamic": "ff",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7)",
-      "cue": "Final Chorus · Bar 53 (Bbm7)",
-      "lh": [
-        {
-          "note": "Bb2",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "Bb3",
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Db5",
-          "beat": 4,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Eb5",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Db5",
-            "F5"
-          ],
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Bb4",
-            "Db5"
-          ],
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Final Chorus",
-      "barNumber": 54,
-      "key": "Db",
-      "chord": "Ab",
-      "roman": "Db:V",
-      "dynamic": "ff",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ab)",
-      "cue": "Final Chorus · Bar 54 (Ab)",
-      "lh": [
-        {
-          "note": "Ab2",
           "beat": 2,
-          "dur": 3
-        },
-        {
-          "note": "Ab3",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab3",
-            "C4"
-          ],
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab2",
-            "Ab3"
-          ],
-          "beat": 6,
-          "dur": 2
-        }
-      ],
-      "rh": [
-        {
-          "note": "Gb4",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Gb4",
-            "F5"
-          ],
-          "beat": 1,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "F5",
-            "Gb5"
-          ],
-          "beat": 2,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Eb5",
-            "F5"
-          ],
-          "beat": 3,
-          "dur": 3,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Final Chorus",
-      "barNumber": 55,
-      "key": "Db",
-      "chord": "Fm7 | Bbm7",
-      "roman": "Db:iii7 | Db:vi7",
-      "dynamic": "ff",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Fm7 | Bbm7)",
-      "cue": "Final Chorus · Bar 55 (Fm7 | Bbm7)",
-      "lh": [
-        {
-          "note": "F2",
-          "beat": 2,
-          "dur": 3
-        },
-        {
-          "note": "F3",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "F3",
-            "C4"
-          ],
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Bb2",
-            "Bb3"
-          ],
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "notes": [
-            "F3",
-            "Bb3"
-          ],
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "notes": [
-            "C5",
-            "Eb5"
-          ],
-          "beat": 2,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Ab4",
-            "C5"
-          ],
-          "beat": 3,
           "dur": 1,
           "motion": "↓"
         },
         {
           "notes": [
             "F4",
-            "Ab4"
-          ],
-          "beat": 4,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "F4",
-            "Eb5"
-          ],
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Db5",
-            "Eb5"
-          ],
-          "beat": 6,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "notes": [
-            "C5",
-            "Db5"
-          ],
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Final Chorus",
-      "barNumber": 56,
-      "key": "Db",
-      "chord": "Ebm7",
-      "roman": "Db:ii7",
-      "dynamic": "ff",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Ebm7)",
-      "cue": "Final Chorus · Bar 56 (Ebm7)",
-      "lh": [
-        {
-          "note": "F3",
-          "beat": 0,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Eb3",
-            "Bb3"
-          ],
-          "beat": 2,
-          "dur": 6
-        },
-        {
-          "note": "Bb3",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "Bb3",
-          "beat": 5,
-          "dur": 2
-        },
-        {
-          "note": "Bb3",
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "notes": [
-            "Db5",
-            "Eb5"
-          ],
-          "beat": 1,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb5",
-          "beat": 2,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "F5",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Eb5",
-          "beat": 4,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "C5",
-            "Db5"
-          ],
-          "beat": 7,
-          "dur": 1,
-          "motion": "↑"
-        }
-      ]
-    },
-    {
-      "section": "Final Chorus",
-      "barNumber": 57,
-      "key": "Db",
-      "chord": "Fm7",
-      "roman": "Db:iii7",
-      "dynamic": "ff",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Fm7)",
-      "cue": "Final Chorus · Bar 57 (Fm7)",
-      "lh": [
-        {
-          "notes": [
-            "F2",
-            "C3"
-          ],
-          "beat": 2,
-          "dur": 4
-        },
-        {
-          "notes": [
-            "F3",
-            "Bb3"
-          ],
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "F3",
-            "C4"
-          ],
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Bb3",
-            "C4"
-          ],
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "note": "F2",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "notes": [
-            "F3",
-            "A3"
-          ],
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Ab5",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab5",
-          "beat": 1,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Eb5",
-          "beat": 2,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "F5",
-          "beat": 3,
-          "dur": 5,
-          "motion": "↑"
-        },
-        {
-          "note": "Db5",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Final Chorus",
-      "barNumber": 58,
-      "key": "Db",
-      "chord": "Bbm7 | Ab",
-      "roman": "Db:vi7 | Db:V",
-      "dynamic": "ff",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Bbm7 | Ab)",
-      "cue": "Final Chorus · Bar 58 (Bbm7 | Ab)",
-      "lh": [
-        {
-          "note": "F3",
-          "beat": 0,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "A3",
-            "C4"
-          ],
-          "beat": 1,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Bb2",
-            "Bb3"
-          ],
-          "beat": 2,
-          "dur": 4
-        },
-        {
-          "note": "F3",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "Bb3",
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "note": "F3",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "note": "Ab2",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "notes": [
-            "F3",
-            "C4"
-          ],
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Eb5",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Db5",
-            "F5"
-          ],
-          "beat": 2,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Bb4",
-            "Db5"
-          ],
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Gb4",
             "Bb4"
           ],
-          "beat": 4,
-          "dur": 1,
-          "motion": "↓"
+          "beat": 2.5,
+          "dur": 2,
+          "motion": "="
         },
         {
-          "notes": [
-            "Gb4",
-            "F5"
-          ],
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "F5",
-            "Gb5"
-          ],
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Eb5",
-            "F5"
-          ],
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Final Chorus",
-      "barNumber": 59,
-      "key": "Db",
-      "chord": "Fm7 | Bbm7",
-      "roman": "Db:iii7 | Db:vi7",
-      "dynamic": "ff",
-      "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Fm7 | Bbm7)",
-      "cue": "Final Chorus · Bar 59 (Fm7 | Bbm7)",
-      "lh": [
-        {
-          "note": "Ab3",
-          "beat": 0,
-          "dur": 1
-        },
-        {
-          "note": "F2",
-          "beat": 2,
-          "dur": 3
-        },
-        {
-          "note": "F3",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 4,
-          "dur": 1
-        },
-        {
-          "note": "F3",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Bb2",
-            "Bb3"
-          ],
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "notes": [
-            "F3",
-            "Bb3"
-          ],
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "notes": [
-            "C5",
-            "Eb5"
-          ],
-          "beat": 2,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "Ab4",
-            "C5"
-          ],
+          "note": "Gb4",
           "beat": 3,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "notes": [
-            "F4",
-            "Ab4"
-          ],
-          "beat": 4,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "notes": [
-            "F4",
-            "Eb5"
-          ],
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "notes": [
-            "Db5",
-            "Eb5"
-          ],
-          "beat": 6,
+          "note": "Gb4",
+          "beat": 3.5,
           "dur": 1,
           "motion": "="
         },
         {
+          "note": "F5",
+          "beat": 4,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
           "notes": [
-            "C5",
-            "Db5"
+            "Eb4",
+            "Ab4",
+            "F5"
           ],
-          "beat": 7,
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Gb5",
+          "beat": 5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "F5",
+          "beat": 5.5,
           "dur": 1,
           "motion": "↓"
+        },
+        {
+          "note": "Eb5",
+          "beat": 6,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "note": "C4",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Eb4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↑"
         }
       ]
     },
@@ -4928,183 +7284,435 @@
       "section": "Final Chorus",
       "barNumber": 60,
       "key": "Db",
-      "chord": "Gb | Ab",
-      "roman": "Db:IV | Db:V",
+      "chord": "Fm7 | Bbm7",
+      "roman": "Db:iii7 | Db:vi7",
       "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Gb | Ab)",
-      "cue": "Final Chorus · Bar 60 (Gb | Ab)",
+      "lhLabel": "Full Piano (Fm7 | Bbm7)",
+      "cue": "Final Chorus · Bar 60",
       "lh": [
         {
-          "note": "F3",
-          "beat": 0,
-          "dur": 1
-        },
-        {
-          "note": "Gb2",
-          "beat": 2,
+          "note": "F2",
+          "beat": 0.5,
           "dur": 3
         },
         {
-          "note": "Gb3",
-          "beat": 3,
+          "note": "F3",
+          "beat": 2,
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
+          "notes": [
+            "Bb2",
+            "Bb3"
+          ],
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "F3",
+          "beat": 6,
           "dur": 1
         },
         {
           "note": "Bb3",
-          "beat": 4,
+          "beat": 6.5,
           "dur": 1
         },
         {
-          "note": "Gb3",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "note": "Ab2",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "notes": [
-            "Ab3",
-            "C4"
-          ],
+          "note": "F3",
           "beat": 7,
           "dur": 1
         }
       ],
       "rh": [
         {
+          "note": "Ab4",
+          "beat": 0,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
           "notes": [
+            "C4",
             "F4",
-            "Db5"
+            "Eb5"
           ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "C5",
           "beat": 1,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 1.5,
           "dur": 1,
           "motion": "="
         },
         {
-          "note": "Gb4",
+          "note": "Ab4",
           "beat": 2,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Db5",
-          "beat": 3,
+          "notes": [
+            "C4",
+            "F4",
+            "Ab4"
+          ],
+          "beat": 2.5,
           "dur": 2,
-          "motion": "↑"
+          "motion": "="
         },
         {
-          "note": "Db5",
-          "beat": 6,
+          "note": "F4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 3.5,
           "dur": 1,
           "motion": "="
         },
         {
           "notes": [
-            "Bb4",
-            "C5"
+            "F4",
+            "Ab4",
+            "Eb5"
           ],
-          "beat": 7,
+          "beat": 4,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "F4",
+            "Ab4",
+            "Eb5"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Db5",
+          "beat": 5,
           "dur": 1,
           "motion": "↓"
+        },
+        {
+          "note": "C5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Db5",
+          "beat": 6,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "F4",
+            "Ab4"
+          ],
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Db4",
+            "F4",
+            "Db5"
+          ],
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↑"
         }
-      ],
-      "ritFactor": 0.82
+      ]
     },
     {
       "section": "Outro",
       "barNumber": 61,
       "key": "Db",
-      "chord": "Db",
-      "roman": "Db:I",
+      "chord": "Gb | Ab",
+      "roman": "Db:IV | Db:V",
       "dynamic": "p",
       "pedal": "clean-bar",
-      "lhLabel": "Original Piano (Db)",
-      "cue": "Outro · Bar 61 (Db)",
+      "lhLabel": "Full Piano (Gb | Ab)",
+      "cue": "Outro · Bar 61",
       "lh": [
         {
-          "note": "Ab3",
-          "beat": 1,
+          "note": "Gb2",
+          "beat": 0.5,
+          "dur": 4
+        },
+        {
+          "note": "Gb3",
+          "beat": 2,
           "dur": 1
         },
         {
-          "note": "Db3",
-          "beat": 2,
-          "dur": 6
+          "note": "Bb3",
+          "beat": 2.5,
+          "dur": 2
+        },
+        {
+          "note": "Gb3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab2",
+          "beat": 4.5,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 3,
-          "dur": 5
+          "beat": 6,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 7.5,
+          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "C5",
-          "beat": 2,
+          "note": "F4",
+          "beat": 0,
           "dur": 1,
-          "motion": "="
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Gb4"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 3,
-          "dur": 3,
+          "beat": 1.5,
+          "dur": 1,
           "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 2,
+          "dur": 3,
+          "motion": "="
+        },
+        {
+          "note": "Gb4",
+          "beat": 2.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb4",
+            "Ab4",
+            "Db5"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "C5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb4",
+            "Ab4",
+            "Bb4"
+          ],
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "↓"
         }
       ],
-      "ritFactor": 0.82
+      "ritFactor": 0.8
     },
     {
       "section": "Outro",
       "barNumber": 62,
       "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
+      "dynamic": "p",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Outro · Bar 62",
+      "lh": [
+        {
+          "note": "Db3",
+          "beat": 0.5,
+          "dur": 7
+        },
+        {
+          "note": "Ab3",
+          "beat": 2,
+          "dur": 5
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "Db4",
+            "F4",
+            "Ab4",
+            "C5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 1.5,
+          "dur": 3,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Gb4",
+          "beat": 4,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "F4"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↓"
+        }
+      ],
+      "ritFactor": 0.8
+    },
+    {
+      "section": "Outro",
+      "barNumber": 63,
+      "key": "Db",
       "chord": "Gb | Ab",
       "roman": "Db:IV | Db:V",
       "dynamic": "p",
       "pedal": "hold",
-      "lhLabel": "Original Piano (Gb | Ab)",
-      "cue": "Outro · Bar 62 (Gb | Ab)",
+      "lhLabel": "Full Piano (Gb | Ab)",
+      "cue": "Outro · Bar 63",
       "lh": [
         {
-          "note": "Bb3",
-          "beat": 1,
-          "dur": 1
-        },
-        {
           "note": "Gb2",
-          "beat": 2,
+          "beat": 0.5,
           "dur": 3
         },
         {
           "note": "Gb3",
-          "beat": 3,
+          "beat": 2.5,
           "dur": 2
         },
         {
           "note": "Ab2",
-          "beat": 5,
+          "beat": 4.5,
           "dur": 2
         }
       ],
       "rh": [
         {
-          "note": "Bb4",
-          "beat": 2,
-          "dur": 1,
-          "motion": "↓"
+          "notes": [
+            "Db4",
+            "Gb4",
+            "Bb4"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↑"
         },
         {
           "note": "Bb4",
-          "beat": 3,
+          "beat": 1.5,
           "dur": 1,
           "motion": "="
         },
         {
           "note": "Bb4",
-          "beat": 5,
+          "beat": 2,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "note": "Db4",
+          "beat": 3,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "note": "Gb4",
+          "beat": 3.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "Bb4"
+          ],
+          "beat": 4,
+          "dur": 3,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "Ab4",
+            "C5"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "C5",
+          "beat": 5.5,
           "dur": 1,
           "motion": "="
         },
@@ -5112,16 +7720,49 @@
           "note": "C5",
           "beat": 6,
           "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "C5",
-          "beat": 7,
-          "dur": 1,
           "motion": "="
         }
       ],
-      "ritFactor": 0.58,
+      "extras": {
+        "strings": [
+          {
+            "note": "Bb4",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb4",
+            "beat": 2,
+            "dur": 2
+          },
+          {
+            "note": "Bb4",
+            "beat": 4,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 6,
+            "dur": 1
+          }
+        ]
+      },
+      "ritFactor": 0.56,
       "isRolledEnd": true
     }
   ],
@@ -5131,7 +7772,7 @@
       "version": 1,
       "timestamp": "1 · Original MIDI",
       "userPrompt": "导入并高保真还原《幻听》（许嵩 · D♭ 大调 · 59 BPM · 完整 62 小节）",
-      "assistantSummary": "已精确提取全曲 62 小节（D♭ 大调 · 5 降号 · 59 BPM），保留前奏/间奏钢琴钩子、精准半小节伤感和声与第 56–57 小节 B♭5→A♭5 高潮。",
+      "assistantSummary": "SOTA MIDI 高保真还原全曲 63 小节（保留 1336/1302 音符 · 102.6% · 独立声部: strings）。",
       "tags": [
         "original-midi",
         "Db-major",
@@ -5143,211 +7784,395 @@
             "section": "Intro",
             "barNumber": 1,
             "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "Breath (Db)",
+            "cue": "Intro · Bar 1",
+            "lh": [],
+            "rh": [
+              {
+                "note": "F4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F4",
+                  "beat": 7,
+                  "dur": 1
+                }
+              ]
+            }
+          },
+          {
+            "section": "Intro",
+            "barNumber": 2,
+            "key": "Db",
             "chord": "Bbm7",
             "roman": "Db:vi7",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7)",
-            "cue": "Intro · Bar 1 (Bbm7)",
-            "lh": [
-              {
-                "note": "Bb3",
-                "beat": 1,
-                "dur": 1
-              }
-            ],
+            "lhLabel": "Breath (Bbm7)",
+            "cue": "Intro · Bar 2",
+            "lh": [],
             "rh": [
               {
-                "note": "F4",
-                "beat": 0,
-                "dur": 1,
-                "motion": "="
-              },
-              {
                 "note": "Bb3",
-                "beat": 1,
+                "beat": 0.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "F4",
+                "beat": 1.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Db5",
                 "beat": 3,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Db5",
-                "beat": 4,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
                 "note": "C5",
-                "beat": 5,
+                "beat": 4,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 6,
+                "note": "Db5",
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↑"
+              },
+              {
+                "note": "Eb5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F5",
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↑"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Bb3",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 1.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Db5",
+                  "beat": 3,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 4,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 5.5,
+                  "dur": 3
+                }
+              ]
+            }
           },
           {
             "section": "Intro",
-            "barNumber": 2,
+            "barNumber": 3,
             "key": "Db",
             "chord": "Db",
             "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
             "lhLabel": "Breath (Db)",
-            "cue": "Intro · Bar 2 (Db)",
+            "cue": "Intro · Bar 3",
             "lh": [],
             "rh": [
               {
                 "note": "Bb4",
-                "beat": 3,
+                "beat": 2,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Db5",
-                "beat": 4,
+                "note": "C5",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
+                "note": "Db5",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
                 "note": "C5",
-                "beat": 5,
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Db5",
-                "beat": 6,
+                "notes": [
+                  "C5",
+                  "Db5"
+                ],
+                "beat": 5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Bb4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F4",
                 "beat": 7,
                 "dur": 1,
                 "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Intro",
-            "barNumber": 3,
-            "key": "Db",
-            "chord": "Ab/C",
-            "roman": "Db:V/7",
-            "dynamic": "mp",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab/C)",
-            "cue": "Intro · Bar 3 (Ab/C)",
-            "lh": [
+              },
               {
-                "notes": [
-                  "Bb3",
-                  "C4"
-                ],
-                "beat": 4,
-                "dur": 4
+                "note": "Eb4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↓"
               }
             ],
-            "rh": [
-              {
-                "note": "F4",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Eb4",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Eb4",
-                "beat": 2,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "C4",
-                "beat": 4,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
+            "extras": {
+              "strings": [
+                {
+                  "note": "Bb4",
+                  "beat": 2,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 3,
+                  "dur": 2
+                },
+                {
+                  "note": "C5",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "C5",
+                    "Db5"
+                  ],
+                  "beat": 5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 6,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 7,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Intro",
             "barNumber": 4,
             "key": "Db",
-            "chord": "Bbm7 | Fm7",
-            "roman": "Db:vi7 | Db:iii7",
+            "chord": "Bbm7",
+            "roman": "Db:vi7",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7 | Fm7)",
-            "cue": "Intro · Bar 4 (Bbm7 | Fm7)",
-            "lh": [
-              {
-                "note": "C4",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "Bb3",
-                "beat": 4,
-                "dur": 4
-              },
-              {
-                "note": "F3",
-                "beat": 7,
-                "dur": 1
-              }
-            ],
+            "lhLabel": "Breath (Bbm7)",
+            "cue": "Intro · Bar 4",
+            "lh": [],
             "rh": [
               {
-                "note": "Bb4",
-                "beat": 3,
+                "note": "F4",
+                "beat": 0.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
+                "note": "Eb4",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db4",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
                 "note": "Bb3",
-                "beat": 4,
-                "dur": 4,
+                "beat": 3.5,
+                "dur": 5,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F4",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 3,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 5
+                }
+              ]
+            }
           },
           {
             "section": "Intro",
             "barNumber": 5,
             "key": "Db",
+            "chord": "Bbm7 | Fm7",
+            "roman": "Db:vi7 | Db:iii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Bbm7 | Fm7)",
+            "cue": "Intro · Bar 5",
+            "lh": [
+              {
+                "note": "F3",
+                "beat": 6.5,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "Bb4",
+                "beat": 2,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Bb3",
+                  "C4",
+                  "Db4"
+                ],
+                "beat": 2.5,
+                "dur": 4,
+                "motion": "↓"
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Bb4",
+                  "beat": 2,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Bb3",
+                    "C4",
+                    "Db4"
+                  ],
+                  "beat": 2.5,
+                  "dur": 4
+                },
+                {
+                  "note": "F3",
+                  "beat": 6.5,
+                  "dur": 2
+                }
+              ]
+            }
+          },
+          {
+            "section": "Intro",
+            "barNumber": 6,
+            "key": "Db",
             "chord": "Ab/C",
             "roman": "Db:V/7",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab/C)",
-            "cue": "Intro · Bar 5 (Ab/C)",
+            "lhLabel": "Full Piano (Ab/C)",
+            "cue": "Intro · Bar 6",
             "lh": [
               {
                 "note": "C3",
-                "beat": 1,
+                "beat": 0,
                 "dur": 1
               },
               {
@@ -5355,309 +8180,449 @@
                   "F3",
                   "G3"
                 ],
-                "beat": 2,
+                "beat": 1,
                 "dur": 1
-              },
-              {
-                "note": "A3",
-                "beat": 3,
-                "dur": 4
               }
             ],
             "rh": [
               {
                 "note": "A3",
-                "beat": 3,
+                "beat": 2,
                 "dur": 4,
                 "motion": "↓"
               },
               {
                 "note": "F5",
-                "beat": 6,
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Gb5",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↑"
-              }
-            ]
-          },
-          {
-            "section": "Intro",
-            "barNumber": 6,
-            "key": "Db",
-            "chord": "Ab/C | Fm7",
-            "roman": "Db:V/7 | Db:iii7",
-            "dynamic": "mp",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab/C | Fm7)",
-            "cue": "Intro · Bar 6 (Ab/C | Fm7)",
-            "lh": [
-              {
-                "note": "C3",
-                "beat": 2,
-                "dur": 3
-              },
-              {
-                "note": "F3",
-                "beat": 5,
-                "dur": 3
-              }
-            ],
-            "rh": [
-              {
-                "note": "Db5",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "C5",
-                "beat": 2,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb4",
-                "beat": 4,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb4",
-                "beat": 5,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "F5",
+                "notes": [
+                  "F5",
+                  "Gb5"
+                ],
                 "beat": 6,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 7,
-                "dur": 1,
+                "beat": 6.5,
+                "dur": 2,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "C3",
+                  "beat": 0,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "F3",
+                    "G3"
+                  ],
+                  "beat": 1,
+                  "dur": 1
+                },
+                {
+                  "note": "A3",
+                  "beat": 2,
+                  "dur": 4
+                },
+                {
+                  "note": "F5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "F5",
+                    "Gb5"
+                  ],
+                  "beat": 6,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 6.5,
+                  "dur": 2
+                }
+              ]
+            }
           },
           {
             "section": "Intro",
             "barNumber": 7,
             "key": "Db",
-            "chord": "Ab | Gb",
-            "roman": "Db:V | Db:IV",
-            "dynamic": "mp",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Gb)",
-            "cue": "Intro · Bar 7 (Ab | Gb)",
-            "lh": [
-              {
-                "note": "Bb2",
-                "beat": 0,
-                "dur": 2
-              },
-              {
-                "note": "Ab2",
-                "beat": 2,
-                "dur": 2
-              },
-              {
-                "note": "Gb2",
-                "beat": 4,
-                "dur": 4
-              }
-            ],
-            "rh": [
-              {
-                "note": "Eb5",
-                "beat": 0,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Db5",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "C5",
-                "beat": 2,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "C5",
-                "beat": 3,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Db5",
-                "beat": 4,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb4",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb4",
-                "beat": 6,
-                "dur": 2,
-                "motion": "="
-              }
-            ]
-          },
-          {
-            "section": "Intro",
-            "barNumber": 8,
-            "key": "Db",
-            "chord": "Bbm7",
-            "roman": "Db:vi7",
-            "dynamic": "mp",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7)",
-            "cue": "Intro · Bar 8 (Bbm7)",
-            "lh": [
-              {
-                "notes": [
-                  "Bb2",
-                  "Bb3"
-                ],
-                "beat": 4,
-                "dur": 4
-              }
-            ],
-            "rh": [
-              {
-                "note": "Bb4",
-                "beat": 2,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "C4",
-                "beat": 4,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Verse 1A",
-            "barNumber": 9,
-            "key": "Db",
-            "chord": "Db",
-            "roman": "Db:I",
-            "dynamic": "mp",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Db)",
-            "cue": "Verse 1A · Bar 9 (Db)",
-            "lh": [
-              {
-                "notes": [
-                  "Db3",
-                  "Ab3"
-                ],
-                "beat": 6,
-                "dur": 2
-              }
-            ],
-            "rh": [
-              {
-                "note": "Db4",
-                "beat": 4,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Db4",
-                  "Eb4"
-                ],
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Eb4",
-                  "F4"
-                ],
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "F4",
-                "beat": 7,
-                "dur": 1,
-                "motion": "="
-              }
-            ]
-          },
-          {
-            "section": "Verse 1A",
-            "barNumber": 10,
-            "key": "Db",
             "chord": "Ab/C | Bbm7",
             "roman": "Db:V/7 | Db:vi7",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab/C | Bbm7)",
-            "cue": "Verse 1A · Bar 10 (Ab/C | Bbm7)",
+            "lhLabel": "Full Piano (Ab/C | Bbm7)",
+            "cue": "Intro · Bar 7",
             "lh": [
               {
-                "notes": [
-                  "C3",
-                  "Ab3"
-                ],
-                "beat": 2,
-                "dur": 4
+                "note": "C3",
+                "beat": 1,
+                "dur": 3
               },
               {
-                "notes": [
-                  "Bb2",
-                  "F3"
-                ],
-                "beat": 6,
-                "dur": 2
+                "note": "F3",
+                "beat": 4,
+                "dur": 3
               },
               {
-                "note": "Bb3",
-                "beat": 7,
+                "note": "Bb2",
+                "beat": 7.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
+                "note": "Db5",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 1,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Bb4",
+                  "C5"
+                ],
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "A4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
                 "note": "F4",
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb5",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "="
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Db5",
+                  "beat": 0,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "C3",
+                    "C5"
+                  ],
+                  "beat": 1,
+                  "dur": 3
+                },
+                {
+                  "notes": [
+                    "Bb4",
+                    "C5"
+                  ],
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "F3",
+                    "A4"
+                  ],
+                  "beat": 4,
+                  "dur": 3
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 7,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
+          },
+          {
+            "section": "Intro",
+            "barNumber": 8,
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Intro · Bar 8",
+            "lh": [
+              {
+                "note": "Ab2",
+                "beat": 1.5,
+                "dur": 2
+              },
+              {
+                "note": "Gb2",
+                "beat": 3.5,
+                "dur": 5
+              }
+            ],
+            "rh": [
+              {
+                "note": "Db5",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Bb4",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 2,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Db5",
                 "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C5",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Bb4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Bb4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "="
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Db5",
+                  "beat": 0,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 1,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Ab3",
+                    "Bb4"
+                  ],
+                  "beat": 1.5,
+                  "dur": 2
+                },
+                {
+                  "note": "C5",
+                  "beat": 2,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 3,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Gb3",
+                    "C5"
+                  ],
+                  "beat": 3.5,
+                  "dur": 5
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 4,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 5,
+                  "dur": 3
+                }
+              ]
+            }
+          },
+          {
+            "section": "Verse 1A",
+            "barNumber": 9,
+            "key": "Db",
+            "chord": "Bbm7",
+            "roman": "Db:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Bbm7)",
+            "cue": "Verse 1A · Bar 9",
+            "lh": [
+              {
+                "note": "Bb2",
+                "beat": 3,
+                "dur": 5
+              }
+            ],
+            "rh": [
+              {
+                "note": "Bb4",
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "="
               },
               {
                 "notes": [
-                  "Eb4",
-                  "F4"
+                  "C4",
+                  "Db4"
                 ],
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Bb3",
+                "beat": 3,
+                "dur": 5,
+                "motion": "↓"
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Bb4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "C4",
+                    "Db4"
+                  ],
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3,
+                  "dur": 5
+                }
+              ]
+            }
+          },
+          {
+            "section": "Verse 1A",
+            "barNumber": 10,
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 1A · Bar 10",
+            "lh": [
+              {
+                "note": "Db3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Ab3",
+                "beat": 5,
+                "dur": 3
+              }
+            ],
+            "rh": [
+              {
+                "note": "Db4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Eb4",
                 "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "="
               },
@@ -5665,16 +8630,25 @@
                 "note": "F4",
                 "beat": 5,
                 "dur": 1,
-                "motion": "="
+                "motion": "↑"
               },
               {
-                "note": "Eb4",
-                "beat": 6,
+                "note": "Db4",
+                "beat": 5.5,
                 "dur": 2,
                 "motion": "↓"
               },
               {
-                "note": "Db4",
+                "notes": [
+                  "F4",
+                  "Ab4"
+                ],
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
                 "beat": 7,
                 "dur": 1,
                 "motion": "↓"
@@ -5685,89 +8659,96 @@
             "section": "Verse 1A",
             "barNumber": 11,
             "key": "Db",
-            "chord": "Bbm7 | Gb",
-            "roman": "Db:vi7 | Db:IV",
+            "chord": "Ab/C | Bbm7",
+            "roman": "Db:V/7 | Db:vi7",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7 | Gb)",
-            "cue": "Verse 1A · Bar 11 (Bbm7 | Gb)",
+            "lhLabel": "Full Piano (Ab/C | Bbm7)",
+            "cue": "Verse 1A · Bar 11",
             "lh": [
               {
-                "notes": [
-                  "Bb2",
-                  "F3"
-                ],
-                "beat": 2,
+                "note": "C3",
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "Ab3",
+                "beat": 1,
+                "dur": 3
+              },
+              {
+                "note": "Bb2",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "F3",
+                "beat": 5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "F3",
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "note": "Bb3",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Gb2",
-                  "Db3"
-                ],
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "Gb3",
-                "beat": 7,
-                "dur": 1
+                "beat": 5.5,
+                "dur": 3
               }
             ],
             "rh": [
               {
-                "note": "Db4",
-                "beat": 3,
+                "note": "Eb4",
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "="
-              },
-              {
-                "notes": [
-                  "Db4",
-                  "Eb4"
-                ],
-                "beat": 4,
-                "dur": 1,
-                "motion": "↑"
               },
               {
                 "notes": [
                   "F4",
                   "Ab4"
                 ],
-                "beat": 5,
+                "beat": 2,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "F4",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 4,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Bb4",
+                "note": "Eb4",
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Bb4"
+                ],
                 "beat": 6,
-                "dur": 1,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "notes": [
-                  "Ab4",
-                  "Bb4"
+                  "Eb4",
+                  "F4"
                 ],
                 "beat": 7,
                 "dur": 1,
-                "motion": "="
+                "motion": "↓"
               }
             ]
           },
@@ -5775,61 +8756,106 @@
             "section": "Verse 1A",
             "barNumber": 12,
             "key": "Db",
-            "chord": "Ab | Db",
-            "roman": "Db:V | Db:I",
+            "chord": "Bbm7 | Gb",
+            "roman": "Db:vi7 | Db:IV",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Db)",
-            "cue": "Verse 1A · Bar 12 (Ab | Db)",
+            "lhLabel": "Full Piano (Bbm7 | Gb)",
+            "cue": "Verse 1A · Bar 12",
             "lh": [
               {
-                "notes": [
-                  "Ab2",
-                  "Eb3"
-                ],
-                "beat": 2,
+                "note": "Bb2",
+                "beat": 0.5,
                 "dur": 3
               },
               {
-                "note": "Ab3",
+                "note": "F3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 1.5,
+                "dur": 1
+              },
+              {
+                "note": "F3",
                 "beat": 3,
                 "dur": 1
               },
               {
-                "note": "Ab3",
-                "beat": 4,
+                "note": "Bb3",
+                "beat": 3.5,
                 "dur": 1
               },
               {
-                "note": "C4",
+                "note": "Gb2",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Db3",
                 "beat": 5,
-                "dur": 1
+                "dur": 3
               },
               {
-                "notes": [
-                  "Db3",
-                  "Ab3"
-                ],
-                "beat": 6,
-                "dur": 2
+                "note": "Gb3",
+                "beat": 5.5,
+                "dur": 3
               }
             ],
             "rh": [
               {
-                "note": "Bb4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "="
+                "note": "Db4",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↓"
               },
               {
-                "note": "Bb4",
-                "beat": 4,
+                "notes": [
+                  "Db4",
+                  "Ab4"
+                ],
+                "beat": 2,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 2.5,
                 "dur": 1,
-                "motion": "="
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
               },
               {
                 "note": "F4",
-                "beat": 5,
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Ab4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Bb4",
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↓"
               },
@@ -5839,12 +8865,12 @@
                   "Bb4"
                 ],
                 "beat": 6,
-                "dur": 1,
+                "dur": 2,
                 "motion": "↑"
               },
               {
-                "note": "Ab4",
-                "beat": 7,
+                "note": "Db4",
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
@@ -5854,68 +8880,48 @@
             "section": "Verse 1A",
             "barNumber": 13,
             "key": "Db",
-            "chord": "Db | Gb",
-            "roman": "Db:I | Db:IV",
+            "chord": "Ab | Db",
+            "roman": "Db:V | Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Db | Gb)",
-            "cue": "Verse 1A · Bar 13 (Db | Gb)",
+            "lhLabel": "Full Piano (Ab | Db)",
+            "cue": "Verse 1A · Bar 13",
             "lh": [
               {
-                "notes": [
-                  "Db3",
-                  "Ab3"
-                ],
-                "beat": 2,
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 3
+              },
+              {
+                "note": "Eb3",
+                "beat": 1,
                 "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 4,
+                "beat": 1.5,
                 "dur": 1
               },
               {
-                "notes": [
-                  "Gb2",
-                  "Db3"
-                ],
-                "beat": 6,
-                "dur": 2
+                "note": "Ab3",
+                "beat": 3,
+                "dur": 1
               },
               {
-                "note": "Gb3",
-                "beat": 7,
-                "dur": 1
+                "note": "Db3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Ab3",
+                "beat": 5,
+                "dur": 3
               }
             ],
             "rh": [
               {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Db4",
-                  "Eb4"
-                ],
-                "beat": 4,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "F4",
-                  "Ab4"
-                ],
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
                 "note": "Bb4",
-                "beat": 6,
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↑"
               },
@@ -5924,9 +8930,75 @@
                   "Ab4",
                   "Bb4"
                 ],
-                "beat": 7,
+                "beat": 2,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "Bb4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "="
+              },
+              {
+                "note": "Bb4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Eb4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Bb4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Ab4"
+                ],
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "Ab4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Db4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↑"
               }
             ]
           },
@@ -5934,88 +9006,116 @@
             "section": "Verse 1A",
             "barNumber": 14,
             "key": "Db",
-            "chord": "Ab | Fm7",
-            "roman": "Db:V | Db:iii7",
+            "chord": "Db | Gb",
+            "roman": "Db:I | Db:IV",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Fm7)",
-            "cue": "Verse 1A · Bar 14 (Ab | Fm7)",
+            "lhLabel": "Full Piano (Db | Gb)",
+            "cue": "Verse 1A · Bar 14",
             "lh": [
               {
-                "note": "Bb3",
-                "beat": 0,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab2",
-                  "Eb3"
-                ],
-                "beat": 2,
+                "note": "Db3",
+                "beat": 0.5,
                 "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "Ab3",
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "F2",
-                  "F3"
-                ],
-                "beat": 6,
+                "beat": 1,
                 "dur": 2
               },
               {
-                "note": "C4",
+                "note": "Ab3",
+                "beat": 2.5,
+                "dur": 1
+              },
+              {
+                "note": "Gb2",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Db3",
+                "beat": 5,
+                "dur": 3
+              },
+              {
+                "note": "Gb3",
+                "beat": 5.5,
+                "dur": 3
+              },
+              {
+                "note": "Bb3",
                 "beat": 7,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Bb4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Bb4",
-                "beat": 4,
-                "dur": 1,
-                "motion": "="
-              },
-              {
                 "note": "F4",
-                "beat": 5,
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Ab4",
-                "beat": 6,
+                "notes": [
+                  "Db4",
+                  "Ab4"
+                ],
+                "beat": 2,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "notes": [
-                  "F4",
-                  "Ab4"
-                ],
-                "beat": 7,
+                "note": "Db4",
+                "beat": 2.5,
                 "dur": 1,
-                "motion": "="
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Bb4",
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Ab4",
+                  "Bb4"
+                ],
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
               }
             ]
           },
@@ -6023,83 +9123,124 @@
             "section": "Verse 1A",
             "barNumber": 15,
             "key": "Db",
-            "chord": "Bbm7 | Ebm7",
-            "roman": "Db:vi7 | Db:ii7",
+            "chord": "Ab | Fm7",
+            "roman": "Db:V | Db:iii7",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7 | Ebm7)",
-            "cue": "Verse 1A · Bar 15 (Bbm7 | Ebm7)",
+            "lhLabel": "Full Piano (Ab | Fm7)",
+            "cue": "Verse 1A · Bar 15",
             "lh": [
               {
-                "note": "F3",
-                "beat": 0,
-                "dur": 1
-              },
-              {
-                "note": "F3",
-                "beat": 1,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Bb2",
-                  "F3"
-                ],
-                "beat": 2,
+                "note": "Ab2",
+                "beat": 0.5,
                 "dur": 4
               },
               {
-                "note": "Bb3",
+                "note": "Eb3",
+                "beat": 1,
+                "dur": 3
+              },
+              {
+                "note": "Ab3",
+                "beat": 1.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
                 "beat": 3,
                 "dur": 1
               },
               {
-                "note": "Bb3",
-                "beat": 4,
+                "note": "F2",
+                "beat": 4.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 5,
                 "dur": 1
               },
               {
-                "notes": [
-                  "Eb3",
-                  "Bb3"
-                ],
-                "beat": 6,
-                "dur": 2
+                "note": "F3",
+                "beat": 7,
+                "dur": 1
               }
             ],
             "rh": [
+              {
+                "note": "Db4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Bb4",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Ab4",
+                  "Bb4"
+                ],
+                "beat": 2,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "Bb4"
+                ],
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4"
+                ],
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4"
+                ],
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Ab4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "="
+              },
               {
                 "notes": [
                   "F4",
                   "Bb4"
                 ],
-                "beat": 1,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "F4",
-                "beat": 4,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Db4",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "F4",
-                "beat": 6,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↑"
-              },
-              {
-                "note": "Eb4",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
               }
             ]
           },
@@ -6107,62 +9248,106 @@
             "section": "Verse 1A",
             "barNumber": 16,
             "key": "Db",
-            "chord": "Ebm7 | Ab",
-            "roman": "Db:ii7 | Db:V",
+            "chord": "Bbm7 | Ebm7",
+            "roman": "Db:vi7 | Db:ii7",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ebm7 | Ab)",
-            "cue": "Verse 1A · Bar 16 (Ebm7 | Ab)",
+            "lhLabel": "Full Piano (Bbm7 | Ebm7)",
+            "cue": "Verse 1A · Bar 16",
             "lh": [
               {
-                "notes": [
-                  "Eb3",
-                  "Bb3"
-                ],
-                "beat": 2,
+                "note": "F3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "Bb2",
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "F3",
+                "beat": 1,
                 "dur": 3
               },
               {
-                "notes": [
-                  "Ab2",
-                  "Eb3"
-                ],
-                "beat": 6,
-                "dur": 2
+                "note": "Bb3",
+                "beat": 1.5,
+                "dur": 1
               },
               {
-                "note": "Ab3",
-                "beat": 7,
+                "note": "Bb3",
+                "beat": 3,
                 "dur": 1
+              },
+              {
+                "note": "Eb3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Bb3",
+                "beat": 5,
+                "dur": 3
               }
             ],
             "rh": [
               {
                 "note": "F4",
-                "beat": 4,
+                "beat": 0,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "Ab4",
+                "beat": 2,
                 "dur": 1,
                 "motion": "↑"
-              },
-              {
-                "note": "Db4",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb3",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↓"
               },
               {
                 "notes": [
-                  "Eb4",
+                  "Db4",
                   "F4"
                 ],
-                "beat": 7,
+                "beat": 2.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Db4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "Gb4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
               }
             ]
           },
@@ -6170,109 +9355,63 @@
             "section": "Verse 1B",
             "barNumber": 17,
             "key": "Db",
-            "chord": "Ab | Db",
-            "roman": "Db:V | Db:I",
+            "chord": "Ebm7 | Ab",
+            "roman": "Db:ii7 | Db:V",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Db)",
-            "cue": "Verse 1B · Bar 17 (Ab | Db)",
+            "lhLabel": "Full Piano (Ebm7 | Ab)",
+            "cue": "Verse 1B · Bar 17",
             "lh": [
               {
-                "note": "Ab3",
-                "beat": 0,
-                "dur": 1
+                "note": "Eb3",
+                "beat": 0.5,
+                "dur": 4
               },
               {
-                "note": "Ab2",
-                "beat": 2,
+                "note": "Bb3",
+                "beat": 1,
                 "dur": 3
               },
               {
-                "notes": [
-                  "Db3",
-                  "Ab3"
-                ],
-                "beat": 6,
-                "dur": 2
+                "note": "Ab2",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Eb3",
+                "beat": 5,
+                "dur": 3
+              },
+              {
+                "note": "Ab3",
+                "beat": 5.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 7,
+                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Db4",
-                "beat": 4,
+                "note": "Eb4",
+                "beat": 1.5,
                 "dur": 1,
-                "motion": "↓"
+                "motion": "="
               },
               {
-                "notes": [
-                  "Db4",
-                  "Eb4"
-                ],
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Eb4",
-                  "F4"
-                ],
-                "beat": 6,
-                "dur": 1,
+                "note": "Ab4",
+                "beat": 2,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "F4",
-                "beat": 7,
+                "beat": 2.5,
                 "dur": 1,
-                "motion": "="
-              }
-            ]
-          },
-          {
-            "section": "Verse 1B",
-            "barNumber": 18,
-            "key": "Db",
-            "chord": "Ab/C | Bbm7",
-            "roman": "Db:V/7 | Db:vi7",
-            "dynamic": "mf",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab/C | Bbm7)",
-            "cue": "Verse 1B · Bar 18 (Ab/C | Bbm7)",
-            "lh": [
-              {
-                "note": "Ab3",
-                "beat": 0,
-                "dur": 2
+                "motion": "↓"
               },
-              {
-                "notes": [
-                  "C3",
-                  "Ab3"
-                ],
-                "beat": 2,
-                "dur": 4
-              },
-              {
-                "note": "Ab3",
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Bb2",
-                  "F3"
-                ],
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "Bb3",
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
               {
                 "note": "F4",
                 "beat": 3,
@@ -6281,18 +9420,24 @@
               },
               {
                 "notes": [
-                  "Eb4",
-                  "F4"
+                  "Db4",
+                  "Eb4"
                 ],
                 "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "Bb3",
+                "beat": 4.5,
                 "dur": 1,
-                "motion": "="
+                "motion": "↓"
               },
               {
                 "note": "F4",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
-                "motion": "="
+                "motion": "↑"
               },
               {
                 "note": "Eb4",
@@ -6302,7 +9447,7 @@
               },
               {
                 "note": "Db4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
@@ -6310,162 +9455,73 @@
           },
           {
             "section": "Verse 1B",
-            "barNumber": 19,
-            "key": "Db",
-            "chord": "Ab | Gb",
-            "roman": "Db:V | Db:IV",
-            "dynamic": "mf",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Gb)",
-            "cue": "Verse 1B · Bar 19 (Ab | Gb)",
-            "lh": [
-              {
-                "note": "Bb3",
-                "beat": 0,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab2",
-                  "F3"
-                ],
-                "beat": 2,
-                "dur": 3
-              },
-              {
-                "note": "C4",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "Ab3",
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Gb2",
-                  "Db3"
-                ],
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "Gb3",
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "notes": [
-                  "Db4",
-                  "Eb4"
-                ],
-                "beat": 4,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "F4",
-                  "Ab4"
-                ],
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Ab4",
-                  "Bb4"
-                ],
-                "beat": 7,
-                "dur": 1,
-                "motion": "="
-              }
-            ]
-          },
-          {
-            "section": "Verse 1B",
-            "barNumber": 20,
+            "barNumber": 18,
             "key": "Db",
             "chord": "Ab | Db",
             "roman": "Db:V | Db:I",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Db)",
-            "cue": "Verse 1B · Bar 20 (Ab | Db)",
+            "lhLabel": "Full Piano (Ab | Db)",
+            "cue": "Verse 1B · Bar 18",
             "lh": [
               {
-                "note": "Gb3",
-                "beat": 0,
-                "dur": 1
-              },
-              {
-                "note": "Bb3",
-                "beat": 1,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab2",
-                  "Eb3"
-                ],
-                "beat": 2,
+                "note": "Ab2",
+                "beat": 0.5,
                 "dur": 3
               },
               {
-                "note": "C4",
-                "beat": 3,
-                "dur": 1
+                "note": "Db3",
+                "beat": 4.5,
+                "dur": 4
               },
               {
                 "note": "Ab3",
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "note": "C4",
                 "beat": 5,
-                "dur": 1
+                "dur": 2
               },
               {
-                "notes": [
-                  "Db3",
-                  "Ab3"
-                ],
-                "beat": 6,
-                "dur": 2
+                "note": "Ab3",
+                "beat": 7,
+                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Bb4",
+                "note": "Eb4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Ab4"
+                ],
+                "beat": 0.5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
                 "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db4",
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "="
               },
               {
-                "note": "Bb4",
+                "note": "Eb4",
                 "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "="
               },
@@ -6473,6 +9529,259 @@
                 "note": "F4",
                 "beat": 5,
                 "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Ab4"
+                ],
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              }
+            ]
+          },
+          {
+            "section": "Verse 1B",
+            "barNumber": 19,
+            "key": "Db",
+            "chord": "Ab/C | Bbm7",
+            "roman": "Db:V/7 | Db:vi7",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Ab/C | Bbm7)",
+            "cue": "Verse 1B · Bar 19",
+            "lh": [
+              {
+                "note": "C3",
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "Ab3",
+                "beat": 1,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "Bb2",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "F3",
+                "beat": 5,
+                "dur": 3
+              },
+              {
+                "note": "Bb3",
+                "beat": 5.5,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "note": "F4",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "F4"
+                ],
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Ab4"
+                ],
+                "beat": 2,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F4",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Ab4"
+                ],
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "Db4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ]
+          },
+          {
+            "section": "Verse 1B",
+            "barNumber": 20,
+            "key": "Db",
+            "chord": "Ab | Gb",
+            "roman": "Db:V | Db:IV",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Ab | Gb)",
+            "cue": "Verse 1B · Bar 20",
+            "lh": [
+              {
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 1,
+                "dur": 3
+              },
+              {
+                "note": "Ab3",
+                "beat": 2.5,
+                "dur": 1
+              },
+              {
+                "note": "Gb2",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Db3",
+                "beat": 5,
+                "dur": 3
+              },
+              {
+                "note": "Gb3",
+                "beat": 5.5,
+                "dur": 1
+              },
+              {
+                "note": "Gb3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "note": "Ab4",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Ab4"
+                ],
+                "beat": 2,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4"
+                ],
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Bb4"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 5.5,
+                "dur": 1,
                 "motion": "↓"
               },
               {
@@ -6481,12 +9790,12 @@
                   "Bb4"
                 ],
                 "beat": 6,
-                "dur": 1,
+                "dur": 2,
                 "motion": "↑"
               },
               {
-                "note": "Ab4",
-                "beat": 7,
+                "note": "Db4",
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
@@ -6496,76 +9805,51 @@
             "section": "Verse 1B",
             "barNumber": 21,
             "key": "Db",
-            "chord": "Db | Gb",
-            "roman": "Db:I | Db:IV",
+            "chord": "Ab | Db",
+            "roman": "Db:V | Db:I",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Db | Gb)",
-            "cue": "Verse 1B · Bar 21 (Db | Gb)",
+            "lhLabel": "Full Piano (Ab | Db)",
+            "cue": "Verse 1B · Bar 21",
             "lh": [
               {
-                "notes": [
-                  "Db3",
-                  "Ab3"
-                ],
-                "beat": 2,
+                "note": "Bb3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "Ab2",
+                "beat": 0.5,
                 "dur": 3
               },
               {
-                "notes": [
-                  "Ab3",
-                  "C4"
-                ],
-                "beat": 4,
-                "dur": 1
+                "note": "Eb3",
+                "beat": 1,
+                "dur": 3
               },
               {
-                "note": "B3",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Gb2",
-                  "Gb3"
-                ],
-                "beat": 6,
+                "note": "Ab3",
+                "beat": 3,
                 "dur": 2
               },
               {
-                "note": "Bb3",
-                "beat": 7,
-                "dur": 1
+                "note": "Db3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Ab3",
+                "beat": 5,
+                "dur": 3
               }
             ],
             "rh": [
               {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "notes": [
-                  "Db4",
-                  "Eb4"
+                  "C4",
+                  "Bb4"
                 ],
-                "beat": 4,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "F4",
-                  "Ab4"
-                ],
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb4",
-                "beat": 6,
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↑"
               },
@@ -6574,9 +9858,81 @@
                   "Ab4",
                   "Bb4"
                 ],
-                "beat": 7,
+                "beat": 2,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Bb4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "="
+              },
+              {
+                "note": "Bb4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "C4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "F4"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Ab4"
+                ],
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Bb4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Ab4"
+                ],
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "Ab4"
+                ],
+                "beat": 6,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Db4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↑"
               }
             ]
           },
@@ -6584,102 +9940,132 @@
             "section": "Verse 1B",
             "barNumber": 22,
             "key": "Db",
-            "chord": "Ab | Fm7",
-            "roman": "Db:V | Db:iii7",
+            "chord": "Db | Gb",
+            "roman": "Db:I | Db:IV",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Fm7)",
-            "cue": "Verse 1B · Bar 22 (Ab | Fm7)",
+            "lhLabel": "Full Piano (Db | Gb)",
+            "cue": "Verse 1B · Bar 22",
             "lh": [
               {
-                "note": "Gb3",
-                "beat": 0,
-                "dur": 2
+                "note": "Db3",
+                "beat": 0.5,
+                "dur": 3
               },
               {
-                "note": "Bb3",
+                "note": "Ab3",
                 "beat": 1,
                 "dur": 1
               },
               {
-                "notes": [
-                  "Ab2",
-                  "Eb3"
-                ],
-                "beat": 2,
-                "dur": 3
-              },
-              {
-                "note": "C4",
-                "beat": 3,
-                "dur": 1
-              },
-              {
                 "note": "Ab3",
-                "beat": 4,
+                "beat": 2.5,
                 "dur": 1
               },
               {
-                "note": "C4",
+                "note": "B3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
+                "note": "Gb2",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Gb3",
                 "beat": 5,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "F2",
-                  "F3"
-                ],
-                "beat": 6,
                 "dur": 2
               },
               {
-                "note": "C4",
+                "note": "Bb3",
+                "beat": 5.5,
+                "dur": 1
+              },
+              {
+                "note": "Gb3",
                 "beat": 7,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "F5",
+                "note": "Ab4",
                 "beat": 0,
-                "dur": 3,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db4",
+                "beat": 2,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db4",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb4"
+                ],
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4,
+                "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Bb4",
-                "beat": 3,
+                "beat": 4.5,
                 "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb4",
-                "beat": 4,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "notes": [
-                  "F4",
-                  "Bb4"
-                ],
-                "beat": 5,
-                "dur": 1,
-                "motion": "="
+                "motion": "↑"
               },
               {
                 "note": "Ab4",
-                "beat": 6,
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "notes": [
-                  "F4",
-                  "Ab4"
+                  "Gb4",
+                  "Bb4"
                 ],
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F5",
                 "beat": 7,
                 "dur": 1,
-                "motion": "="
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↓"
               }
             ]
           },
@@ -6687,90 +10073,129 @@
             "section": "Verse 1B",
             "barNumber": 23,
             "key": "Db",
-            "chord": "Bbm7 | Ebm7",
-            "roman": "Db:vi7 | Db:ii7",
+            "chord": "Ab | Fm7",
+            "roman": "Db:V | Db:iii7",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7 | Ebm7)",
-            "cue": "Verse 1B · Bar 23 (Bbm7 | Ebm7)",
+            "lhLabel": "Full Piano (Ab | Fm7)",
+            "cue": "Verse 1B · Bar 23",
             "lh": [
               {
-                "note": "F3",
+                "note": "Bb3",
                 "beat": 0,
-                "dur": 2
+                "dur": 1
               },
               {
-                "notes": [
-                  "Bb2",
-                  "F3"
-                ],
-                "beat": 2,
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "Eb3",
+                "beat": 1,
                 "dur": 3
               },
               {
-                "notes": [
-                  "Bb3",
-                  "C4"
-                ],
+                "note": "Ab3",
                 "beat": 3,
                 "dur": 1
               },
               {
-                "note": "Bb3",
-                "beat": 4,
+                "note": "F2",
+                "beat": 4.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 5,
                 "dur": 1
               },
               {
-                "note": "Eb3",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "Bb3",
+                "note": "F3",
                 "beat": 7,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Bb4",
-                "beat": 0,
+                "notes": [
+                  "C4",
+                  "Bb4"
+                ],
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "F4",
-                "beat": 1,
-                "dur": 3,
-                "motion": "↓"
-              },
-              {
                 "notes": [
-                  "Bb3",
-                  "F4"
+                  "C4",
+                  "Ab4",
+                  "Bb4"
                 ],
-                "beat": 4,
-                "dur": 1,
+                "beat": 2,
+                "dur": 2,
                 "motion": "="
               },
               {
-                "note": "F4",
-                "beat": 5,
+                "note": "Bb4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "="
               },
               {
                 "notes": [
                   "Eb4",
+                  "Bb4"
+                ],
+                "beat": 3.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "C4",
                   "F4"
                 ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4"
+                ],
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Ab4",
                 "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "="
               },
               {
-                "note": "Eb4",
+                "note": "Bb4",
                 "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F4",
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
@@ -6780,81 +10205,127 @@
             "section": "Verse 1B",
             "barNumber": 24,
             "key": "Db",
-            "chord": "Ab | Db",
-            "roman": "Db:V | Db:I",
+            "chord": "Bbm7 | Ebm7",
+            "roman": "Db:vi7 | Db:ii7",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Db)",
-            "cue": "Verse 1B · Bar 24 (Ab | Db)",
+            "lhLabel": "Full Piano (Bbm7 | Ebm7)",
+            "cue": "Verse 1B · Bar 24",
             "lh": [
               {
-                "note": "Bb3",
-                "beat": 0,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab2",
-                  "Eb3"
-                ],
-                "beat": 2,
+                "note": "Bb2",
+                "beat": 0.5,
                 "dur": 3
               },
               {
-                "notes": [
-                  "Ab3",
-                  "C4"
-                ],
+                "note": "F3",
+                "beat": 1,
+                "dur": 3
+              },
+              {
+                "note": "Bb3",
+                "beat": 1.5,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
                 "beat": 3,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "C4"
-                ],
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Db3",
-                  "Ab3"
-                ],
-                "beat": 6,
                 "dur": 2
+              },
+              {
+                "note": "Eb3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Bb3",
+                "beat": 5.5,
+                "dur": 2
+              },
+              {
+                "note": "Bb3",
+                "beat": 7,
+                "dur": 1
               }
             ],
             "rh": [
               {
-                "notes": [
-                  "Db4",
-                  "Eb4"
-                ],
-                "beat": 1,
+                "note": "F4",
+                "beat": 0,
                 "dur": 3,
                 "motion": "="
               },
               {
+                "note": "C4",
+                "beat": 2,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Bb3",
+                  "Db4"
+                ],
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
                 "note": "F4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Ab4"
+                ],
                 "beat": 4,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "notes": [
-                  "Bb3",
-                  "Eb4"
+                  "Eb4",
+                  "F4"
                 ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
                 "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "Gb4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Db4",
-                "beat": 6,
-                "dur": 2,
-                "motion": "↓"
+                "notes": [
+                  "Db4",
+                  "Eb4"
+                ],
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
               }
             ]
           },
@@ -6862,64 +10333,113 @@
             "section": "Chorus 1",
             "barNumber": 25,
             "key": "Db",
-            "chord": "Db | Bbm7",
-            "roman": "Db:I | Db:vi7",
+            "chord": "Ab | Db",
+            "roman": "Db:V | Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Db | Bbm7)",
-            "cue": "Chorus 1 · Bar 25 (Db | Bbm7)",
+            "lhLabel": "Full Piano (Ab | Db)",
+            "cue": "Chorus 1 · Bar 25",
             "lh": [
               {
-                "note": "Db3",
-                "beat": 2,
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "Eb3",
+                "beat": 1,
                 "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 3,
-                "dur": 2
-              },
-              {
-                "note": "Bb2",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "Bb3",
-                "beat": 7,
+                "beat": 1.5,
                 "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
+                "note": "Db3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Ab3",
+                "beat": 5,
+                "dur": 3
               }
             ],
             "rh": [
               {
-                "note": "Db5",
+                "notes": [
+                  "Eb4",
+                  "Gb4"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 2,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "F4"
+                ],
+                "beat": 2.5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "Bb3",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb4"
+                ],
                 "beat": 4,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Eb5",
+                "note": "Db4",
                 "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "notes": [
-                  "Db5",
-                  "F5"
-                ],
+                "note": "Ab4",
                 "beat": 6,
-                "dur": 1,
+                "dur": 2,
                 "motion": "↑"
               },
               {
-                "notes": [
-                  "Bb4",
-                  "Db5"
-                ],
+                "note": "Db4",
                 "beat": 7,
                 "dur": 1,
                 "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↑"
               }
             ]
           },
@@ -6927,147 +10447,36 @@
             "section": "Chorus 1",
             "barNumber": 26,
             "key": "Db",
-            "chord": "Ab | Fm7",
-            "roman": "Db:V | Db:iii7",
+            "chord": "Db | Bbm7",
+            "roman": "Db:I | Db:vi7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Fm7)",
-            "cue": "Chorus 1 · Bar 26 (Ab | Fm7)",
+            "lhLabel": "Full Piano (Db | Bbm7)",
+            "cue": "Chorus 1 · Bar 26",
             "lh": [
               {
-                "note": "Ab2",
-                "beat": 2,
+                "note": "Db3",
+                "beat": 0.5,
                 "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "C4"
-                ],
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "note": "F2",
-                "beat": 6,
+                "beat": 2,
                 "dur": 2
               },
               {
-                "notes": [
-                  "F3",
-                  "C4"
-                ],
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Gb4",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Gb4",
-                  "F5"
-                ],
-                "beat": 1,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "F5",
-                  "Gb5"
-                ],
-                "beat": 2,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Eb5",
-                  "F5"
-                ],
-                "beat": 3,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "C5",
-                  "Eb5"
-                ],
-                "beat": 6,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Ab4",
-                  "C5"
-                ],
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Chorus 1",
-            "barNumber": 27,
-            "key": "Db",
-            "chord": "Bbm7 | Ebm7",
-            "roman": "Db:vi7 | Db:ii7",
-            "dynamic": "f",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7 | Ebm7)",
-            "cue": "Chorus 1 · Bar 27 (Bbm7 | Ebm7)",
-            "lh": [
-              {
-                "note": "F3",
-                "beat": 0,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Bb2",
-                  "Bb3"
-                ],
-                "beat": 2,
-                "dur": 3
-              },
-              {
-                "note": "F3",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "F3",
-                  "Bb3"
-                ],
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Eb3",
-                  "Bb3"
-                ],
-                "beat": 6,
-                "dur": 2
+                "note": "Bb2",
+                "beat": 4.5,
+                "dur": 4
               },
               {
                 "note": "Bb3",
-                "beat": 7,
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 6.5,
                 "dur": 1
               }
             ],
@@ -7075,6 +10484,27 @@
               {
                 "note": "F4",
                 "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 0.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Db5"
+                ],
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3,
                 "dur": 1,
                 "motion": "↓"
               },
@@ -7083,51 +10513,217 @@
                   "F4",
                   "Eb5"
                 ],
-                "beat": 1,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
+                "note": "Ab4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
                 "notes": [
-                  "Db5",
-                  "Eb5"
+                  "F4",
+                  "Bb4",
+                  "F5"
                 ],
-                "beat": 2,
+                "beat": 4.5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Bb4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Bb4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "="
               },
               {
                 "notes": [
-                  "C5",
-                  "Db5"
-                ],
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Db5",
-                  "Eb5"
-                ],
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Eb5",
-                  "F5"
+                  "Db4",
+                  "Gb4"
                 ],
                 "beat": 7,
                 "dur": 1,
                 "motion": "↓"
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Gb4"
+                ],
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
+              }
+            ]
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 27,
+            "key": "Db",
+            "chord": "Ab | Fm7",
+            "roman": "Db:V | Db:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Ab | Fm7)",
+            "cue": "Chorus 1 · Bar 27",
+            "lh": [
+              {
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 3
+              },
+              {
+                "note": "Ab3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F2",
+                "beat": 4.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "Bb4",
+                  "F5"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Gb5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F5",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb5",
+                "beat": 2,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "C4",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4",
+                  "Ab4",
+                  "Eb5"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Ab4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Ab4"
+                ],
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "F4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
               }
             ]
           },
@@ -7135,53 +10731,100 @@
             "section": "Chorus 1",
             "barNumber": 28,
             "key": "Db",
-            "chord": "Bbm7 | Fm7",
-            "roman": "Db:vi7 | Db:iii7",
+            "chord": "Bbm7 | Ebm7",
+            "roman": "Db:vi7 | Db:ii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7 | Fm7)",
-            "cue": "Chorus 1 · Bar 28 (Bbm7 | Fm7)",
+            "lhLabel": "Full Piano (Bbm7 | Ebm7)",
+            "cue": "Chorus 1 · Bar 28",
             "lh": [
               {
-                "note": "Bb3",
-                "beat": 1,
-                "dur": 2
+                "notes": [
+                  "Bb2",
+                  "Bb3"
+                ],
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "F3",
+                "beat": 2,
+                "dur": 1
               },
               {
                 "note": "Bb3",
-                "beat": 4,
+                "beat": 2.5,
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 3,
                 "dur": 1
               },
               {
                 "notes": [
-                  "F2",
-                  "C3"
-                ],
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "notes": [
-                  "F3",
+                  "Eb3",
                   "Bb3"
                 ],
-                "beat": 7,
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Bb3",
+                "beat": 6,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Bb4",
+                "notes": [
+                  "Ab4",
+                  "Eb5"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Ab4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Db5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db5",
                 "beat": 2,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "notes": [
-                  "C5",
+                  "Db4",
                   "Db5"
                 ],
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↑"
               },
@@ -7192,10 +10835,33 @@
                 "motion": "↑"
               },
               {
-                "note": "F5",
-                "beat": 5,
-                "dur": 3,
+                "note": "Bb5",
+                "beat": 4.5,
+                "dur": 2,
                 "motion": "↑"
+              },
+              {
+                "note": "F5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F5",
+                "beat": 6,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "F4",
+                  "Gb4",
+                  "Eb5"
+                ],
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "↓"
               }
             ]
           },
@@ -7203,88 +10869,70 @@
             "section": "Chorus 1",
             "barNumber": 29,
             "key": "Db",
-            "chord": "Fm7 | Bbm7",
-            "roman": "Db:iii7 | Db:vi7",
+            "chord": "Bbm7 | Fm7",
+            "roman": "Db:vi7 | Db:iii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Fm7 | Bbm7)",
-            "cue": "Chorus 1 · Bar 29 (Fm7 | Bbm7)",
+            "lhLabel": "Full Piano (Bbm7 | Fm7)",
+            "cue": "Chorus 1 · Bar 29",
             "lh": [
               {
-                "note": "F3",
+                "note": "Bb3",
                 "beat": 0,
-                "dur": 1
+                "dur": 2
               },
               {
-                "notes": [
-                  "Bb3",
-                  "C4"
-                ],
-                "beat": 1,
+                "note": "Bb3",
+                "beat": 2.5,
                 "dur": 1
               },
               {
                 "note": "F2",
-                "beat": 2,
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "C3",
+                "beat": 5,
                 "dur": 3
               },
               {
                 "note": "F3",
-                "beat": 3,
+                "beat": 5.5,
                 "dur": 1
               },
               {
-                "notes": [
-                  "F3",
-                  "A3"
-                ],
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "A3",
-                  "C4"
-                ],
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Bb2",
-                  "Bb3"
-                ],
+                "note": "Bb3",
                 "beat": 6,
-                "dur": 2
+                "dur": 1
               },
               {
-                "notes": [
-                  "F3",
-                  "Bb3"
-                ],
+                "note": "F3",
                 "beat": 7,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 7.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Db5",
-                "beat": 4,
-                "dur": 1,
+                "notes": [
+                  "Eb4",
+                  "Bb4"
+                ],
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
                 "notes": [
-                  "Db5",
-                  "F5"
+                  "Gb4",
+                  "C5"
                 ],
-                "beat": 6,
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↑"
               },
@@ -7293,7 +10941,28 @@
                   "Bb4",
                   "Db5"
                 ],
-                "beat": 7,
+                "beat": 2,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "Eb5"
+                ],
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               }
@@ -7303,118 +10972,36 @@
             "section": "Chorus 1",
             "barNumber": 30,
             "key": "Db",
-            "chord": "Ab | Fm7",
-            "roman": "Db:V | Db:iii7",
+            "chord": "Fm7 | Bbm7",
+            "roman": "Db:iii7 | Db:vi7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Fm7)",
-            "cue": "Chorus 1 · Bar 30 (Ab | Fm7)",
+            "lhLabel": "Full Piano (Fm7 | Bbm7)",
+            "cue": "Chorus 1 · Bar 30",
             "lh": [
               {
-                "note": "F3",
-                "beat": 1,
-                "dur": 1
-              },
-              {
-                "note": "Ab2",
-                "beat": 2,
+                "note": "F2",
+                "beat": 0.5,
                 "dur": 3
               },
               {
                 "note": "F3",
-                "beat": 3,
-                "dur": 2
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "C4"
-                ],
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "note": "F2",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "notes": [
-                  "F3",
-                  "C4"
-                ],
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Gb4",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Gb4",
-                  "F5"
-                ],
-                "beat": 1,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "F5",
-                  "Gb5"
-                ],
                 "beat": 2,
-                "dur": 1,
-                "motion": "↑"
+                "dur": 1
               },
               {
-                "notes": [
-                  "Eb5",
-                  "F5"
-                ],
-                "beat": 3,
-                "dur": 2,
-                "motion": "↓"
+                "note": "A3",
+                "beat": 2.5,
+                "dur": 1
               },
-              {
-                "notes": [
-                  "C5",
-                  "Eb5"
-                ],
-                "beat": 6,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Ab4",
-                  "C5"
-                ],
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Chorus 1",
-            "barNumber": 31,
-            "key": "Db",
-            "chord": "Bbm7 | Gb",
-            "roman": "Db:vi7 | Db:IV",
-            "dynamic": "f",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7 | Gb)",
-            "cue": "Chorus 1 · Bar 31 (Bbm7 | Gb)",
-            "lh": [
               {
                 "note": "F3",
-                "beat": 1,
+                "beat": 3,
+                "dur": 2
+              },
+              {
+                "note": "A3",
+                "beat": 3.5,
                 "dur": 1
               },
               {
@@ -7422,400 +11009,151 @@
                   "Bb2",
                   "Bb3"
                 ],
-                "beat": 2,
-                "dur": 3
+                "beat": 4.5,
+                "dur": 4
               },
               {
                 "note": "F3",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "F3",
-                  "Bb3"
-                ],
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "note": "Gb2",
                 "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 6.5,
                 "dur": 2
               },
               {
-                "notes": [
-                  "Gb3",
-                  "Bb3"
-                ],
-                "beat": 7,
+                "note": "F3",
+                "beat": 7.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "F4",
+                "note": "C4",
                 "beat": 0,
                 "dur": 1,
-                "motion": "↓"
+                "motion": "="
+              },
+              {
+                "note": "F4",
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↑"
               },
               {
                 "notes": [
                   "F4",
-                  "Eb5"
+                  "Db5"
                 ],
-                "beat": 1,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "notes": [
-                  "Db5",
+                  "C4",
                   "Eb5"
                 ],
-                "beat": 2,
+                "beat": 3.5,
                 "dur": 1,
-                "motion": "="
+                "motion": "↑"
               },
               {
-                "notes": [
-                  "C5",
-                  "Db5"
-                ],
-                "beat": 3,
+                "note": "F4",
+                "beat": 4,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "notes": [
                   "F4",
-                  "Db5"
+                  "F5"
                 ],
-                "beat": 5,
-                "dur": 1,
-                "motion": "="
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
               },
               {
-                "note": "Gb4",
-                "beat": 6,
+                "note": "Db5",
+                "beat": 5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Bb4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Bb4"
+                ],
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Gb4",
                 "beat": 7,
                 "dur": 1,
-                "motion": "↑"
+                "motion": "↓"
+              },
+              {
+                "note": "Gb4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
               }
             ]
           },
           {
             "section": "Chorus 1",
-            "barNumber": 32,
-            "key": "Db",
-            "chord": "Ab | Db",
-            "roman": "Db:V | Db:I",
-            "dynamic": "f",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Db)",
-            "cue": "Chorus 1 · Bar 32 (Ab | Db)",
-            "lh": [
-              {
-                "note": "Gb3",
-                "beat": 1,
-                "dur": 1
-              },
-              {
-                "note": "Ab2",
-                "beat": 2,
-                "dur": 3
-              },
-              {
-                "note": "Ab3",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "note": "Ab3",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "note": "Db3",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "Ab3",
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Db5",
-                "beat": 2,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "C5",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb4",
-                "beat": 4,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "C5",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Db5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              }
-            ]
-          },
-          {
-            "section": "Interlude",
-            "barNumber": 33,
-            "key": "Db",
-            "chord": "Bbm7",
-            "roman": "Db:vi7",
-            "dynamic": "mp",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7)",
-            "cue": "Interlude · Bar 33 (Bbm7)",
-            "lh": [
-              {
-                "note": "Bb2",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "notes": [
-                  "F3",
-                  "Bb3"
-                ],
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Bb4",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Interlude",
-            "barNumber": 34,
+            "barNumber": 31,
             "key": "Db",
             "chord": "Ab | Fm7",
             "roman": "Db:V | Db:iii7",
-            "dynamic": "mp",
+            "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Fm7)",
-            "cue": "Interlude · Bar 34 (Ab | Fm7)",
+            "lhLabel": "Full Piano (Ab | Fm7)",
+            "cue": "Chorus 1 · Bar 31",
             "lh": [
               {
                 "note": "Ab2",
-                "beat": 2,
+                "beat": 0.5,
                 "dur": 3
               },
               {
                 "note": "F3",
-                "beat": 3,
-                "dur": 2
-              },
-              {
-                "note": "C4",
-                "beat": 4,
-                "dur": 2
-              },
-              {
-                "note": "F2",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "notes": [
-                  "F3",
-                  "C4"
-                ],
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Bb4",
-                "beat": 0,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Bb4",
-                "beat": 1,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Bb4",
-                "beat": 2,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "C5",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Eb5",
-                "beat": 4,
-                "dur": 3,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab4",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Interlude",
-            "barNumber": 35,
-            "key": "Db",
-            "chord": "Bbm7 | Ebm7",
-            "roman": "Db:vi7 | Db:ii7",
-            "dynamic": "mp",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7 | Ebm7)",
-            "cue": "Interlude · Bar 35 (Bbm7 | Ebm7)",
-            "lh": [
-              {
-                "note": "F3",
-                "beat": 0,
-                "dur": 2
-              },
-              {
-                "note": "C4",
-                "beat": 1,
-                "dur": 1
-              },
-              {
-                "note": "Bb2",
-                "beat": 2,
-                "dur": 3
-              },
-              {
-                "notes": [
-                  "F3",
-                  "Bb3"
-                ],
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "F3",
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "note": "Eb3",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "Bb3",
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Ab4",
-                "beat": 0,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Ab4",
-                "beat": 2,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Bb4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Db5",
-                "beat": 4,
-                "dur": 4,
-                "motion": "↑"
-              }
-            ]
-          },
-          {
-            "section": "Interlude",
-            "barNumber": 36,
-            "key": "Db",
-            "chord": "Ab | Db",
-            "roman": "Db:V | Db:I",
-            "dynamic": "mp",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Db)",
-            "cue": "Interlude · Bar 36 (Ab | Db)",
-            "lh": [
-              {
-                "note": "Ab2",
-                "beat": 2,
-                "dur": 3
-              },
-              {
-                "notes": [
-                  "Eb3",
-                  "Ab3"
-                ],
-                "beat": 3,
-                "dur": 2
-              },
-              {
-                "note": "C4",
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "note": "Db3",
-                "beat": 6,
+                "beat": 1.5,
                 "dur": 2
               },
               {
                 "note": "Ab3",
-                "beat": 7,
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F2",
+                "beat": 4.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 7.5,
                 "dur": 1
               }
             ],
@@ -7827,36 +11165,729 @@
                 "motion": "↑"
               },
               {
-                "note": "Eb5",
+                "notes": [
+                  "Eb4",
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Gb5",
                 "beat": 1,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F5",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb5",
+                "beat": 2,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "C4",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4",
+                  "Eb5"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Ab4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4",
+                  "Ab4"
+                ],
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
+              }
+            ]
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 32,
+            "key": "Db",
+            "chord": "Bbm7 | Gb",
+            "roman": "Db:vi7 | Db:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Bbm7 | Gb)",
+            "cue": "Chorus 1 · Bar 32",
+            "lh": [
+              {
+                "notes": [
+                  "Bb2",
+                  "Bb3"
+                ],
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "F3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 2.5,
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "Gb2",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Gb3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 6.5,
+                "dur": 2
+              },
+              {
+                "note": "Gb3",
+                "beat": 7.5,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F4",
+                  "Ab4",
+                  "Eb5"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "F4",
+                  "Ab4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Db5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
                 "beat": 2,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Ab4"
+                ],
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "F4",
+                  "Db5"
+                ],
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Gb4"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Gb4",
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ]
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 33,
+            "key": "Db",
+            "chord": "Ab | Db",
+            "roman": "Db:V | Db:I",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Ab | Db)",
+            "cue": "Interlude · Bar 33",
+            "lh": [
+              {
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 3
+              },
+              {
+                "note": "Ab3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
+                "note": "Db3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Ab3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C4",
+                  "Eb4",
+                  "Ab4",
+                  "Db5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C5",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb4",
+                  "Ab4",
+                  "Bb4"
+                ],
+                "beat": 2.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "F4",
+                  "Ab4",
+                  "Db5"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ]
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 34,
+            "key": "Db",
+            "chord": "Bbm7",
+            "roman": "Db:vi7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Bbm7)",
+            "cue": "Interlude · Bar 34",
+            "lh": [
+              {
+                "note": "Bb2",
+                "beat": 4.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 5.5,
+                "dur": 3
+              },
+              {
+                "note": "Bb3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "Gb4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "F4"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Ab4",
+                  "Bb4"
+                ],
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Bb4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Bb4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 35,
+            "key": "Db",
+            "chord": "Ab | Fm7",
+            "roman": "Db:V | Db:iii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Ab | Fm7)",
+            "cue": "Interlude · Bar 35",
+            "lh": [
+              {
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "F3",
+                "beat": 1.5,
+                "dur": 2
+              },
+              {
+                "note": "F2",
+                "beat": 4.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 5.5,
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F4",
+                  "Bb4"
+                ],
+                "beat": 0,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Bb4",
+                "beat": 0.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "C5",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "Db5"
+                ],
+                "beat": 2,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 3,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "Ab4",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Ab4"
+                ],
+                "beat": 6,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "F4",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Ab4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Bb4",
+                  "beat": 0,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 2,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 3,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 6,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 7,
+                  "dur": 1
+                }
+              ]
+            }
+          },
+          {
+            "section": "Interlude",
+            "barNumber": 36,
+            "key": "Db",
+            "chord": "Bbm7 | Ebm7",
+            "roman": "Db:vi7 | Db:ii7",
+            "dynamic": "mp",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Bbm7 | Ebm7)",
+            "cue": "Interlude · Bar 36",
+            "lh": [
+              {
+                "note": "Bb2",
+                "beat": 0.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 1.5,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "Eb3",
+                "beat": 4.5,
+                "dur": 3
+              },
+              {
+                "note": "Bb3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F4",
+                  "Ab4"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 0.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Bb4",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "C5",
+                "beat": 2,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
                 "beat": 3,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Eb5",
-                "beat": 4,
-                "dur": 1,
+                "dur": 4,
                 "motion": "↑"
               },
               {
-                "note": "Ab4",
-                "beat": 5,
+                "note": "F4",
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "Gb4"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Gb4",
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Ab4",
+                  "beat": 0,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 2,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 3,
+                  "dur": 4
+                },
+                {
+                  "note": "F5",
+                  "beat": 7,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
@@ -7866,100 +11897,169 @@
             "roman": "Db:V | Db:I",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Db)",
-            "cue": "Verse 2 · Bar 37 (Ab | Db)",
+            "lhLabel": "Full Piano (Ab | Db)",
+            "cue": "Verse 2 · Bar 37",
             "lh": [
               {
-                "note": "Ab3",
-                "beat": 1,
+                "note": "Ab2",
+                "beat": 0.5,
                 "dur": 3
               },
               {
+                "note": "Eb3",
+                "beat": 1.5,
+                "dur": 2
+              },
+              {
                 "note": "Ab3",
-                "beat": 4,
+                "beat": 2,
+                "dur": 2
+              },
+              {
+                "note": "Db3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Ab3",
+                "beat": 6,
                 "dur": 1
               },
               {
-                "notes": [
-                  "Db3",
-                  "Ab3"
-                ],
-                "beat": 6,
-                "dur": 2
+                "note": "Ab3",
+                "beat": 7.5,
+                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Db4",
-                "beat": 4,
+                "note": "Eb5",
+                "beat": 0,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "notes": [
-                  "Db4",
-                  "Eb4"
+                  "C4",
+                  "Ab4"
                 ],
-                "beat": 5,
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "Db5",
+                "beat": 1,
                 "dur": 1,
                 "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 2,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "C4",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
               },
               {
                 "notes": [
                   "Eb4",
-                  "F4"
+                  "Eb5"
                 ],
-                "beat": 6,
-                "dur": 1,
+                "beat": 3,
+                "dur": 2,
                 "motion": "↑"
               },
               {
-                "note": "F4",
-                "beat": 7,
+                "note": "Ab4",
+                "beat": 3.5,
                 "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4,
+                "dur": 2,
                 "motion": "="
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "F4"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb5",
+                  "beat": 0,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 1,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 2,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 3,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 4,
+                  "dur": 2
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 38,
             "key": "Db",
-            "chord": "Ab/C | Bbm7",
-            "roman": "Db:V/7 | Db:vi7",
+            "chord": "Ab | Db",
+            "roman": "Db:V | Db:I",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab/C | Bbm7)",
-            "cue": "Verse 2 · Bar 38 (Ab/C | Bbm7)",
+            "lhLabel": "Full Piano (Ab | Db)",
+            "cue": "Verse 2 · Bar 38",
             "lh": [
               {
                 "note": "Ab3",
-                "beat": 0,
-                "dur": 2
+                "beat": 2.5,
+                "dur": 1
               },
               {
-                "notes": [
-                  "C3",
-                  "Ab3"
-                ],
-                "beat": 2,
+                "note": "Db3",
+                "beat": 4.5,
                 "dur": 4
               },
               {
                 "note": "Ab3",
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Bb2",
-                  "F3"
-                ],
-                "beat": 6,
+                "beat": 5,
                 "dur": 2
               },
               {
-                "note": "Bb3",
+                "note": "Ab3",
                 "beat": 7,
                 "dur": 1
               }
@@ -7967,16 +12067,34 @@
             "rh": [
               {
                 "note": "F4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "="
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
               },
               {
                 "notes": [
-                  "Eb4",
-                  "F4"
+                  "Db4",
+                  "Ab4"
                 ],
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
                 "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "="
               },
@@ -7984,16 +12102,22 @@
                 "note": "F4",
                 "beat": 5,
                 "dur": 1,
-                "motion": "="
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
               },
               {
                 "notes": [
-                  "Db4",
-                  "Eb4"
+                  "F4",
+                  "Ab4"
                 ],
                 "beat": 6,
                 "dur": 2,
-                "motion": "↓"
+                "motion": "↑"
               }
             ]
           },
@@ -8001,260 +12125,348 @@
             "section": "Verse 2",
             "barNumber": 39,
             "key": "Db",
-            "chord": "Ab | Gb",
-            "roman": "Db:V | Db:IV",
+            "chord": "Ab/C | Bbm7",
+            "roman": "Db:V/7 | Db:vi7",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Gb)",
-            "cue": "Verse 2 · Bar 39 (Ab | Gb)",
+            "lhLabel": "Full Piano (Ab/C | Bbm7)",
+            "cue": "Verse 2 · Bar 39",
             "lh": [
               {
-                "note": "Bb3",
-                "beat": 0,
-                "dur": 1
+                "note": "C3",
+                "beat": 0.5,
+                "dur": 4
               },
               {
-                "notes": [
-                  "Ab2",
-                  "F3"
-                ],
-                "beat": 2,
-                "dur": 3
+                "note": "Ab3",
+                "beat": 1,
+                "dur": 2
               },
               {
-                "note": "C4",
+                "note": "Ab3",
                 "beat": 3,
                 "dur": 1
               },
               {
-                "note": "Ab3",
-                "beat": 4,
-                "dur": 1
+                "note": "Bb2",
+                "beat": 4.5,
+                "dur": 4
               },
               {
-                "note": "C4",
+                "note": "F3",
                 "beat": 5,
+                "dur": 3
+              },
+              {
+                "note": "Bb3",
+                "beat": 5.5,
                 "dur": 1
               },
               {
-                "notes": [
-                  "Gb2",
-                  "Db3"
-                ],
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "Gb3",
+                "note": "Bb3",
                 "beat": 7,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 1,
+                "note": "F4",
+                "beat": 0,
+                "dur": 2,
                 "motion": "↓"
               },
               {
                 "notes": [
-                  "Db4",
-                  "Eb4"
+                  "Eb4",
+                  "F4"
                 ],
-                "beat": 4,
+                "beat": 1.5,
                 "dur": 1,
-                "motion": "↑"
+                "motion": "="
               },
               {
                 "notes": [
                   "F4",
                   "Ab4"
                 ],
-                "beat": 5,
-                "dur": 1,
+                "beat": 2,
+                "dur": 2,
                 "motion": "↑"
               },
               {
-                "note": "Bb4",
-                "beat": 6,
+                "note": "F4",
+                "beat": 2.5,
                 "dur": 1,
-                "motion": "↑"
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "="
               },
               {
                 "notes": [
-                  "Ab4",
-                  "Bb4"
+                  "F4",
+                  "Ab4"
                 ],
-                "beat": 7,
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db4",
+                "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "Db4",
+                "beat": 6,
                 "dur": 1,
                 "motion": "="
+              },
+              {
+                "note": "Eb4",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Db5",
+                  "beat": 4.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Db5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 40,
             "key": "Db",
-            "chord": "Ab | Db",
-            "roman": "Db:V | Db:I",
+            "chord": "Ab | Gb",
+            "roman": "Db:V | Db:IV",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Db)",
-            "cue": "Verse 2 · Bar 40 (Ab | Db)",
+            "lhLabel": "Full Piano (Ab | Gb)",
+            "cue": "Verse 2 · Bar 40",
             "lh": [
               {
-                "note": "Gb3",
-                "beat": 0,
-                "dur": 1
-              },
-              {
-                "note": "Bb3",
-                "beat": 1,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab2",
-                  "Eb3"
-                ],
-                "beat": 2,
+                "note": "Ab2",
+                "beat": 0.5,
                 "dur": 3
               },
               {
-                "note": "C4",
-                "beat": 3,
-                "dur": 1
+                "note": "F3",
+                "beat": 1,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 4,
+                "beat": 2.5,
                 "dur": 1
               },
               {
-                "note": "C4",
+                "note": "Gb2",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Db3",
                 "beat": 5,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Db3",
-                  "Ab3"
-                ],
-                "beat": 6,
-                "dur": 2
-              }
-            ],
-            "rh": [
-              {
-                "note": "Bb4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Bb4",
-                "beat": 4,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "F4",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Ab4",
-                  "Bb4"
-                ],
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab4",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Verse 2",
-            "barNumber": 41,
-            "key": "Db",
-            "chord": "Db | Gb",
-            "roman": "Db:I | Db:IV",
-            "dynamic": "mf",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Db | Gb)",
-            "cue": "Verse 2 · Bar 41 (Db | Gb)",
-            "lh": [
-              {
-                "notes": [
-                  "Db3",
-                  "Ab3"
-                ],
-                "beat": 2,
                 "dur": 3
               },
               {
-                "notes": [
-                  "Ab3",
-                  "C4"
-                ],
-                "beat": 4,
+                "note": "Gb3",
+                "beat": 5.5,
                 "dur": 1
               },
               {
-                "note": "B3",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Gb2",
-                  "Gb3"
-                ],
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "Bb3",
+                "note": "Gb3",
                 "beat": 7,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Db4",
-                "beat": 3,
+                "note": "Ab4",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "notes": [
                   "Db4",
-                  "Eb4"
+                  "Ab4"
                 ],
-                "beat": 4,
+                "beat": 2,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "notes": [
-                  "F4",
-                  "Ab4"
+                  "C4",
+                  "F4"
                 ],
-                "beat": 5,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Bb4",
+                "note": "Ab4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Bb4"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Ab4",
+                  "Bb4"
+                ],
                 "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F5",
+                  "beat": 0.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab5",
+                  "beat": 3,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb5",
+                  "beat": 4.5,
+                  "dur": 1
+                }
+              ]
+            }
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 41,
+            "key": "Db",
+            "chord": "Ab | Db",
+            "roman": "Db:V | Db:I",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Ab | Db)",
+            "cue": "Verse 2 · Bar 41",
+            "lh": [
+              {
+                "note": "Bb3",
+                "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 3
+              },
+              {
+                "note": "Eb3",
+                "beat": 1,
+                "dur": 3
+              },
+              {
+                "note": "Ab3",
+                "beat": 3,
+                "dur": 2
+              },
+              {
+                "note": "Db3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Ab3",
+                "beat": 5,
+                "dur": 3
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C4",
+                  "Bb4"
+                ],
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↑"
               },
@@ -8263,112 +12475,223 @@
                   "Ab4",
                   "Bb4"
                 ],
-                "beat": 7,
-                "dur": 1,
-                "motion": "="
-              }
-            ]
-          },
-          {
-            "section": "Verse 2",
-            "barNumber": 42,
-            "key": "Db",
-            "chord": "Ab | Fm7",
-            "roman": "Db:V | Db:iii7",
-            "dynamic": "mf",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Fm7)",
-            "cue": "Verse 2 · Bar 42 (Ab | Fm7)",
-            "lh": [
-              {
-                "note": "Gb3",
-                "beat": 0,
-                "dur": 2
-              },
-              {
-                "note": "Bb3",
-                "beat": 1,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab2",
-                  "Eb3"
-                ],
                 "beat": 2,
-                "dur": 3
+                "dur": 2,
+                "motion": "="
               },
               {
-                "note": "C4",
+                "note": "Bb4",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Bb4",
                 "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "Ab3",
-                "beat": 4,
-                "dur": 1
+                "dur": 1,
+                "motion": "="
               },
               {
                 "note": "C4",
-                "beat": 5,
-                "dur": 1
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↓"
               },
               {
                 "notes": [
-                  "F2",
-                  "F3"
+                  "Eb4",
+                  "F4"
                 ],
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "C4",
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "F5",
-                "beat": 0,
-                "dur": 3,
+                "beat": 4,
+                "dur": 1,
                 "motion": "↑"
-              },
-              {
-                "note": "Bb4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb4",
-                "beat": 4,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "notes": [
-                  "F4",
-                  "Bb4"
-                ],
-                "beat": 5,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Ab4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↓"
               },
               {
                 "notes": [
                   "F4",
                   "Ab4"
                 ],
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Bb4",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Ab4"
+                ],
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "Ab4"
+                ],
+                "beat": 6,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Db4",
                 "beat": 7,
                 "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Ab5",
+                  "beat": 0.5,
+                  "dur": 1
+                }
+              ]
+            }
+          },
+          {
+            "section": "Verse 2",
+            "barNumber": 42,
+            "key": "Db",
+            "chord": "Db | Gb",
+            "roman": "Db:I | Db:IV",
+            "dynamic": "mf",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Db | Gb)",
+            "cue": "Verse 2 · Bar 42",
+            "lh": [
+              {
+                "note": "Db3",
+                "beat": 0.5,
+                "dur": 3
+              },
+              {
+                "note": "Ab3",
+                "beat": 1,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 2.5,
+                "dur": 1
+              },
+              {
+                "note": "B3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
+                "note": "Gb2",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Gb3",
+                "beat": 5,
+                "dur": 2
+              },
+              {
+                "note": "Bb3",
+                "beat": 5.5,
+                "dur": 1
+              },
+              {
+                "note": "Gb3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "note": "Ab4",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db4",
+                "beat": 2,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db4",
+                "beat": 2.5,
+                "dur": 1,
                 "motion": "="
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb4"
+                ],
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Bb4",
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Gb4",
+                  "Bb4"
+                ],
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↓"
               }
             ]
           },
@@ -8376,90 +12699,129 @@
             "section": "Verse 2",
             "barNumber": 43,
             "key": "Db",
-            "chord": "Bbm7 | Ebm7",
-            "roman": "Db:vi7 | Db:ii7",
+            "chord": "Ab | Fm7",
+            "roman": "Db:V | Db:iii7",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7 | Ebm7)",
-            "cue": "Verse 2 · Bar 43 (Bbm7 | Ebm7)",
+            "lhLabel": "Full Piano (Ab | Fm7)",
+            "cue": "Verse 2 · Bar 43",
             "lh": [
               {
-                "note": "F3",
+                "note": "Bb3",
                 "beat": 0,
-                "dur": 2
+                "dur": 1
               },
               {
-                "notes": [
-                  "Bb2",
-                  "F3"
-                ],
-                "beat": 2,
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "Eb3",
+                "beat": 1,
                 "dur": 3
               },
               {
-                "notes": [
-                  "Bb3",
-                  "C4"
-                ],
+                "note": "Ab3",
                 "beat": 3,
                 "dur": 1
               },
               {
-                "note": "Bb3",
-                "beat": 4,
+                "note": "F2",
+                "beat": 4.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 5,
                 "dur": 1
               },
               {
-                "note": "Eb3",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "Bb3",
+                "note": "F3",
                 "beat": 7,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Bb4",
-                "beat": 0,
+                "notes": [
+                  "C4",
+                  "Bb4"
+                ],
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "F4",
-                "beat": 1,
-                "dur": 3,
-                "motion": "↓"
-              },
-              {
                 "notes": [
-                  "Bb3",
-                  "F4"
+                  "C4",
+                  "Ab4",
+                  "Bb4"
                 ],
-                "beat": 4,
-                "dur": 1,
+                "beat": 2,
+                "dur": 2,
                 "motion": "="
               },
               {
-                "note": "F4",
-                "beat": 5,
+                "note": "Bb4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "="
               },
               {
                 "notes": [
                   "Eb4",
+                  "Bb4"
+                ],
+                "beat": 3.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "C4",
                   "F4"
                 ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4"
+                ],
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Ab4",
                 "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "="
               },
               {
-                "note": "Eb4",
+                "note": "Bb4",
                 "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F4",
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
@@ -8469,81 +12831,127 @@
             "section": "Verse 2",
             "barNumber": 44,
             "key": "Db",
-            "chord": "Ab | Db",
-            "roman": "Db:V | Db:I",
+            "chord": "Bbm7 | Ebm7",
+            "roman": "Db:vi7 | Db:ii7",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Db)",
-            "cue": "Verse 2 · Bar 44 (Ab | Db)",
+            "lhLabel": "Full Piano (Bbm7 | Ebm7)",
+            "cue": "Verse 2 · Bar 44",
             "lh": [
               {
-                "note": "Bb3",
-                "beat": 0,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab2",
-                  "Eb3"
-                ],
-                "beat": 2,
+                "note": "Bb2",
+                "beat": 0.5,
                 "dur": 3
               },
               {
-                "notes": [
-                  "Ab3",
-                  "C4"
-                ],
+                "note": "F3",
+                "beat": 1,
+                "dur": 3
+              },
+              {
+                "note": "Bb3",
+                "beat": 1.5,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
                 "beat": 3,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "C4"
-                ],
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Db3",
-                  "Ab3"
-                ],
-                "beat": 6,
                 "dur": 2
+              },
+              {
+                "note": "Eb3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Bb3",
+                "beat": 5.5,
+                "dur": 2
+              },
+              {
+                "note": "Bb3",
+                "beat": 7,
+                "dur": 1
               }
             ],
             "rh": [
               {
-                "notes": [
-                  "Db4",
-                  "Eb4"
-                ],
-                "beat": 1,
+                "note": "F4",
+                "beat": 0,
                 "dur": 3,
                 "motion": "="
               },
               {
+                "note": "C4",
+                "beat": 2,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Bb3",
+                  "Db4"
+                ],
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
                 "note": "F4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Ab4"
+                ],
                 "beat": 4,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "notes": [
-                  "Bb3",
-                  "Eb4"
+                  "Eb4",
+                  "F4"
                 ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
                 "beat": 5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "Gb4",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Db4",
-                "beat": 6,
-                "dur": 2,
-                "motion": "↓"
+                "notes": [
+                  "Db4",
+                  "Eb4"
+                ],
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
               }
             ]
           },
@@ -8551,64 +12959,113 @@
             "section": "Chorus 2",
             "barNumber": 45,
             "key": "Db",
-            "chord": "Db | Bbm7",
-            "roman": "Db:I | Db:vi7",
+            "chord": "Ab | Db",
+            "roman": "Db:V | Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Db | Bbm7)",
-            "cue": "Chorus 2 · Bar 45 (Db | Bbm7)",
+            "lhLabel": "Full Piano (Ab | Db)",
+            "cue": "Chorus 2 · Bar 45",
             "lh": [
               {
-                "note": "Db3",
-                "beat": 2,
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "Eb3",
+                "beat": 1,
                 "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 3,
-                "dur": 2
-              },
-              {
-                "note": "Bb2",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "Bb3",
-                "beat": 7,
+                "beat": 1.5,
                 "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
+                "note": "Db3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Ab3",
+                "beat": 5,
+                "dur": 3
               }
             ],
             "rh": [
               {
-                "note": "Db5",
+                "notes": [
+                  "Eb4",
+                  "Gb4"
+                ],
+                "beat": 0,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 2,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "F4"
+                ],
+                "beat": 2.5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "Bb3",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb4"
+                ],
                 "beat": 4,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Eb5",
+                "note": "Db4",
                 "beat": 5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "notes": [
-                  "Db5",
-                  "F5"
-                ],
+                "note": "Ab4",
                 "beat": 6,
-                "dur": 1,
+                "dur": 2,
                 "motion": "↑"
               },
               {
-                "notes": [
-                  "Bb4",
-                  "Db5"
-                ],
+                "note": "Db4",
                 "beat": 7,
                 "dur": 1,
                 "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↑"
               }
             ]
           },
@@ -8616,147 +13073,36 @@
             "section": "Chorus 2",
             "barNumber": 46,
             "key": "Db",
-            "chord": "Ab | Fm7",
-            "roman": "Db:V | Db:iii7",
+            "chord": "Db | Bbm7",
+            "roman": "Db:I | Db:vi7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Fm7)",
-            "cue": "Chorus 2 · Bar 46 (Ab | Fm7)",
+            "lhLabel": "Full Piano (Db | Bbm7)",
+            "cue": "Chorus 2 · Bar 46",
             "lh": [
               {
-                "note": "Ab2",
-                "beat": 2,
+                "note": "Db3",
+                "beat": 0.5,
                 "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "C4"
-                ],
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "note": "F2",
-                "beat": 6,
+                "beat": 2,
                 "dur": 2
               },
               {
-                "notes": [
-                  "F3",
-                  "C4"
-                ],
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Gb4",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Gb4",
-                  "F5"
-                ],
-                "beat": 1,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "F5",
-                  "Gb5"
-                ],
-                "beat": 2,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Eb5",
-                  "F5"
-                ],
-                "beat": 3,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "C5",
-                  "Eb5"
-                ],
-                "beat": 6,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Ab4",
-                  "C5"
-                ],
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Chorus 2",
-            "barNumber": 47,
-            "key": "Db",
-            "chord": "Bbm7 | Ebm7",
-            "roman": "Db:vi7 | Db:ii7",
-            "dynamic": "f",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7 | Ebm7)",
-            "cue": "Chorus 2 · Bar 47 (Bbm7 | Ebm7)",
-            "lh": [
-              {
-                "note": "F3",
-                "beat": 0,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Bb2",
-                  "Bb3"
-                ],
-                "beat": 2,
-                "dur": 3
-              },
-              {
-                "note": "F3",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "F3",
-                  "Bb3"
-                ],
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Eb3",
-                  "Bb3"
-                ],
-                "beat": 6,
-                "dur": 2
+                "note": "Bb2",
+                "beat": 4.5,
+                "dur": 4
               },
               {
                 "note": "Bb3",
-                "beat": 7,
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 6.5,
                 "dur": 1
               }
             ],
@@ -8764,6 +13110,27 @@
               {
                 "note": "F4",
                 "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 0.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Db5"
+                ],
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3,
                 "dur": 1,
                 "motion": "↓"
               },
@@ -8772,51 +13139,217 @@
                   "F4",
                   "Eb5"
                 ],
-                "beat": 1,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
+                "note": "Ab4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
                 "notes": [
-                  "Db5",
-                  "Eb5"
+                  "F4",
+                  "Bb4",
+                  "F5"
                 ],
-                "beat": 2,
+                "beat": 4.5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Bb4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Bb4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "="
               },
               {
                 "notes": [
-                  "C5",
-                  "Db5"
-                ],
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Db5",
-                  "Eb5"
-                ],
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Eb5",
-                  "F5"
+                  "Db4",
+                  "Gb4"
                 ],
                 "beat": 7,
                 "dur": 1,
                 "motion": "↓"
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Gb4"
+                ],
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
+              }
+            ]
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 47,
+            "key": "Db",
+            "chord": "Ab | Fm7",
+            "roman": "Db:V | Db:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Ab | Fm7)",
+            "cue": "Chorus 2 · Bar 47",
+            "lh": [
+              {
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 3
+              },
+              {
+                "note": "Ab3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "F2",
+                "beat": 4.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "Bb4",
+                  "F5"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Gb5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F5",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb5",
+                "beat": 2,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "C4",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4",
+                  "Ab4",
+                  "Eb5"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Ab4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Ab4"
+                ],
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "F4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
               }
             ]
           },
@@ -8824,53 +13357,100 @@
             "section": "Chorus 2",
             "barNumber": 48,
             "key": "Db",
-            "chord": "Bbm7 | Fm7",
-            "roman": "Db:vi7 | Db:iii7",
+            "chord": "Bbm7 | Ebm7",
+            "roman": "Db:vi7 | Db:ii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7 | Fm7)",
-            "cue": "Chorus 2 · Bar 48 (Bbm7 | Fm7)",
+            "lhLabel": "Full Piano (Bbm7 | Ebm7)",
+            "cue": "Chorus 2 · Bar 48",
             "lh": [
               {
-                "note": "Bb3",
-                "beat": 1,
-                "dur": 2
+                "notes": [
+                  "Bb2",
+                  "Bb3"
+                ],
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "F3",
+                "beat": 2,
+                "dur": 1
               },
               {
                 "note": "Bb3",
-                "beat": 4,
+                "beat": 2.5,
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 3,
                 "dur": 1
               },
               {
                 "notes": [
-                  "F2",
-                  "C3"
-                ],
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "notes": [
-                  "F3",
+                  "Eb3",
                   "Bb3"
                 ],
-                "beat": 7,
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Bb3",
+                "beat": 6,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Bb4",
+                "notes": [
+                  "Ab4",
+                  "Eb5"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Ab4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Db5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db5",
                 "beat": 2,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "notes": [
-                  "C5",
+                  "Db4",
                   "Db5"
                 ],
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↑"
               },
@@ -8881,10 +13461,33 @@
                 "motion": "↑"
               },
               {
-                "note": "F5",
-                "beat": 5,
-                "dur": 3,
+                "note": "Bb5",
+                "beat": 4.5,
+                "dur": 2,
                 "motion": "↑"
+              },
+              {
+                "note": "F5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F5",
+                "beat": 6,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "F4",
+                  "Gb4",
+                  "Eb5"
+                ],
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "↓"
               }
             ]
           },
@@ -8892,88 +13495,70 @@
             "section": "Chorus 2",
             "barNumber": 49,
             "key": "Db",
-            "chord": "Fm7 | Bbm7",
-            "roman": "Db:iii7 | Db:vi7",
+            "chord": "Bbm7 | Fm7",
+            "roman": "Db:vi7 | Db:iii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Fm7 | Bbm7)",
-            "cue": "Chorus 2 · Bar 49 (Fm7 | Bbm7)",
+            "lhLabel": "Full Piano (Bbm7 | Fm7)",
+            "cue": "Chorus 2 · Bar 49",
             "lh": [
               {
-                "note": "F3",
+                "note": "Bb3",
                 "beat": 0,
-                "dur": 1
+                "dur": 2
               },
               {
-                "notes": [
-                  "Bb3",
-                  "C4"
-                ],
-                "beat": 1,
+                "note": "Bb3",
+                "beat": 2.5,
                 "dur": 1
               },
               {
                 "note": "F2",
-                "beat": 2,
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "C3",
+                "beat": 5,
                 "dur": 3
               },
               {
                 "note": "F3",
-                "beat": 3,
+                "beat": 5.5,
                 "dur": 1
               },
               {
-                "notes": [
-                  "F3",
-                  "A3"
-                ],
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "A3",
-                  "C4"
-                ],
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Bb2",
-                  "Bb3"
-                ],
+                "note": "Bb3",
                 "beat": 6,
-                "dur": 2
+                "dur": 1
               },
               {
-                "notes": [
-                  "F3",
-                  "Bb3"
-                ],
+                "note": "F3",
                 "beat": 7,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 7.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Db5",
-                "beat": 4,
-                "dur": 1,
+                "notes": [
+                  "Eb4",
+                  "Bb4"
+                ],
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
                 "notes": [
-                  "Db5",
-                  "F5"
+                  "Gb4",
+                  "C5"
                 ],
-                "beat": 6,
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↑"
               },
@@ -8982,7 +13567,28 @@
                   "Bb4",
                   "Db5"
                 ],
-                "beat": 7,
+                "beat": 2,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "Eb5"
+                ],
+                "beat": 3,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F5",
+                "beat": 4,
+                "dur": 4,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               }
@@ -8992,22 +13598,27 @@
             "section": "Chorus 2",
             "barNumber": 50,
             "key": "Db",
-            "chord": "Ab | Fm7",
-            "roman": "Db:V | Db:iii7",
+            "chord": "Fm7 | Bbm7",
+            "roman": "Db:iii7 | Db:vi7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Fm7)",
-            "cue": "Chorus 2 · Bar 50 (Ab | Fm7)",
+            "lhLabel": "Full Piano (Fm7 | Bbm7)",
+            "cue": "Chorus 2 · Bar 50",
             "lh": [
               {
+                "note": "F2",
+                "beat": 0.5,
+                "dur": 3
+              },
+              {
                 "note": "F3",
-                "beat": 1,
+                "beat": 2,
                 "dur": 1
               },
               {
-                "note": "Ab2",
-                "beat": 2,
-                "dur": 3
+                "note": "A3",
+                "beat": 2.5,
+                "dur": 1
               },
               {
                 "note": "F3",
@@ -9015,24 +13626,567 @@
                 "dur": 2
               },
               {
+                "note": "A3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
                 "notes": [
-                  "Ab3",
-                  "C4"
+                  "Bb2",
+                  "Bb3"
                 ],
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "F3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 6.5,
+                "dur": 2
+              },
+              {
+                "note": "F3",
+                "beat": 7.5,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "note": "C4",
+                "beat": 0,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "F4",
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Db5"
+                ],
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F4",
                 "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "F4",
+                  "F5"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Bb4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Bb4"
+                ],
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Gb4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Gb4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F4",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "A4",
+                  "beat": 1,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 2,
+                  "dur": 1
+                }
+              ]
+            }
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 51,
+            "key": "Db",
+            "chord": "Ab | Fm7",
+            "roman": "Db:V | Db:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Ab | Fm7)",
+            "cue": "Chorus 2 · Bar 51",
+            "lh": [
+              {
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 1.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 3,
                 "dur": 1
               },
               {
                 "note": "F2",
+                "beat": 4.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
                 "beat": 6,
-                "dur": 2
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 7.5,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "note": "F5",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
               },
               {
                 "notes": [
-                  "F3",
-                  "C4"
+                  "Eb4",
+                  "Ab4",
+                  "F5"
                 ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Gb5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F5",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb5",
+                "beat": 2,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "C4",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4",
+                  "Eb5"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Ab4",
+                "beat": 6,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4",
+                  "Ab4"
+                ],
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "F4",
                 "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
+              }
+            ]
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 52,
+            "key": "Db",
+            "chord": "Bbm7 | Gb",
+            "roman": "Db:vi7 | Db:IV",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Bbm7 | Gb)",
+            "cue": "Chorus 2 · Bar 52",
+            "lh": [
+              {
+                "notes": [
+                  "Bb2",
+                  "Bb3"
+                ],
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "F3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 2.5,
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "note": "Gb2",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Gb3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 6.5,
+                "dur": 2
+              },
+              {
+                "note": "Gb3",
+                "beat": 7.5,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F4",
+                  "Ab4",
+                  "Eb5"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "F4",
+                  "Ab4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Db5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db5",
+                "beat": 2,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Ab4"
+                ],
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "F4",
+                  "Db5"
+                ],
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Gb4"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Gb4",
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ]
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 53,
+            "key": "Db",
+            "chord": "Ab | Db",
+            "roman": "Db:V | Db:I",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Ab | Db)",
+            "cue": "Final Chorus · Bar 53",
+            "lh": [
+              {
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 3
+              },
+              {
+                "note": "Ab3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
+                "note": "Db3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Ab3",
+                "beat": 6,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C4",
+                  "Eb4",
+                  "Ab4",
+                  "Db5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C5",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb4",
+                  "Ab4",
+                  "Bb4"
+                ],
+                "beat": 2.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 4,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "F4",
+                  "Ab4"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "Db4",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ]
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 54,
+            "key": "Db",
+            "chord": "Bbm7",
+            "roman": "Db:vi7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Bbm7)",
+            "cue": "Final Chorus · Bar 54",
+            "lh": [
+              {
+                "note": "Bb2",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Bb3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 6.5,
                 "dur": 1
               }
             ],
@@ -9041,78 +14195,477 @@
                 "note": "Gb4",
                 "beat": 0,
                 "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Gb4",
-                  "F5"
-                ],
-                "beat": 1,
-                "dur": 1,
                 "motion": "↑"
               },
               {
                 "notes": [
-                  "F5",
-                  "Gb5"
+                  "Db4",
+                  "F4"
                 ],
-                "beat": 2,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Eb5",
-                  "F5"
-                ],
-                "beat": 3,
+                "beat": 0.5,
                 "dur": 2,
                 "motion": "↓"
               },
               {
+                "note": "Db5",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb5",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
                 "notes": [
-                  "C5",
-                  "Eb5"
+                  "F4",
+                  "Bb4",
+                  "F5"
                 ],
+                "beat": 4.5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Bb4",
                 "beat": 6,
                 "dur": 1,
                 "motion": "↓"
               },
               {
+                "note": "Bb4",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
                 "notes": [
-                  "Ab4",
-                  "C5"
+                  "Db4",
+                  "Gb4"
                 ],
                 "beat": 7,
                 "dur": 1,
                 "motion": "↓"
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Gb4"
+                ],
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
               }
             ]
           },
           {
-            "section": "Chorus 2",
-            "barNumber": 51,
+            "section": "Final Chorus",
+            "barNumber": 55,
             "key": "Db",
-            "chord": "Bbm7 | Gb",
-            "roman": "Db:vi7 | Db:IV",
-            "dynamic": "f",
+            "chord": "Ab",
+            "roman": "Db:V",
+            "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7 | Gb)",
-            "cue": "Chorus 2 · Bar 51 (Bbm7 | Gb)",
+            "lhLabel": "Full Piano (Ab)",
+            "cue": "Final Chorus · Bar 55",
             "lh": [
               {
-                "note": "F3",
-                "beat": 1,
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 3
+              },
+              {
+                "note": "Ab3",
+                "beat": 2,
                 "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 3,
+                "dur": 1
+              },
+              {
+                "notes": [
+                  "Ab2",
+                  "Ab3"
+                ],
+                "beat": 4.5,
+                "dur": 4
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "Bb4",
+                  "F5"
+                ],
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Gb5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F5",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb5",
+                "beat": 2,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "C4",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb4",
+                  "Ab4"
+                ],
+                "beat": 4.5,
+                "dur": 4,
+                "motion": "="
+              }
+            ]
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 56,
+            "key": "Db",
+            "chord": "Fm7 | Bbm7",
+            "roman": "Db:iii7 | Db:vi7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Fm7 | Bbm7)",
+            "cue": "Final Chorus · Bar 56",
+            "lh": [
+              {
+                "note": "F2",
+                "beat": 0.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 3,
+                "dur": 2
               },
               {
                 "notes": [
                   "Bb2",
                   "Bb3"
                 ],
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "F3",
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 6.5,
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 7,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "C4",
+                  "F4",
+                  "Ab4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Ab4",
                 "beat": 2,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Ab4"
+                ],
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "F4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "Ab4",
+                  "Eb5"
+                ],
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Ab4",
+                  "Eb5"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Db5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Db5"
+                ],
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ]
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 57,
+            "key": "Db",
+            "chord": "Ebm7",
+            "roman": "Db:ii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Ebm7)",
+            "cue": "Final Chorus · Bar 57",
+            "lh": [
+              {
+                "notes": [
+                  "Eb3",
+                  "Bb3"
+                ],
+                "beat": 0.5,
+                "dur": 7
+              },
+              {
+                "note": "Bb3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 4,
+                "dur": 2
+              },
+              {
+                "note": "Bb3",
+                "beat": 6.5,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "note": "Eb5",
+                "beat": 0,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Bb5",
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "F5",
+                "beat": 1.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F5",
+                "beat": 2,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "F4",
+                  "Gb4",
+                  "Eb5"
+                ],
+                "beat": 2.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "Bb4"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Gb4",
+                  "C5"
+                ],
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Bb4",
+                  "Db5"
+                ],
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab5",
+                "beat": 7,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ]
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 58,
+            "key": "Db",
+            "chord": "Fm7",
+            "roman": "Db:iii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Fm7)",
+            "cue": "Final Chorus · Bar 58",
+            "lh": [
+              {
+                "note": "F2",
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "C3",
+                "beat": 1,
                 "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 1.5,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 2,
+                "dur": 1
               },
               {
                 "note": "F3",
@@ -9120,23 +14673,139 @@
                 "dur": 1
               },
               {
-                "notes": [
-                  "F3",
-                  "Bb3"
-                ],
-                "beat": 4,
+                "note": "Bb3",
+                "beat": 3.5,
                 "dur": 1
               },
               {
-                "note": "Gb2",
+                "note": "F2",
+                "beat": 4.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
                 "beat": 6,
-                "dur": 2
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 6.5,
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 7,
+                "dur": 1
+              },
+              {
+                "note": "A3",
+                "beat": 7.5,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "note": "Ab5",
+                "beat": 0,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Eb5",
+                "beat": 1,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F5",
+                "beat": 1.5,
+                "dur": 5,
+                "motion": "↑"
+              },
+              {
+                "note": "C4",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "F4",
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
               },
               {
                 "notes": [
-                  "Gb3",
+                  "F4",
+                  "Db5"
+                ],
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↑"
+              }
+            ]
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 59,
+            "key": "Db",
+            "chord": "Bbm7 | Ab",
+            "roman": "Db:vi7 | Db:V",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Bbm7 | Ab)",
+            "cue": "Final Chorus · Bar 59",
+            "lh": [
+              {
+                "notes": [
+                  "Bb2",
                   "Bb3"
                 ],
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "F3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "Bb3",
+                "beat": 2.5,
+                "dur": 2
+              },
+              {
+                "note": "F3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab2",
+                "beat": 4.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 5.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
                 "beat": 7,
                 "dur": 1
               }
@@ -9151,768 +14820,96 @@
               {
                 "notes": [
                   "F4",
-                  "Eb5"
+                  "F5"
                 ],
-                "beat": 1,
-                "dur": 1,
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
-                "notes": [
-                  "Db5",
-                  "Eb5"
-                ],
-                "beat": 2,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "notes": [
-                  "C5",
-                  "Db5"
-                ],
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "F4",
-                  "Db5"
-                ],
-                "beat": 5,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Gb4",
-                "beat": 6,
+                "note": "Db5",
+                "beat": 1,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↑"
-              }
-            ]
-          },
-          {
-            "section": "Chorus 2",
-            "barNumber": 52,
-            "key": "Db",
-            "chord": "Ab | Db",
-            "roman": "Db:V | Db:I",
-            "dynamic": "f",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab | Db)",
-            "cue": "Chorus 2 · Bar 52 (Ab | Db)",
-            "lh": [
-              {
-                "note": "Gb3",
-                "beat": 1,
-                "dur": 1
-              },
-              {
-                "note": "Ab2",
-                "beat": 2,
-                "dur": 3
-              },
-              {
-                "note": "Ab3",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "note": "Ab3",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "note": "Db3",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "Ab3",
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Db5",
-                "beat": 2,
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "="
-              },
-              {
-                "note": "C5",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
               },
               {
                 "note": "Bb4",
-                "beat": 4,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "C5",
-                  "Db5"
-                ],
-                "beat": 5,
-                "dur": 2,
-                "motion": "↑"
-              }
-            ]
-          },
-          {
-            "section": "Final Chorus",
-            "barNumber": 53,
-            "key": "Db",
-            "chord": "Bbm7",
-            "roman": "Db:vi7",
-            "dynamic": "ff",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7)",
-            "cue": "Final Chorus · Bar 53 (Bbm7)",
-            "lh": [
-              {
-                "note": "Bb2",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "Bb3",
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Db5",
-                "beat": 4,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Eb5",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Db5",
-                  "F5"
-                ],
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Bb4",
-                  "Db5"
-                ],
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Final Chorus",
-            "barNumber": 54,
-            "key": "Db",
-            "chord": "Ab",
-            "roman": "Db:V",
-            "dynamic": "ff",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ab)",
-            "cue": "Final Chorus · Bar 54 (Ab)",
-            "lh": [
-              {
-                "note": "Ab2",
                 "beat": 2,
-                "dur": 3
-              },
-              {
-                "note": "Ab3",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "C4"
-                ],
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab2",
-                  "Ab3"
-                ],
-                "beat": 6,
-                "dur": 2
-              }
-            ],
-            "rh": [
-              {
-                "note": "Gb4",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Gb4",
-                  "F5"
-                ],
-                "beat": 1,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "F5",
-                  "Gb5"
-                ],
-                "beat": 2,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Eb5",
-                  "F5"
-                ],
-                "beat": 3,
-                "dur": 3,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Final Chorus",
-            "barNumber": 55,
-            "key": "Db",
-            "chord": "Fm7 | Bbm7",
-            "roman": "Db:iii7 | Db:vi7",
-            "dynamic": "ff",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Fm7 | Bbm7)",
-            "cue": "Final Chorus · Bar 55 (Fm7 | Bbm7)",
-            "lh": [
-              {
-                "note": "F2",
-                "beat": 2,
-                "dur": 3
-              },
-              {
-                "note": "F3",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "F3",
-                  "C4"
-                ],
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Bb2",
-                  "Bb3"
-                ],
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "notes": [
-                  "F3",
-                  "Bb3"
-                ],
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "notes": [
-                  "C5",
-                  "Eb5"
-                ],
-                "beat": 2,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Ab4",
-                  "C5"
-                ],
-                "beat": 3,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "notes": [
                   "F4",
-                  "Ab4"
-                ],
-                "beat": 4,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "F4",
-                  "Eb5"
-                ],
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Db5",
-                  "Eb5"
-                ],
-                "beat": 6,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "notes": [
-                  "C5",
-                  "Db5"
-                ],
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Final Chorus",
-            "barNumber": 56,
-            "key": "Db",
-            "chord": "Ebm7",
-            "roman": "Db:ii7",
-            "dynamic": "ff",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Ebm7)",
-            "cue": "Final Chorus · Bar 56 (Ebm7)",
-            "lh": [
-              {
-                "note": "F3",
-                "beat": 0,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Eb3",
-                  "Bb3"
-                ],
-                "beat": 2,
-                "dur": 6
-              },
-              {
-                "note": "Bb3",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "Bb3",
-                "beat": 5,
-                "dur": 2
-              },
-              {
-                "note": "Bb3",
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "notes": [
-                  "Db5",
-                  "Eb5"
-                ],
-                "beat": 1,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb5",
-                "beat": 2,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "F5",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Eb5",
-                "beat": 4,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "C5",
-                  "Db5"
-                ],
-                "beat": 7,
-                "dur": 1,
-                "motion": "↑"
-              }
-            ]
-          },
-          {
-            "section": "Final Chorus",
-            "barNumber": 57,
-            "key": "Db",
-            "chord": "Fm7",
-            "roman": "Db:iii7",
-            "dynamic": "ff",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Fm7)",
-            "cue": "Final Chorus · Bar 57 (Fm7)",
-            "lh": [
-              {
-                "notes": [
-                  "F2",
-                  "C3"
-                ],
-                "beat": 2,
-                "dur": 4
-              },
-              {
-                "notes": [
-                  "F3",
-                  "Bb3"
-                ],
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "F3",
-                  "C4"
-                ],
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Bb3",
-                  "C4"
-                ],
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "note": "F2",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "notes": [
-                  "F3",
-                  "A3"
-                ],
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Ab5",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab5",
-                "beat": 1,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Eb5",
-                "beat": 2,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "F5",
-                "beat": 3,
-                "dur": 5,
-                "motion": "↑"
-              },
-              {
-                "note": "Db5",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Final Chorus",
-            "barNumber": 58,
-            "key": "Db",
-            "chord": "Bbm7 | Ab",
-            "roman": "Db:vi7 | Db:V",
-            "dynamic": "ff",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Bbm7 | Ab)",
-            "cue": "Final Chorus · Bar 58 (Bbm7 | Ab)",
-            "lh": [
-              {
-                "note": "F3",
-                "beat": 0,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "A3",
-                  "C4"
-                ],
-                "beat": 1,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Bb2",
-                  "Bb3"
-                ],
-                "beat": 2,
-                "dur": 4
-              },
-              {
-                "note": "F3",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "Bb3",
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "note": "F3",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "note": "Ab2",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "notes": [
-                  "F3",
-                  "C4"
-                ],
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Eb5",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Db5",
-                  "F5"
-                ],
-                "beat": 2,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Bb4",
-                  "Db5"
-                ],
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Gb4",
                   "Bb4"
                 ],
-                "beat": 4,
-                "dur": 1,
-                "motion": "↓"
+                "beat": 2.5,
+                "dur": 2,
+                "motion": "="
               },
               {
-                "notes": [
-                  "Gb4",
-                  "F5"
-                ],
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "F5",
-                  "Gb5"
-                ],
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Eb5",
-                  "F5"
-                ],
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Final Chorus",
-            "barNumber": 59,
-            "key": "Db",
-            "chord": "Fm7 | Bbm7",
-            "roman": "Db:iii7 | Db:vi7",
-            "dynamic": "ff",
-            "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Fm7 | Bbm7)",
-            "cue": "Final Chorus · Bar 59 (Fm7 | Bbm7)",
-            "lh": [
-              {
-                "note": "Ab3",
-                "beat": 0,
-                "dur": 1
-              },
-              {
-                "note": "F2",
-                "beat": 2,
-                "dur": 3
-              },
-              {
-                "note": "F3",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 4,
-                "dur": 1
-              },
-              {
-                "note": "F3",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Bb2",
-                  "Bb3"
-                ],
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "notes": [
-                  "F3",
-                  "Bb3"
-                ],
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "notes": [
-                  "C5",
-                  "Eb5"
-                ],
-                "beat": 2,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "Ab4",
-                  "C5"
-                ],
+                "note": "Gb4",
                 "beat": 3,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "notes": [
-                  "F4",
-                  "Ab4"
-                ],
-                "beat": 4,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "notes": [
-                  "F4",
-                  "Eb5"
-                ],
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "notes": [
-                  "Db5",
-                  "Eb5"
-                ],
-                "beat": 6,
+                "note": "Gb4",
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "="
               },
               {
+                "note": "F5",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
                 "notes": [
-                  "C5",
-                  "Db5"
+                  "Eb4",
+                  "Ab4",
+                  "F5"
                 ],
-                "beat": 7,
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Gb5",
+                "beat": 5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "F5",
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↓"
+              },
+              {
+                "note": "Eb5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "note": "C4",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Eb4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↑"
               }
             ]
           },
@@ -9920,183 +14917,435 @@
             "section": "Final Chorus",
             "barNumber": 60,
             "key": "Db",
-            "chord": "Gb | Ab",
-            "roman": "Db:IV | Db:V",
+            "chord": "Fm7 | Bbm7",
+            "roman": "Db:iii7 | Db:vi7",
             "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Gb | Ab)",
-            "cue": "Final Chorus · Bar 60 (Gb | Ab)",
+            "lhLabel": "Full Piano (Fm7 | Bbm7)",
+            "cue": "Final Chorus · Bar 60",
             "lh": [
               {
-                "note": "F3",
-                "beat": 0,
-                "dur": 1
-              },
-              {
-                "note": "Gb2",
-                "beat": 2,
+                "note": "F2",
+                "beat": 0.5,
                 "dur": 3
               },
               {
-                "note": "Gb3",
-                "beat": 3,
+                "note": "F3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
+                "notes": [
+                  "Bb2",
+                  "Bb3"
+                ],
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "F3",
+                "beat": 6,
                 "dur": 1
               },
               {
                 "note": "Bb3",
-                "beat": 4,
+                "beat": 6.5,
                 "dur": 1
               },
               {
-                "note": "Gb3",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "note": "Ab2",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "C4"
-                ],
+                "note": "F3",
                 "beat": 7,
                 "dur": 1
               }
             ],
             "rh": [
               {
+                "note": "Ab4",
+                "beat": 0,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
                 "notes": [
+                  "C4",
                   "F4",
-                  "Db5"
+                  "Eb5"
                 ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C5",
                 "beat": 1,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "="
               },
               {
-                "note": "Gb4",
+                "note": "Ab4",
                 "beat": 2,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Db5",
-                "beat": 3,
+                "notes": [
+                  "C4",
+                  "F4",
+                  "Ab4"
+                ],
+                "beat": 2.5,
                 "dur": 2,
-                "motion": "↑"
+                "motion": "="
               },
               {
-                "note": "Db5",
-                "beat": 6,
+                "note": "F4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "="
               },
               {
                 "notes": [
-                  "Bb4",
-                  "C5"
+                  "F4",
+                  "Ab4",
+                  "Eb5"
                 ],
-                "beat": 7,
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "F4",
+                  "Ab4",
+                  "Eb5"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Db5",
+                "beat": 5,
                 "dur": 1,
                 "motion": "↓"
+              },
+              {
+                "note": "C5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Db5",
+                "beat": 6,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Ab4"
+                ],
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "F4",
+                  "Db5"
+                ],
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↑"
               }
-            ],
-            "ritFactor": 0.82
+            ]
           },
           {
             "section": "Outro",
             "barNumber": 61,
             "key": "Db",
-            "chord": "Db",
-            "roman": "Db:I",
+            "chord": "Gb | Ab",
+            "roman": "Db:IV | Db:V",
             "dynamic": "p",
             "pedal": "clean-bar",
-            "lhLabel": "Original Piano (Db)",
-            "cue": "Outro · Bar 61 (Db)",
+            "lhLabel": "Full Piano (Gb | Ab)",
+            "cue": "Outro · Bar 61",
             "lh": [
               {
-                "note": "Ab3",
-                "beat": 1,
+                "note": "Gb2",
+                "beat": 0.5,
+                "dur": 4
+              },
+              {
+                "note": "Gb3",
+                "beat": 2,
                 "dur": 1
               },
               {
-                "note": "Db3",
-                "beat": 2,
-                "dur": 6
+                "note": "Bb3",
+                "beat": 2.5,
+                "dur": 2
+              },
+              {
+                "note": "Gb3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab2",
+                "beat": 4.5,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 3,
-                "dur": 5
+                "beat": 6,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 7.5,
+                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "C5",
-                "beat": 2,
+                "note": "F4",
+                "beat": 0,
                 "dur": 1,
-                "motion": "="
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Gb4"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 3,
-                "dur": 3,
+                "beat": 1.5,
+                "dur": 1,
                 "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 2,
+                "dur": 3,
+                "motion": "="
+              },
+              {
+                "note": "Gb4",
+                "beat": 2.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb4",
+                  "Ab4",
+                  "Db5"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb4",
+                  "Ab4",
+                  "Bb4"
+                ],
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "↓"
               }
             ],
-            "ritFactor": 0.82
+            "ritFactor": 0.8
           },
           {
             "section": "Outro",
             "barNumber": 62,
             "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
+            "dynamic": "p",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Outro · Bar 62",
+            "lh": [
+              {
+                "note": "Db3",
+                "beat": 0.5,
+                "dur": 7
+              },
+              {
+                "note": "Ab3",
+                "beat": 2,
+                "dur": 5
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "Db4",
+                  "F4",
+                  "Ab4",
+                  "C5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 1.5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Gb4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "F4"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↓"
+              }
+            ],
+            "ritFactor": 0.8
+          },
+          {
+            "section": "Outro",
+            "barNumber": 63,
+            "key": "Db",
             "chord": "Gb | Ab",
             "roman": "Db:IV | Db:V",
             "dynamic": "p",
             "pedal": "hold",
-            "lhLabel": "Original Piano (Gb | Ab)",
-            "cue": "Outro · Bar 62 (Gb | Ab)",
+            "lhLabel": "Full Piano (Gb | Ab)",
+            "cue": "Outro · Bar 63",
             "lh": [
               {
-                "note": "Bb3",
-                "beat": 1,
-                "dur": 1
-              },
-              {
                 "note": "Gb2",
-                "beat": 2,
+                "beat": 0.5,
                 "dur": 3
               },
               {
                 "note": "Gb3",
-                "beat": 3,
+                "beat": 2.5,
                 "dur": 2
               },
               {
                 "note": "Ab2",
-                "beat": 5,
+                "beat": 4.5,
                 "dur": 2
               }
             ],
             "rh": [
               {
-                "note": "Bb4",
-                "beat": 2,
-                "dur": 1,
-                "motion": "↓"
+                "notes": [
+                  "Db4",
+                  "Gb4",
+                  "Bb4"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↑"
               },
               {
                 "note": "Bb4",
-                "beat": 3,
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "="
               },
               {
                 "note": "Bb4",
-                "beat": 5,
+                "beat": 2,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "note": "Db4",
+                "beat": 3,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "note": "Gb4",
+                "beat": 3.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Bb4"
+                ],
+                "beat": 4,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "Ab4",
+                  "C5"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "C5",
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "="
               },
@@ -10104,16 +15353,49 @@
                 "note": "C5",
                 "beat": 6,
                 "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "C5",
-                "beat": 7,
-                "dur": 1,
                 "motion": "="
               }
             ],
-            "ritFactor": 0.58,
+            "extras": {
+              "strings": [
+                {
+                  "note": "Bb4",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 2,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 4,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 6,
+                  "dur": 1
+                }
+              ]
+            },
+            "ritFactor": 0.56,
             "isRolledEnd": true
           }
         ],

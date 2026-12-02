@@ -135,1255 +135,1789 @@
       "A",
       "Db",
       "Eb"
+    ],
+    "Db": [
+      "Db",
+      "F",
+      "Ab"
+    ],
+    "Gb": [
+      "Gb",
+      "Bb",
+      "Db"
+    ],
+    "Ebm7": [
+      "Eb",
+      "Gb",
+      "Bb",
+      "Db"
+    ],
+    "Ab": [
+      "Ab",
+      "C",
+      "Eb"
+    ],
+    "Bbm7": [
+      "Bb",
+      "Db",
+      "F",
+      "Ab"
     ]
   },
   "bars": [
     {
       "section": "Intro",
       "barNumber": 1,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Iconic sparkling D♭ piano intro (你不知道的事)",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Intro · Bar 1",
       "lh": [
         {
           "notes": [
             "Db2",
             "Ab2"
           ],
-          "beat": 0,
-          "dur": 6
+          "beat": 0.5,
+          "dur": 7
+        },
+        {
+          "note": "Ab3",
+          "beat": 1.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 5.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 7.5,
+          "dur": 1
         }
       ],
       "rh": [
         {
           "note": "F4",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
+          "beat": 0.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Db4",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 3,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 3,
-          "dur": 1,
           "motion": "↓"
         },
         {
           "note": "F4",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 4,
           "motion": "↑"
         },
         {
-          "note": "Ab3",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "Db4",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 7,
-          "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F4",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 4
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Intro",
       "barNumber": 2,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Iconic sparkling D♭ piano intro (你不知道的事)",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Intro · Bar 2",
       "lh": [
         {
           "notes": [
             "Gb2",
             "Db3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 6
         }
       ],
       "rh": [
         {
           "note": "Gb4",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Bb3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Db4",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Bb3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Gb4",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Bb3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Db4",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Bb3",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Gb4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 3,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 1 · Bar 3",
       "lh": [
         {
           "notes": [
             "Db3",
             "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7
         }
       ],
       "rh": [
         {
-          "note": "F4",
-          "beat": 0,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Eb5",
-          "beat": 4,
-          "dur": 1,
+          "beat": 4.5,
+          "dur": 2,
           "motion": "="
         },
         {
-          "note": "Ab3",
-          "beat": 5,
+          "note": "Db5",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Db5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
           "note": "Eb5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↑"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 4,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 1 · Bar 4",
       "lh": [
         {
           "notes": [
             "Db3",
             "Gb3"
           ],
-          "beat": 0,
-          "dur": 6
+          "beat": 0.5,
+          "dur": 7
         }
       ],
       "rh": [
         {
-          "note": "Gb4",
-          "beat": 0,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb3",
-          "beat": 1,
+          "note": "Bb4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Bb4",
-          "beat": 2,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb4",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 5,
           "motion": "="
-        },
-        {
-          "note": "Gb4",
-          "beat": 4,
-          "dur": 3,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb3",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Db4",
-          "beat": 6,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb3",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Gb4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 4.5,
+            "dur": 4
+          },
+          {
+            "note": "Bb3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 5,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 1 · Bar 5",
       "lh": [
         {
           "notes": [
             "Db3",
             "Ab3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
         }
       ],
       "rh": [
         {
-          "note": "F4",
-          "beat": 0,
-          "dur": 3,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
+          "note": "Ab4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Ab4",
-          "beat": 2,
+          "note": "Db5",
+          "beat": 3.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Db5",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 2,
           "motion": "="
         },
         {
-          "note": "Ab3",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "Eb5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "="
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 6,
-      "chord": "E♭m7",
-      "roman": "ii7",
+      "key": "Db",
+      "chord": "Ebm7",
+      "roman": "Db:ii7",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (E♭m7)",
-      "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+      "lhLabel": "Full Piano (Ebm7)",
+      "cue": "Verse 1 · Bar 6",
       "lh": [
         {
           "notes": [
             "Eb3",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
+        },
+        {
+          "note": "Ab3",
+          "beat": 1.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 3.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 5.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 7.5,
+          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Eb4",
-          "beat": 0,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 2,
+          "notes": [
+            "C4",
+            "Eb4"
+          ],
+          "beat": 0.5,
+          "dur": 8,
           "motion": "↓"
         },
         {
           "note": "C4",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 3,
-          "dur": 2,
           "motion": "↓"
         },
         {
           "note": "Eb4",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 3,
           "motion": "↑"
         },
         {
-          "note": "Ab3",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "C4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 7,
-          "dur": 1,
+          "beat": 6.5,
+          "dur": 2,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb4",
+            "beat": 0.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 2
+          },
+          {
+            "note": "C4",
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 2
+          },
+          {
+            "note": "Eb4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 7,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 1 · Bar 7",
       "lh": [
         {
           "notes": [
             "Db3",
             "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7
         }
       ],
       "rh": [
         {
-          "note": "F4",
-          "beat": 0,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Eb5",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 2,
           "motion": "="
         },
         {
-          "note": "Ab3",
-          "beat": 5,
+          "note": "Db5",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Db5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
           "note": "Eb5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↑"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 8,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 1 · Bar 8",
       "lh": [
         {
           "notes": [
             "Db3",
             "Gb3"
           ],
-          "beat": 0,
-          "dur": 6
+          "beat": 0.5,
+          "dur": 7
         }
       ],
       "rh": [
         {
-          "note": "Gb4",
-          "beat": 0,
-          "dur": 2,
+          "note": "Bb4",
+          "beat": 1.5,
+          "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Bb4",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb4",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 6,
           "motion": "="
-        },
-        {
-          "note": "Bb3",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Gb4",
-          "beat": 4,
-          "dur": 3,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb3",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Db4",
-          "beat": 6,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb3",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Gb4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 4.5,
+            "dur": 4
+          },
+          {
+            "note": "Bb3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 9,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 1 · Bar 9",
       "lh": [
         {
           "notes": [
             "Db3",
             "Ab3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
         }
       ],
       "rh": [
         {
-          "note": "F4",
-          "beat": 0,
-          "dur": 3,
-          "motion": "↑"
-        },
-        {
           "note": "Ab4",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 1,
-          "motion": "↑"
+          "motion": "↓"
         },
         {
           "note": "Ab4",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "="
         },
         {
           "note": "Db5",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 2,
           "motion": "↑"
         },
         {
-          "note": "F4",
-          "beat": 4,
-          "dur": 3,
-          "motion": "↓"
-        },
-        {
           "note": "Db5",
-          "beat": 5,
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Eb5",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Eb5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "="
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 10,
-      "chord": "E♭m7",
-      "roman": "ii7",
+      "key": "Db",
+      "chord": "Ebm7",
+      "roman": "Db:ii7",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (E♭m7)",
-      "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+      "lhLabel": "Full Piano (Ebm7)",
+      "cue": "Verse 1 · Bar 10",
       "lh": [
         {
           "notes": [
             "Eb3",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
+        },
+        {
+          "note": "Ab3",
+          "beat": 1.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 3.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 5.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 7.5,
+          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Eb4",
-          "beat": 0,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 2,
+          "notes": [
+            "C4",
+            "Eb4"
+          ],
+          "beat": 0.5,
+          "dur": 8,
           "motion": "↓"
         },
         {
           "note": "C4",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 3,
-          "dur": 2,
           "motion": "↓"
         },
         {
           "note": "Eb4",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 3,
           "motion": "↑"
         },
         {
-          "note": "Ab3",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "C4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 7,
-          "dur": 1,
+          "beat": 6.5,
+          "dur": 2,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb4",
+            "beat": 0.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 2
+          },
+          {
+            "note": "C4",
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 2
+          },
+          {
+            "note": "Eb4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 11,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "夜空灑滿了星星 但幾顆會落地",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Verse 1 · Bar 11",
       "lh": [
         {
           "notes": [
             "Gb2",
-            "Bb3"
+            "Gb3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 8
         }
       ],
       "rh": [
         {
           "note": "Bb4",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 2,
           "motion": "↑"
-        },
-        {
-          "note": "Db4",
-          "beat": 2,
-          "dur": 2,
-          "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 3,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Gb4",
-          "beat": 4,
+          "beat": 3.5,
           "dur": 3,
-          "motion": "↓"
+          "motion": "="
         },
         {
-          "note": "Bb3",
-          "beat": 5,
+          "note": "Ab4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "="
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Gb4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 4.5,
+            "dur": 4
+          },
+          {
+            "note": "Bb3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 12,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab",
+      "roman": "Db:V",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "夜空灑滿了星星 但幾顆會落地",
+      "lhLabel": "Full Piano (Ab)",
+      "cue": "Verse 1 · Bar 12",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
         }
       ],
       "rh": [
         {
-          "note": "Eb5",
-          "beat": 0,
-          "dur": 2,
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 7,
           "motion": "↑"
         },
         {
-          "note": "C4",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 3,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "Ab4",
-          "beat": 4,
+          "beat": 3.5,
           "dur": 2,
           "motion": "↓"
         },
         {
           "note": "Bb4",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Eb4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "C4",
-          "beat": 7,
-          "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb4",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb4",
+            "beat": 2.5,
+            "dur": 2
+          },
+          {
+            "note": "C4",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "C4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 13,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "夜空灑滿了星星 但幾顆會落地",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Verse 1 · Bar 13",
       "lh": [
         {
           "notes": [
             "Gb2",
-            "Bb3"
+            "Gb3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 8
         }
       ],
       "rh": [
         {
           "note": "Bb4",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 1,
-          "motion": "↑"
+          "motion": "="
         },
         {
           "note": "Db5",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 2,
           "motion": "↑"
         },
         {
-          "note": "Db4",
-          "beat": 2,
+          "note": "Db5",
+          "beat": 3.5,
           "dur": 3,
-          "motion": "↓"
+          "motion": "="
         },
         {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Gb4",
-          "beat": 4,
-          "dur": 4,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb3",
-          "beat": 5,
+          "note": "Ab4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "="
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Db4",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 4.5,
+            "dur": 4
+          },
+          {
+            "note": "Bb3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 14,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab",
+      "roman": "Db:V",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "夜空灑滿了星星 但幾顆會落地",
+      "lhLabel": "Full Piano (Ab)",
+      "cue": "Verse 1 · Bar 14",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 3
         },
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 3,
-          "dur": 4
+          "beat": 3.5,
+          "dur": 5
         }
       ],
       "rh": [
         {
-          "note": "Eb5",
-          "beat": 0,
-          "dur": 2,
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 3,
           "motion": "↑"
-        },
-        {
-          "note": "C4",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
         },
         {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 4,
-          "motion": "↓"
-        },
-        {
-          "note": "Eb4",
-          "beat": 4,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "C4",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Ab4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "C4",
-          "beat": 7,
-          "dur": 1,
+          "notes": [
+            "C4",
+            "Db5"
+          ],
+          "beat": 3.5,
+          "dur": 5,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb4",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "C4",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "C4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 15,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "夜空灑滿了星星 但幾顆會落地",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Verse 1 · Bar 15",
       "lh": [
         {
           "notes": [
             "Gb2",
-            "Bb3"
+            "Gb3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 8
         }
       ],
       "rh": [
         {
           "note": "Bb4",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Db5",
-          "beat": 1,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Gb4",
-          "beat": 2,
-          "dur": 3,
-          "motion": "↓"
-        },
-        {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 3,
-          "motion": "↑"
-        },
-        {
-          "note": "Db4",
-          "beat": 4,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb3",
-          "beat": 5,
+          "beat": 0.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Gb4",
-          "beat": 6,
+          "note": "Db5",
+          "beat": 1.5,
           "dur": 2,
           "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 3.5,
+          "dur": 3,
+          "motion": "="
         },
         {
           "note": "Ab4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
-          "motion": "↑"
+          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Db4",
+            "beat": 0.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 4.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 16,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "夜空灑滿了星星 但幾顆會落地",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Verse 1 · Bar 16",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 8
         },
         {
           "note": "Eb3",
-          "beat": 5,
-          "dur": 2
+          "beat": 5.5,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 6,
-          "dur": 1
+          "beat": 6.5,
+          "dur": 2
         }
       ],
       "rh": [
         {
-          "note": "Eb5",
-          "beat": 0,
-          "dur": 2,
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 6,
           "motion": "↑"
-        },
-        {
-          "note": "C4",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
-          "motion": "↑"
+          "motion": "↓"
         },
         {
           "note": "F5",
-          "beat": 3,
-          "dur": 2,
+          "beat": 3.5,
+          "dur": 3,
           "motion": "↑"
         },
         {
-          "note": "Eb4",
-          "beat": 4,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "C4",
-          "beat": 5,
+          "note": "Db5",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Db5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "="
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb4",
+            "beat": 0.5,
+            "dur": 2
+          },
+          {
+            "note": "C4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Eb4",
+              "Ab4"
+            ],
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "C4",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb4",
+            "beat": 4.5,
+            "dur": 2
+          },
+          {
+            "note": "C4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 1",
       "barNumber": 17,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "夜空灑滿了星星 但幾顆會落地",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 1 · Bar 17",
       "lh": [
         {
           "notes": [
             "Db3",
-            "Db4"
+            "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7
         },
         {
           "note": "Ab3",
-          "beat": 4,
-          "dur": 2
+          "beat": 1.5,
+          "dur": 1
         },
         {
-          "note": "Db4",
-          "beat": 5,
+          "note": "F3",
+          "beat": 2.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 4.5,
           "dur": 2
         }
       ],
       "rh": [
         {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 1,
+          "note": "Db4",
+          "beat": 0.5,
+          "dur": 5,
           "motion": "↓"
         },
         {
           "note": "F4",
-          "beat": 2,
-          "dur": 1,
+          "beat": 3.5,
+          "dur": 2,
           "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
         },
         {
           "note": "Db4",
-          "beat": 4,
-          "dur": 1,
-          "motion": "↑"
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↓"
         },
         {
-          "note": "Eb4",
-          "beat": 5,
-          "dur": 1,
+          "notes": [
+            "Db4",
+            "Eb4"
+          ],
+          "beat": 5.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "F4",
-          "beat": 6,
-          "dur": 1,
+          "beat": 6.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Db4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "F3",
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 4.5,
+            "dur": 2
+          },
+          {
+            "note": "Eb4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 1",
       "barNumber": 18,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Chorus 1 · Bar 18",
       "lh": [
         {
           "notes": [
             "Db3",
-            "Db4"
+            "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 2
         },
         {
           "note": "Db3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 2
         },
         {
           "note": "Ab3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1
         },
         {
           "notes": [
             "Db3",
-            "Db4"
+            "Ab3"
           ],
-          "beat": 4,
+          "beat": 4.5,
           "dur": 3
         },
         {
@@ -1391,1175 +1925,1468 @@
             "Ab3",
             "B3"
           ],
-          "beat": 6,
+          "beat": 6.5,
           "dur": 2
         }
       ],
       "rh": [
         {
-          "note": "Ab4",
-          "beat": 0,
-          "dur": 3,
-          "motion": "↑"
+          "note": "Db4",
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "="
         },
         {
           "note": "Db5",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "F5",
-          "beat": 4,
+          "notes": [
+            "F4",
+            "F5"
+          ],
+          "beat": 4.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Gb5",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Ab5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Ab4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Db4",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 1",
       "barNumber": 19,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb | Db",
+      "roman": "Db:IV | Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+      "lhLabel": "Full Piano (Gb | Db)",
+      "cue": "Chorus 1 · Bar 19",
       "lh": [
         {
-          "notes": [
-            "Gb2",
-            "Bb3"
-          ],
-          "beat": 0,
-          "dur": 7
+          "note": "Gb2",
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Db3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Gb3",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
+          "beat": 2.5,
           "dur": 1
         },
         {
           "note": "Db3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 6,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 7,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
           "note": "Bb5",
-          "beat": 0,
-          "dur": 1,
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Ab5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab5",
-          "beat": 3,
-          "dur": 2,
+          "beat": 3.5,
+          "dur": 3,
           "motion": "="
         },
         {
-          "note": "Gb5",
-          "beat": 6,
-          "dur": 1,
+          "note": "Gb4",
+          "beat": 4.5,
+          "dur": 2,
           "motion": "↓"
         },
         {
+          "note": "Gb5",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
           "note": "F5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Gb4",
+              "Bb4"
+            ],
+            "beat": 0.5,
+            "dur": 4
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 1",
       "barNumber": 20,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Chorus 1 · Bar 20",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 6
+          "beat": 0.5,
+          "dur": 7
         },
         {
           "note": "Eb3",
-          "beat": 1,
-          "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 2,
-          "dur": 1
+          "beat": 1.5,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 2
         },
         {
           "note": "Eb3",
-          "beat": 4,
-          "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 5,
+          "beat": 4.5,
           "dur": 2
         },
         {
           "note": "Ab3",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
+          "note": "C4",
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
           "note": "Eb5",
-          "beat": 1,
+          "beat": 1.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
+          "beat": 3.5,
+          "dur": 2,
+          "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "F5",
-          "beat": 5,
-          "dur": 1,
+          "notes": [
+            "Eb4",
+            "F5"
+          ],
+          "beat": 5.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Gb5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Ab4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Db5",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 1",
       "barNumber": 21,
-      "chord": "Fm",
-      "roman": "iii",
+      "key": "Db",
+      "chord": "Fm7",
+      "roman": "Db:iii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (Fm)",
-      "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+      "lhLabel": "Full Piano (Fm7)",
+      "cue": "Chorus 1 · Bar 21",
       "lh": [
         {
-          "notes": [
-            "F3",
-            "C4"
-          ],
-          "beat": 0,
-          "dur": 5
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
+          "note": "F3",
+          "beat": 0.5,
           "dur": 6
         },
         {
-          "note": "C4",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 5,
-          "dur": 1
+          "note": "Ab3",
+          "beat": 1.5,
+          "dur": 6
         },
         {
           "note": "F3",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 2
-        },
-        {
-          "note": "C4",
-          "beat": 7,
-          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Ab5",
-          "beat": 0,
-          "dur": 1,
+          "notes": [
+            "F4",
+            "Ab5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Gb5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "F5",
-          "beat": 3,
+          "notes": [
+            "Ab4",
+            "F5"
+          ],
+          "beat": 3.5,
           "dur": 2,
           "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 5,
-          "dur": 1,
+          "notes": [
+            "C4",
+            "F4",
+            "Eb5"
+          ],
+          "beat": 5.5,
+          "dur": 3,
           "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 7,
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 7.5,
           "dur": 1,
           "motion": "="
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F5",
+            "beat": 0.5,
+            "dur": 7
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 1",
       "barNumber": 22,
-      "chord": "B♭m",
-      "roman": "vi",
+      "key": "Db",
+      "chord": "Bbm7 | Fm7",
+      "roman": "Db:vi7 | Db:iii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (B♭m)",
-      "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+      "lhLabel": "Full Piano (Bbm7 | Fm7)",
+      "cue": "Chorus 1 · Bar 22",
       "lh": [
         {
           "notes": [
             "Bb2",
-            "Db4"
+            "Bb3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7
         },
         {
           "note": "F3",
-          "beat": 1,
-          "dur": 2
+          "beat": 1.5,
+          "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 3
         },
         {
           "note": "F3",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 6,
-          "dur": 1
+          "beat": 6.5,
+          "dur": 2
         }
       ],
       "rh": [
         {
+          "note": "Db4",
+          "beat": 0.5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
           "note": "Db5",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "C6",
-          "beat": 2,
-          "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Ab4",
-          "beat": 3,
-          "dur": 1,
+          "notes": [
+            "Ab4",
+            "Bb4"
+          ],
+          "beat": 3.5,
+          "dur": 4,
           "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Eb5",
-          "beat": 5,
-          "dur": 1,
+          "notes": [
+            "F4",
+            "Eb5"
+          ],
+          "beat": 5.5,
+          "dur": 3,
           "motion": "↑"
         },
         {
           "note": "F5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Db6",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "C6",
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab5",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 1",
       "barNumber": 23,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb | Db",
+      "roman": "Db:IV | Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+      "lhLabel": "Full Piano (Gb | Db)",
+      "cue": "Chorus 1 · Bar 23",
       "lh": [
         {
-          "notes": [
-            "Gb2",
-            "Db4"
-          ],
-          "beat": 0,
-          "dur": 7
+          "note": "Gb2",
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Db3",
-          "beat": 1,
-          "dur": 2
-        },
-        {
-          "note": "Bb3",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "Db3",
-          "beat": 4,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 5,
+          "beat": 2.5,
           "dur": 1
         },
         {
-          "note": "Db4",
-          "beat": 6,
+          "note": "Db3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Bb3",
+          "beat": 5.5,
           "dur": 1
         }
       ],
       "rh": [
         {
           "note": "Gb5",
-          "beat": 0,
-          "dur": 1,
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 3,
-          "dur": 2,
+          "notes": [
+            "Db4",
+            "Gb4",
+            "Eb5"
+          ],
+          "beat": 3.5,
+          "dur": 4,
           "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 2,
           "motion": "↓"
+        },
+        {
+          "note": "Db4",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Eb5",
+              "Gb5"
+            ],
+            "beat": 0.5,
+            "dur": 7
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 1",
       "barNumber": 24,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Chorus 1 · Bar 24",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Eb3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
-          "note": "Eb4",
-          "beat": 2,
-          "dur": 4
-        },
-        {
           "note": "Eb3",
-          "beat": 5,
-          "dur": 2
-        },
-        {
-          "notes": [
-            "Ab3",
-            "Eb4"
-          ],
-          "beat": 6,
-          "dur": 2
+          "beat": 5.5,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 7,
+          "beat": 6.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 7.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Db5",
-          "beat": 0,
+          "notes": [
+            "C4",
+            "Db5"
+          ],
+          "beat": 0.5,
           "dur": 2,
-          "motion": "="
+          "motion": "↑"
         },
         {
-          "note": "C5",
-          "beat": 2,
-          "dur": 1,
+          "notes": [
+            "Eb4",
+            "C5"
+          ],
+          "beat": 2.5,
+          "dur": 4,
           "motion": "↓"
         },
         {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 2,
+          "notes": [
+            "Ab4",
+            "Db5"
+          ],
+          "beat": 3.5,
+          "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 5,
-          "dur": 2,
+          "beat": 5.5,
+          "dur": 3,
           "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb4",
+            "Ab4"
+          ],
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "↓"
         }
       ]
     },
     {
       "section": "Chorus 1",
       "barNumber": 25,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Chorus 1 · Bar 25",
       "lh": [
         {
           "notes": [
             "Db3",
-            "Db4"
+            "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 8
         },
         {
           "note": "F3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 7
         },
         {
           "note": "Ab3",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab3",
-            "Eb4"
-          ],
-          "beat": 3,
-          "dur": 3
-        },
-        {
-          "note": "Ab3",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 6,
+          "beat": 2.5,
           "dur": 1
         },
         {
           "note": "Ab3",
-          "beat": 7,
+          "beat": 3.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 5.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 7.5,
           "dur": 1
         }
       ],
       "rh": [
         {
           "note": "Gb5",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 2,
           "motion": "↑"
         },
         {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "F5",
-          "beat": 3,
-          "dur": 1,
+          "notes": [
+            "Eb4",
+            "F5"
+          ],
+          "beat": 3.5,
+          "dur": 4,
           "motion": "="
         },
         {
-          "note": "Ab5",
-          "beat": 4,
-          "dur": 3,
-          "motion": "↑"
+          "note": "Eb5",
+          "beat": 5.5,
+          "dur": 2,
+          "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 5,
+          "note": "Db4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "F5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↑"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "C6",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab5",
+            "beat": 4.5,
+            "dur": 3
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 1",
       "barNumber": 26,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "你的淚滴像傾盆大雨碎了滿地",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Chorus 1 · Bar 26",
       "lh": [
         {
           "notes": [
             "Db3",
+            "Ab3",
             "B3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 4
         },
         {
           "note": "F3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 3,
-          "dur": 1
         },
         {
           "notes": [
             "Db3",
             "B3"
           ],
-          "beat": 4,
+          "beat": 4.5,
           "dur": 4
         },
         {
           "note": "Ab3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 2
         },
         {
           "note": "B3",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "F5",
-          "beat": 0,
-          "dur": 3,
-          "motion": "="
-        },
-        {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 1,
+          "note": "F4",
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↓"
         },
         {
-          "note": "F5",
-          "beat": 4,
+          "notes": [
+            "Eb4",
+            "Db5"
+          ],
+          "beat": 3.5,
           "dur": 1,
           "motion": "↑"
         },
         {
+          "notes": [
+            "F4",
+            "F5"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
           "note": "Gb5",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Ab5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Db5",
-          "beat": 7,
+          "notes": [
+            "F4",
+            "Db5"
+          ],
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F5",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Gb5",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab5",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 1",
       "barNumber": 27,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb | Db",
+      "roman": "Db:IV | Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "你的淚滴像傾盆大雨碎了滿地",
+      "lhLabel": "Full Piano (Gb | Db)",
+      "cue": "Chorus 1 · Bar 27",
       "lh": [
         {
-          "notes": [
-            "Gb2",
-            "Bb3"
-          ],
-          "beat": 0,
-          "dur": 7
+          "note": "Gb2",
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Db3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Gb3",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
+          "beat": 2.5,
           "dur": 1
         },
         {
           "note": "Db3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 6,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 7,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
           "note": "Bb5",
-          "beat": 0,
-          "dur": 1,
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Ab5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab5",
-          "beat": 3,
-          "dur": 2,
+          "beat": 3.5,
+          "dur": 3,
           "motion": "="
         },
         {
-          "note": "Gb5",
-          "beat": 6,
-          "dur": 1,
+          "note": "Gb4",
+          "beat": 4.5,
+          "dur": 2,
           "motion": "↓"
         },
         {
+          "note": "Gb5",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
           "note": "F5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Bb4",
+            "beat": 0.5,
+            "dur": 6
+          },
+          {
+            "note": "Gb5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 1",
       "barNumber": 28,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "你的淚滴像傾盆大雨碎了滿地",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Chorus 1 · Bar 28",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 6
+          "beat": 0.5,
+          "dur": 7
         },
         {
           "note": "Eb3",
-          "beat": 1,
-          "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 2,
-          "dur": 1
+          "beat": 1.5,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 2
         },
         {
           "note": "Eb3",
-          "beat": 4,
-          "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 5,
+          "beat": 4.5,
           "dur": 2
         },
         {
           "note": "Ab3",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Eb5",
-          "beat": 0,
-          "dur": 3,
-          "motion": "↓"
-        },
-        {
-          "note": "Eb5",
-          "beat": 1,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Ab4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Eb5",
-          "beat": 4,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "F5",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Gb5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab4",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Chorus 1",
-      "barNumber": 29,
-      "chord": "Fm",
-      "roman": "iii",
-      "dynamic": "f",
-      "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (Fm)",
-      "cue": "你的淚滴像傾盆大雨碎了滿地",
-      "lh": [
-        {
-          "notes": [
-            "F3",
-            "C4"
-          ],
-          "beat": 0,
-          "dur": 5
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 6
-        },
-        {
           "note": "C4",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "note": "F3",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "C4",
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Ab5",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Gb5",
-          "beat": 2,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "F5",
-          "beat": 3,
+          "beat": 0.5,
           "dur": 2,
           "motion": "↓"
         },
         {
           "note": "Eb5",
-          "beat": 5,
+          "beat": 1.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "C5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↓"
+          "note": "Ab4",
+          "beat": 3.5,
+          "dur": 2,
+          "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 7,
+          "beat": 4.5,
           "dur": 1,
           "motion": "↑"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "F5"
+          ],
+          "beat": 5.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Gb5",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb5",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Db6",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "C6",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
+    },
+    {
+      "section": "Chorus 1",
+      "barNumber": 29,
+      "key": "Db",
+      "chord": "Fm7",
+      "roman": "Db:iii7",
+      "dynamic": "f",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Fm7)",
+      "cue": "Chorus 1 · Bar 29",
+      "lh": [
+        {
+          "note": "F3",
+          "beat": 0.5,
+          "dur": 6
+        },
+        {
+          "note": "Ab3",
+          "beat": 1.5,
+          "dur": 6
+        },
+        {
+          "note": "F3",
+          "beat": 6.5,
+          "dur": 2
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "F4",
+            "Ab5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Gb5",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Ab4",
+            "F5"
+          ],
+          "beat": 3.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "F4",
+            "Eb5"
+          ],
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Ab5",
+            "beat": 0.5,
+            "dur": 5
+          },
+          {
+            "note": "C5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "C5",
+              "Ab5"
+            ],
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 1",
       "barNumber": 30,
-      "chord": "B♭m",
-      "roman": "vi",
+      "key": "Db",
+      "chord": "Bbm7 | Fm7",
+      "roman": "Db:vi7 | Db:iii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (B♭m)",
-      "cue": "你的淚滴像傾盆大雨碎了滿地",
+      "lhLabel": "Full Piano (Bbm7 | Fm7)",
+      "cue": "Chorus 1 · Bar 30",
       "lh": [
         {
           "notes": [
             "Bb2",
-            "Db4"
+            "Bb3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7
         },
         {
           "note": "F3",
-          "beat": 1,
-          "dur": 2
+          "beat": 1.5,
+          "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 3
         },
         {
           "note": "F3",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 6,
-          "dur": 1
+          "beat": 6.5,
+          "dur": 2
         }
       ],
       "rh": [
         {
-          "note": "Db5",
-          "beat": 0,
-          "dur": 7,
+          "note": "Db4",
+          "beat": 0.5,
+          "dur": 3,
           "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 1,
-          "dur": 6,
-          "motion": "="
+          "beat": 1.5,
+          "dur": 7,
+          "motion": "↑"
+        },
+        {
+          "note": "Bb4",
+          "beat": 3.5,
+          "dur": 4,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Db5",
+              "F5"
+            ],
+            "beat": 0.5,
+            "dur": 8
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 1",
       "barNumber": 31,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb | Db",
+      "roman": "Db:IV | Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "你的淚滴像傾盆大雨碎了滿地",
+      "lhLabel": "Full Piano (Gb | Db)",
+      "cue": "Chorus 1 · Bar 31",
       "lh": [
         {
-          "notes": [
-            "Gb2",
-            "Db4"
-          ],
-          "beat": 0,
-          "dur": 7
+          "note": "Gb2",
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Db3",
-          "beat": 1,
-          "dur": 2
-        },
-        {
-          "note": "Bb3",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "Db3",
-          "beat": 4,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 5,
+          "beat": 2.5,
           "dur": 1
         },
         {
-          "note": "Db4",
-          "beat": 6,
+          "note": "Db3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Bb3",
+          "beat": 5.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Bb4",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Db5",
-          "beat": 2,
-          "dur": 1,
+          "notes": [
+            "Db4",
+            "Bb4"
+          ],
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 3,
-          "dur": 3,
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Gb4",
+            "Db5"
+          ],
+          "beat": 3.5,
+          "dur": 4,
           "motion": "="
         },
         {
-          "note": "Ab4",
-          "beat": 7,
+          "note": "Db4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
+        },
+        {
+          "note": "Ab4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↑"
         }
       ]
     },
     {
       "section": "Chorus 1",
       "barNumber": 32,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "你的淚滴像傾盆大雨碎了滿地",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Chorus 1 · Bar 32",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Eb3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
-          "note": "Eb4",
-          "beat": 2,
-          "dur": 4
-        },
-        {
           "note": "Eb3",
-          "beat": 5,
-          "dur": 2
+          "beat": 5.5,
+          "dur": 3
         },
         {
-          "notes": [
-            "Ab3",
-            "Eb4"
-          ],
-          "beat": 6,
-          "dur": 2
+          "note": "Ab3",
+          "beat": 6.5,
+          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Eb5",
-          "beat": 0,
-          "dur": 1,
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
-          "note": "Db5",
-          "beat": 2,
-          "dur": 1,
+          "notes": [
+            "Eb4",
+            "Db5"
+          ],
+          "beat": 2.5,
+          "dur": 4,
           "motion": "↓"
         },
         {
-          "note": "F5",
-          "beat": 3,
-          "dur": 1,
+          "notes": [
+            "Ab4",
+            "F5"
+          ],
+          "beat": 3.5,
+          "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 5,
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb4",
+            "Ab4"
+          ],
+          "beat": 6.5,
           "dur": 2,
           "motion": "↓"
         }
@@ -2568,1389 +3395,1944 @@
     {
       "section": "Chorus 1",
       "barNumber": 33,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "你的淚滴像傾盆大雨碎了滿地",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Chorus 1 · Bar 33",
       "lh": [
         {
           "notes": [
             "Db2",
             "Ab2"
           ],
-          "beat": 0,
-          "dur": 6
+          "beat": 0.5,
+          "dur": 7
         }
       ],
       "rh": [
         {
           "note": "Db5",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7,
-          "motion": "="
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Db4",
-          "beat": 2,
-          "dur": 3,
           "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "F4",
-          "beat": 4,
-          "dur": 4,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Db4",
-          "beat": 6,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F4",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 4
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Interlude",
       "barNumber": 34,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Sparkling piano interlude",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Interlude · Bar 34",
       "lh": [
         {
           "notes": [
             "Gb2",
             "Db3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 6
         }
       ],
       "rh": [
         {
           "note": "Gb4",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 3,
-          "motion": "↑"
+          "motion": "↓"
         },
         {
           "note": "Bb3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Db4",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Bb3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Gb4",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Bb3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Db4",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Bb3",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Gb4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Interlude",
       "barNumber": 35,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Sparkling piano interlude",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Interlude · Bar 35",
       "lh": [
         {
           "notes": [
             "Db2",
             "Ab2"
           ],
-          "beat": 0,
-          "dur": 6
+          "beat": 0.5,
+          "dur": 7
+        },
+        {
+          "note": "Ab3",
+          "beat": 1.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 5.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 7.5,
+          "dur": 1
         }
       ],
       "rh": [
         {
           "note": "F4",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 1,
           "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
         },
         {
           "note": "Db4",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 3,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 3,
-          "dur": 1,
           "motion": "↓"
         },
         {
           "note": "F4",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 4,
           "motion": "↑"
         },
         {
-          "note": "Ab3",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "Db4",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 7,
-          "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F4",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 4
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Interlude",
       "barNumber": 36,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Sparkling piano interlude",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Interlude · Bar 36",
       "lh": [
         {
           "notes": [
             "Gb2",
             "Db3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 6
         }
       ],
       "rh": [
         {
           "note": "Gb4",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Bb3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Db4",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Bb3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Gb4",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Bb3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Db4",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Bb3",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Gb4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Interlude",
       "barNumber": 37,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Sparkling piano interlude",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Interlude · Bar 37",
       "lh": [
         {
           "notes": [
             "Db3",
             "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7
         }
       ],
       "rh": [
         {
-          "note": "F4",
-          "beat": 0,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Eb5",
-          "beat": 4,
-          "dur": 1,
+          "beat": 4.5,
+          "dur": 2,
           "motion": "="
         },
         {
-          "note": "Ab3",
-          "beat": 5,
+          "note": "Db5",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Db5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
           "note": "Eb5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↑"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 38,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 2 · Bar 38",
       "lh": [
         {
           "notes": [
             "Db3",
             "Gb3"
           ],
-          "beat": 0,
-          "dur": 6
+          "beat": 0.5,
+          "dur": 7
         }
       ],
       "rh": [
         {
-          "note": "Gb4",
-          "beat": 0,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb3",
-          "beat": 1,
+          "note": "Bb4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Bb4",
-          "beat": 2,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb4",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 5,
           "motion": "="
-        },
-        {
-          "note": "Gb4",
-          "beat": 4,
-          "dur": 3,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb3",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Db4",
-          "beat": 6,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb3",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Gb4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 4.5,
+            "dur": 4
+          },
+          {
+            "note": "Bb3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 39,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 2 · Bar 39",
       "lh": [
         {
           "notes": [
             "Db3",
             "Ab3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
         }
       ],
       "rh": [
         {
-          "note": "F4",
-          "beat": 0,
-          "dur": 3,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
+          "note": "Ab4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Ab4",
-          "beat": 2,
+          "note": "Db5",
+          "beat": 3.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Db5",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 2,
           "motion": "="
         },
         {
-          "note": "Ab3",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "Eb5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "="
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 40,
-      "chord": "E♭m7",
-      "roman": "ii7",
+      "key": "Db",
+      "chord": "Ebm7",
+      "roman": "Db:ii7",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (E♭m7)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Ebm7)",
+      "cue": "Verse 2 · Bar 40",
       "lh": [
         {
           "notes": [
             "Eb3",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
+        },
+        {
+          "note": "Ab3",
+          "beat": 1.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 3.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 5.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 7.5,
+          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Eb4",
-          "beat": 0,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 2,
+          "notes": [
+            "C4",
+            "Eb4"
+          ],
+          "beat": 0.5,
+          "dur": 8,
           "motion": "↓"
         },
         {
           "note": "C4",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 3,
-          "dur": 2,
           "motion": "↓"
         },
         {
           "note": "Eb4",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 3,
           "motion": "↑"
         },
         {
-          "note": "Ab3",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "C4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 7,
-          "dur": 1,
+          "beat": 6.5,
+          "dur": 2,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb4",
+            "beat": 0.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 2
+          },
+          {
+            "note": "C4",
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 2
+          },
+          {
+            "note": "Eb4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 41,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 2 · Bar 41",
       "lh": [
         {
           "notes": [
             "Db3",
             "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7
         }
       ],
       "rh": [
         {
-          "note": "F4",
-          "beat": 0,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Eb5",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 2,
           "motion": "="
         },
         {
-          "note": "Ab3",
-          "beat": 5,
+          "note": "Db5",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Db5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
           "note": "Eb5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↑"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 42,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 2 · Bar 42",
       "lh": [
         {
           "notes": [
             "Db3",
             "Gb3"
           ],
-          "beat": 0,
-          "dur": 6
+          "beat": 0.5,
+          "dur": 7
         }
       ],
       "rh": [
         {
-          "note": "Gb4",
-          "beat": 0,
-          "dur": 2,
+          "note": "Bb4",
+          "beat": 1.5,
+          "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Bb4",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb4",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 6,
           "motion": "="
-        },
-        {
-          "note": "Bb3",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Gb4",
-          "beat": 4,
-          "dur": 3,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb3",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Db4",
-          "beat": 6,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Bb3",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Gb4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 4.5,
+            "dur": 4
+          },
+          {
+            "note": "Bb3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 43,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 2 · Bar 43",
       "lh": [
         {
           "notes": [
             "Db3",
             "Ab3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
         }
       ],
       "rh": [
         {
-          "note": "F4",
-          "beat": 0,
-          "dur": 3,
-          "motion": "↑"
-        },
-        {
           "note": "Ab4",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 1,
-          "motion": "↑"
+          "motion": "↓"
         },
         {
           "note": "Ab4",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "="
         },
         {
           "note": "Db5",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 2,
           "motion": "↑"
         },
         {
-          "note": "F4",
-          "beat": 4,
-          "dur": 3,
-          "motion": "↓"
-        },
-        {
           "note": "Db5",
-          "beat": 5,
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "note": "Eb5",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Eb5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "="
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 44,
-      "chord": "E♭m7",
-      "roman": "ii7",
+      "key": "Db",
+      "chord": "Ebm7",
+      "roman": "Db:ii7",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (E♭m7)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Ebm7)",
+      "cue": "Verse 2 · Bar 44",
       "lh": [
         {
           "notes": [
             "Eb3",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
+        },
+        {
+          "note": "Ab3",
+          "beat": 1.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 3.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 5.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 7.5,
+          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Eb4",
-          "beat": 0,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 2,
+          "notes": [
+            "C4",
+            "Eb4"
+          ],
+          "beat": 0.5,
+          "dur": 8,
           "motion": "↓"
         },
         {
           "note": "C4",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 3,
-          "dur": 2,
           "motion": "↓"
         },
         {
           "note": "Eb4",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 3,
           "motion": "↑"
         },
         {
-          "note": "Ab3",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "C4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 7,
-          "dur": 1,
+          "beat": 6.5,
+          "dur": 2,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb4",
+            "beat": 0.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 2
+          },
+          {
+            "note": "C4",
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 2
+          },
+          {
+            "note": "Eb4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Ab3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 45,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Verse 2 · Bar 45",
       "lh": [
         {
           "notes": [
             "Gb2",
-            "Bb3"
+            "Gb3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 8
         }
       ],
       "rh": [
         {
           "note": "Bb4",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 2,
           "motion": "↑"
-        },
-        {
-          "note": "Db4",
-          "beat": 2,
-          "dur": 2,
-          "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 3,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Gb4",
-          "beat": 4,
+          "beat": 3.5,
           "dur": 3,
-          "motion": "↓"
+          "motion": "="
         },
         {
-          "note": "Bb3",
-          "beat": 5,
+          "note": "Ab4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "="
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Gb4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 4.5,
+            "dur": 4
+          },
+          {
+            "note": "Bb3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 46,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab",
+      "roman": "Db:V",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Ab)",
+      "cue": "Verse 2 · Bar 46",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
         }
       ],
       "rh": [
         {
-          "note": "Eb5",
-          "beat": 0,
-          "dur": 2,
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 7,
           "motion": "↑"
         },
         {
-          "note": "C4",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 3,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "Ab4",
-          "beat": 4,
+          "beat": 3.5,
           "dur": 2,
           "motion": "↓"
         },
         {
           "note": "Bb4",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Eb4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "C4",
-          "beat": 7,
-          "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb4",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb4",
+            "beat": 2.5,
+            "dur": 2
+          },
+          {
+            "note": "C4",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "C4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 47,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Verse 2 · Bar 47",
       "lh": [
         {
           "notes": [
             "Gb2",
-            "Bb3"
+            "Gb3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 8
         }
       ],
       "rh": [
         {
           "note": "Bb4",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 1,
-          "motion": "↑"
+          "motion": "="
         },
         {
           "note": "Db5",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 2,
           "motion": "↑"
         },
         {
-          "note": "Db4",
-          "beat": 2,
+          "note": "Db5",
+          "beat": 3.5,
           "dur": 3,
-          "motion": "↓"
+          "motion": "="
         },
         {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Gb4",
-          "beat": 4,
-          "dur": 4,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb3",
-          "beat": 5,
+          "note": "Ab4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "="
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Db4",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 4.5,
+            "dur": 4
+          },
+          {
+            "note": "Bb3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 48,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab",
+      "roman": "Db:V",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Ab)",
+      "cue": "Verse 2 · Bar 48",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 3
         },
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 3,
-          "dur": 4
+          "beat": 3.5,
+          "dur": 5
         }
       ],
       "rh": [
         {
-          "note": "Eb5",
-          "beat": 0,
-          "dur": 2,
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 3,
           "motion": "↑"
-        },
-        {
-          "note": "C4",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
         },
         {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 4,
-          "motion": "↓"
-        },
-        {
-          "note": "Eb4",
-          "beat": 4,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "C4",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Ab4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "C4",
-          "beat": 7,
-          "dur": 1,
+          "notes": [
+            "C4",
+            "Db5"
+          ],
+          "beat": 3.5,
+          "dur": 5,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb4",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "C4",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb4",
+            "beat": 4.5,
+            "dur": 3
+          },
+          {
+            "note": "C4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 49,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Verse 2 · Bar 49",
       "lh": [
         {
           "notes": [
             "Gb2",
-            "Bb3"
+            "Gb3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 8
         }
       ],
       "rh": [
         {
           "note": "Bb4",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Db5",
-          "beat": 1,
-          "dur": 2,
-          "motion": "↑"
-        },
-        {
-          "note": "Gb4",
-          "beat": 2,
-          "dur": 3,
-          "motion": "↓"
-        },
-        {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 3,
-          "motion": "↑"
-        },
-        {
-          "note": "Db4",
-          "beat": 4,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb3",
-          "beat": 5,
+          "beat": 0.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Gb4",
-          "beat": 6,
+          "note": "Db5",
+          "beat": 1.5,
           "dur": 2,
           "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 3.5,
+          "dur": 3,
+          "motion": "="
         },
         {
           "note": "Ab4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
-          "motion": "↑"
+          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Db4",
+            "beat": 0.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 4.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 50,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Verse 2 · Bar 50",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 8
         },
         {
           "note": "Eb3",
-          "beat": 5,
-          "dur": 2
+          "beat": 5.5,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 6,
-          "dur": 1
+          "beat": 6.5,
+          "dur": 2
         }
       ],
       "rh": [
         {
-          "note": "Eb5",
-          "beat": 0,
-          "dur": 2,
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 6,
           "motion": "↑"
-        },
-        {
-          "note": "C4",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
-          "motion": "↑"
+          "motion": "↓"
         },
         {
           "note": "F5",
-          "beat": 3,
-          "dur": 2,
+          "beat": 3.5,
+          "dur": 3,
           "motion": "↑"
         },
         {
-          "note": "Eb4",
-          "beat": 4,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "C4",
-          "beat": 5,
+          "note": "Db5",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Db5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "="
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb4",
+            "beat": 0.5,
+            "dur": 2
+          },
+          {
+            "note": "C4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Eb4",
+              "Ab4"
+            ],
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "C4",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb4",
+            "beat": 4.5,
+            "dur": 2
+          },
+          {
+            "note": "C4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 51,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 2 · Bar 51",
       "lh": [
         {
           "notes": [
             "Db3",
-            "Db4"
+            "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7
         },
         {
           "note": "Ab3",
-          "beat": 4,
-          "dur": 2
+          "beat": 1.5,
+          "dur": 1
         },
         {
-          "note": "Db4",
-          "beat": 5,
+          "note": "F3",
+          "beat": 2.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 4.5,
           "dur": 2
         }
       ],
       "rh": [
         {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 1,
+          "note": "Db4",
+          "beat": 0.5,
+          "dur": 5,
           "motion": "↓"
         },
         {
           "note": "F4",
-          "beat": 2,
-          "dur": 1,
+          "beat": 3.5,
+          "dur": 2,
           "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
         },
         {
           "note": "Db4",
-          "beat": 4,
-          "dur": 1,
-          "motion": "↑"
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↓"
         },
         {
-          "note": "Eb4",
-          "beat": 5,
-          "dur": 1,
+          "notes": [
+            "Db4",
+            "Eb4"
+          ],
+          "beat": 5.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "F4",
-          "beat": 6,
-          "dur": 1,
+          "beat": 6.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Db4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "F3",
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 4.5,
+            "dur": 2
+          },
+          {
+            "note": "Eb4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 52,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Verse 2 · Bar 52",
       "lh": [
         {
           "notes": [
             "Db3",
-            "Db4"
+            "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 2
         },
         {
           "note": "Db3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 2
         },
         {
           "note": "Ab3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1
         },
         {
           "notes": [
             "Db3",
-            "Db4"
+            "Ab3"
           ],
-          "beat": 4,
+          "beat": 4.5,
           "dur": 3
         },
         {
@@ -3958,1099 +5340,1370 @@
             "Ab3",
             "B3"
           ],
-          "beat": 6,
+          "beat": 6.5,
           "dur": 2
         }
       ],
       "rh": [
         {
-          "note": "Ab4",
-          "beat": 0,
-          "dur": 3,
-          "motion": "↑"
+          "note": "Db4",
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "="
         },
         {
           "note": "Db5",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "F5",
-          "beat": 4,
+          "notes": [
+            "F4",
+            "F5"
+          ],
+          "beat": 4.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Gb5",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Ab5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Ab4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Db4",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Verse 2",
       "barNumber": 53,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb | Db",
+      "roman": "Db:IV | Db:I",
       "dynamic": "mp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+      "lhLabel": "Full Piano (Gb | Db)",
+      "cue": "Verse 2 · Bar 53",
       "lh": [
         {
-          "notes": [
-            "Gb2",
-            "Bb3"
-          ],
-          "beat": 0,
-          "dur": 7
+          "note": "Gb2",
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Db3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Gb3",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
+          "beat": 2.5,
           "dur": 1
         },
         {
           "note": "Db3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 6,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 7,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
           "note": "Bb5",
-          "beat": 0,
-          "dur": 1,
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Ab5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab5",
-          "beat": 3,
-          "dur": 2,
+          "beat": 3.5,
+          "dur": 3,
           "motion": "="
         },
         {
-          "note": "Gb5",
-          "beat": 6,
-          "dur": 1,
+          "note": "Gb4",
+          "beat": 4.5,
+          "dur": 2,
           "motion": "↓"
         },
         {
+          "note": "Gb5",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
           "note": "F5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Gb4",
+              "Bb4"
+            ],
+            "beat": 0.5,
+            "dur": 4
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 2",
       "barNumber": 54,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Chorus 2 · Bar 54",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 6
+          "beat": 0.5,
+          "dur": 7
         },
         {
           "note": "Eb3",
-          "beat": 1,
-          "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 2,
-          "dur": 1
+          "beat": 1.5,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 2
         },
         {
           "note": "Eb3",
-          "beat": 4,
-          "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 5,
+          "beat": 4.5,
           "dur": 2
         },
         {
           "note": "Ab3",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
+          "note": "C4",
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
           "note": "Eb5",
-          "beat": 1,
+          "beat": 1.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
+          "beat": 3.5,
+          "dur": 2,
+          "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "F5",
-          "beat": 5,
-          "dur": 1,
+          "notes": [
+            "Eb4",
+            "F5"
+          ],
+          "beat": 5.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Gb5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Ab4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Db5",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 2",
       "barNumber": 55,
-      "chord": "Fm",
-      "roman": "iii",
+      "key": "Db",
+      "chord": "Fm7",
+      "roman": "Db:iii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (Fm)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Fm7)",
+      "cue": "Chorus 2 · Bar 55",
       "lh": [
         {
-          "notes": [
-            "F3",
-            "C4"
-          ],
-          "beat": 0,
-          "dur": 5
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
+          "note": "F3",
+          "beat": 0.5,
           "dur": 6
         },
         {
-          "note": "C4",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 5,
-          "dur": 1
+          "note": "Ab3",
+          "beat": 1.5,
+          "dur": 6
         },
         {
           "note": "F3",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 2
-        },
-        {
-          "note": "C4",
-          "beat": 7,
-          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Ab5",
-          "beat": 0,
-          "dur": 1,
+          "notes": [
+            "F4",
+            "Ab5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Gb5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "F5",
-          "beat": 3,
+          "notes": [
+            "Ab4",
+            "F5"
+          ],
+          "beat": 3.5,
           "dur": 2,
           "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 5,
-          "dur": 1,
+          "notes": [
+            "C4",
+            "F4",
+            "Eb5"
+          ],
+          "beat": 5.5,
+          "dur": 3,
           "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 7,
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 7.5,
           "dur": 1,
           "motion": "="
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F5",
+            "beat": 0.5,
+            "dur": 7
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 2",
       "barNumber": 56,
-      "chord": "B♭m",
-      "roman": "vi",
+      "key": "Db",
+      "chord": "Bbm7 | Fm7",
+      "roman": "Db:vi7 | Db:iii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (B♭m)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Bbm7 | Fm7)",
+      "cue": "Chorus 2 · Bar 56",
       "lh": [
         {
           "notes": [
             "Bb2",
-            "Db4"
+            "Bb3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7
         },
         {
           "note": "F3",
-          "beat": 1,
-          "dur": 2
+          "beat": 1.5,
+          "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 3
         },
         {
           "note": "F3",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 6,
-          "dur": 1
+          "beat": 6.5,
+          "dur": 2
         }
       ],
       "rh": [
         {
+          "note": "Db4",
+          "beat": 0.5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
           "note": "Db5",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "C6",
-          "beat": 2,
-          "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Ab4",
-          "beat": 3,
-          "dur": 1,
+          "notes": [
+            "Ab4",
+            "Bb4"
+          ],
+          "beat": 3.5,
+          "dur": 4,
           "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Eb5",
-          "beat": 5,
-          "dur": 1,
+          "notes": [
+            "F4",
+            "Eb5"
+          ],
+          "beat": 5.5,
+          "dur": 3,
           "motion": "↑"
         },
         {
           "note": "F5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Db6",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "C6",
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab5",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 2",
       "barNumber": 57,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb | Db",
+      "roman": "Db:IV | Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Gb | Db)",
+      "cue": "Chorus 2 · Bar 57",
       "lh": [
         {
-          "notes": [
-            "Gb2",
-            "Db4"
-          ],
-          "beat": 0,
-          "dur": 7
+          "note": "Gb2",
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Db3",
-          "beat": 1,
-          "dur": 2
-        },
-        {
-          "note": "Bb3",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "Db3",
-          "beat": 4,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 5,
+          "beat": 2.5,
           "dur": 1
         },
         {
-          "note": "Db4",
-          "beat": 6,
+          "note": "Db3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Bb3",
+          "beat": 5.5,
           "dur": 1
         }
       ],
       "rh": [
         {
           "note": "Gb5",
-          "beat": 0,
-          "dur": 1,
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 3,
-          "dur": 2,
+          "notes": [
+            "Db4",
+            "Gb4",
+            "Eb5"
+          ],
+          "beat": 3.5,
+          "dur": 4,
           "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 2,
           "motion": "↓"
+        },
+        {
+          "note": "Db4",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Eb5",
+              "Gb5"
+            ],
+            "beat": 0.5,
+            "dur": 7
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 2",
       "barNumber": 58,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Chorus 2 · Bar 58",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Eb3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
-          "note": "Eb4",
-          "beat": 2,
-          "dur": 4
-        },
-        {
           "note": "Eb3",
-          "beat": 5,
-          "dur": 2
-        },
-        {
-          "notes": [
-            "Ab3",
-            "Eb4"
-          ],
-          "beat": 6,
-          "dur": 2
+          "beat": 5.5,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 7,
+          "beat": 6.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 7.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Db5",
-          "beat": 0,
+          "notes": [
+            "C4",
+            "Db5"
+          ],
+          "beat": 0.5,
           "dur": 2,
-          "motion": "="
+          "motion": "↑"
         },
         {
-          "note": "C5",
-          "beat": 2,
-          "dur": 1,
+          "notes": [
+            "Eb4",
+            "C5"
+          ],
+          "beat": 2.5,
+          "dur": 4,
           "motion": "↓"
         },
         {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 2,
+          "notes": [
+            "Ab4",
+            "Db5"
+          ],
+          "beat": 3.5,
+          "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 5,
-          "dur": 2,
+          "beat": 5.5,
+          "dur": 3,
           "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb4",
+            "Ab4"
+          ],
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "↓"
         }
       ]
     },
     {
       "section": "Chorus 2",
       "barNumber": 59,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Chorus 2 · Bar 59",
       "lh": [
         {
           "notes": [
             "Db3",
-            "Db4"
+            "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 8
         },
         {
           "note": "F3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 7
         },
         {
           "note": "Ab3",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab3",
-            "Eb4"
-          ],
-          "beat": 3,
-          "dur": 3
-        },
-        {
-          "note": "Ab3",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 6,
+          "beat": 2.5,
           "dur": 1
         },
         {
           "note": "Ab3",
-          "beat": 7,
+          "beat": 3.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 5.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 7.5,
           "dur": 1
         }
       ],
       "rh": [
         {
           "note": "Gb5",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 2,
           "motion": "↑"
         },
         {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "F5",
-          "beat": 3,
-          "dur": 1,
+          "notes": [
+            "Eb4",
+            "F5"
+          ],
+          "beat": 3.5,
+          "dur": 4,
           "motion": "="
         },
         {
-          "note": "Ab5",
-          "beat": 4,
-          "dur": 3,
-          "motion": "↑"
+          "note": "Eb5",
+          "beat": 5.5,
+          "dur": 2,
+          "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 5,
+          "note": "Db4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "F5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↑"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "C6",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab5",
+            "beat": 4.5,
+            "dur": 3
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 2",
       "barNumber": 60,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Chorus 2 · Bar 60",
       "lh": [
         {
           "notes": [
             "Db3",
+            "Ab3",
             "B3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 4
         },
         {
           "note": "F3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 3,
-          "dur": 1
         },
         {
           "notes": [
             "Db3",
             "B3"
           ],
-          "beat": 4,
+          "beat": 4.5,
           "dur": 4
         },
         {
           "note": "Ab3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 2
         },
         {
           "note": "B3",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "F5",
-          "beat": 0,
-          "dur": 3,
-          "motion": "="
-        },
-        {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 1,
+          "note": "F4",
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↓"
         },
         {
-          "note": "F5",
-          "beat": 4,
+          "notes": [
+            "Eb4",
+            "Db5"
+          ],
+          "beat": 3.5,
           "dur": 1,
           "motion": "↑"
         },
         {
+          "notes": [
+            "F4",
+            "F5"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
           "note": "Gb5",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Ab5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Db5",
-          "beat": 7,
+          "notes": [
+            "F4",
+            "Db5"
+          ],
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F5",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Gb5",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab5",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 2",
       "barNumber": 61,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb | Db",
+      "roman": "Db:IV | Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Gb | Db)",
+      "cue": "Chorus 2 · Bar 61",
       "lh": [
         {
-          "notes": [
-            "Gb2",
-            "Bb3"
-          ],
-          "beat": 0,
-          "dur": 7
+          "note": "Gb2",
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Db3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Gb3",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
+          "beat": 2.5,
           "dur": 1
         },
         {
           "note": "Db3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 6,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 7,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
           "note": "Bb5",
-          "beat": 0,
-          "dur": 1,
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Ab5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab5",
-          "beat": 3,
-          "dur": 2,
+          "beat": 3.5,
+          "dur": 3,
           "motion": "="
         },
         {
-          "note": "Gb5",
-          "beat": 6,
-          "dur": 1,
+          "note": "Gb4",
+          "beat": 4.5,
+          "dur": 2,
           "motion": "↓"
         },
         {
+          "note": "Gb5",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
           "note": "F5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Bb4",
+            "beat": 0.5,
+            "dur": 6
+          },
+          {
+            "note": "Gb5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 2",
       "barNumber": 62,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Chorus 2 · Bar 62",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 6
+          "beat": 0.5,
+          "dur": 7
         },
         {
           "note": "Eb3",
-          "beat": 1,
-          "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 2,
-          "dur": 1
+          "beat": 1.5,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 2
         },
         {
           "note": "Eb3",
-          "beat": 4,
-          "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 5,
+          "beat": 4.5,
           "dur": 2
         },
         {
           "note": "Ab3",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Eb5",
-          "beat": 0,
-          "dur": 3,
-          "motion": "↓"
-        },
-        {
-          "note": "Eb5",
-          "beat": 1,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Ab4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Eb5",
-          "beat": 4,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "F5",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Gb5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab4",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Chorus 2",
-      "barNumber": 63,
-      "chord": "Fm",
-      "roman": "iii",
-      "dynamic": "f",
-      "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (Fm)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
-      "lh": [
-        {
-          "notes": [
-            "F3",
-            "C4"
-          ],
-          "beat": 0,
-          "dur": 5
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 6
-        },
-        {
           "note": "C4",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "note": "F3",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "C4",
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Ab5",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Gb5",
-          "beat": 2,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "F5",
-          "beat": 3,
+          "beat": 0.5,
           "dur": 2,
           "motion": "↓"
         },
         {
           "note": "Eb5",
-          "beat": 5,
+          "beat": 1.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "C5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↓"
+          "note": "Ab4",
+          "beat": 3.5,
+          "dur": 2,
+          "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 7,
+          "beat": 4.5,
           "dur": 1,
           "motion": "↑"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "F5"
+          ],
+          "beat": 5.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Gb5",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb5",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Db6",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "C6",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 2",
-      "barNumber": 64,
-      "chord": "B♭m",
-      "roman": "vi",
+      "barNumber": 63,
+      "key": "Db",
+      "chord": "Fm7",
+      "roman": "Db:iii7",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (B♭m)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Fm7)",
+      "cue": "Chorus 2 · Bar 63",
       "lh": [
         {
-          "notes": [
-            "Bb2",
-            "Db4"
-          ],
-          "beat": 0,
-          "dur": 7
+          "note": "F3",
+          "beat": 0.5,
+          "dur": 6
+        },
+        {
+          "note": "Ab3",
+          "beat": 1.5,
+          "dur": 6
         },
         {
           "note": "F3",
-          "beat": 1,
+          "beat": 6.5,
           "dur": 2
-        },
-        {
-          "note": "Bb3",
-          "beat": 2,
-          "dur": 3
-        },
-        {
-          "note": "F3",
-          "beat": 4,
-          "dur": 3
-        },
-        {
-          "note": "Bb3",
-          "beat": 6,
-          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Db5",
-          "beat": 0,
-          "dur": 7,
+          "notes": [
+            "F4",
+            "Ab5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Gb5",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Ab4",
+            "F5"
+          ],
+          "beat": 3.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "F4",
+            "Eb5"
+          ],
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Ab5",
+            "beat": 0.5,
+            "dur": 5
+          },
+          {
+            "note": "C5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "C5",
+              "Ab5"
+            ],
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
+    },
+    {
+      "section": "Chorus 2",
+      "barNumber": 64,
+      "key": "Db",
+      "chord": "Bbm7 | Fm7",
+      "roman": "Db:vi7 | Db:iii7",
+      "dynamic": "f",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Bbm7 | Fm7)",
+      "cue": "Chorus 2 · Bar 64",
+      "lh": [
+        {
+          "notes": [
+            "Bb2",
+            "Bb3"
+          ],
+          "beat": 0.5,
+          "dur": 7
+        },
+        {
+          "note": "F3",
+          "beat": 1.5,
+          "dur": 3
+        },
+        {
+          "note": "Bb3",
+          "beat": 2.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 4.5,
+          "dur": 3
+        },
+        {
+          "note": "Bb3",
+          "beat": 6.5,
+          "dur": 2
+        }
+      ],
+      "rh": [
+        {
+          "note": "Db4",
+          "beat": 0.5,
+          "dur": 3,
           "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 1,
-          "dur": 6,
-          "motion": "="
+          "beat": 1.5,
+          "dur": 7,
+          "motion": "↑"
+        },
+        {
+          "note": "Bb4",
+          "beat": 3.5,
+          "dur": 4,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Db5",
+              "F5"
+            ],
+            "beat": 0.5,
+            "dur": 8
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 2",
       "barNumber": 65,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Chorus 2 · Bar 65",
       "lh": [
         {
           "notes": [
             "Gb2",
-            "Bb3"
+            "Gb3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 6
         },
         {
           "note": "Db3",
-          "beat": 1,
-          "dur": 5
+          "beat": 1.5,
+          "dur": 6
         },
         {
           "note": "Gb3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 4
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 3
-        },
-        {
-          "notes": [
-            "Ab3",
-            "C4"
-          ],
-          "beat": 7,
-          "dur": 1
         }
       ],
       "rh": [
         {
           "note": "Bb4",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Db5",
-          "beat": 2,
-          "dur": 1,
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 3,
-          "dur": 3,
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Db5"
+          ],
+          "beat": 3.5,
+          "dur": 4,
           "motion": "="
         },
         {
           "note": "Ab4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
@@ -5059,69 +6712,80 @@
     {
       "section": "Chorus 2",
       "barNumber": 66,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab",
+      "roman": "Db:V",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Ab)",
+      "cue": "Chorus 2 · Bar 66",
       "lh": [
         {
-          "notes": [
-            "Ab2",
-            "Eb4"
-          ],
+          "note": "Ab3",
           "beat": 0,
+          "dur": 1
+        },
+        {
+          "note": "Ab2",
+          "beat": 0.5,
           "dur": 8
         },
         {
           "note": "Eb3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 4
         },
         {
           "note": "Ab3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 2
         },
         {
           "note": "Ab3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1
         },
         {
-          "note": "C4",
-          "beat": 6,
-          "dur": 2
-        },
-        {
           "note": "Ab3",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Eb5",
-          "beat": 0,
-          "dur": 1,
+          "notes": [
+            "C4",
+            "Eb4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "F5",
-          "beat": 3,
-          "dur": 1,
+          "notes": [
+            "Ab4",
+            "F5"
+          ],
+          "beat": 3.5,
+          "dur": 5,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 5,
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "note": "C4",
+          "beat": 6.5,
           "dur": 2,
           "motion": "↓"
         }
@@ -5130,888 +6794,1301 @@
     {
       "section": "Chorus 2",
       "barNumber": 67,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Chorus 2 · Bar 67",
       "lh": [
         {
           "note": "Db2",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 6
         },
         {
           "note": "Ab2",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 5
         },
         {
           "note": "Db3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 3
         },
         {
           "note": "Db3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 6,
-          "dur": 2
         }
       ],
       "rh": [
         {
           "note": "Db5",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7,
-          "motion": "="
-        },
-        {
-          "note": "Db5",
-          "beat": 2,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Eb5",
-          "beat": 3,
-          "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "C5",
-          "beat": 4,
-          "dur": 1,
+          "note": "Db4",
+          "beat": 6.5,
+          "dur": 2,
           "motion": "↓"
-        },
-        {
-          "note": "Db5",
-          "beat": 5,
-          "dur": 3,
-          "motion": "↑"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Db5",
+              "F5"
+            ],
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "C5",
+              "Eb5"
+            ],
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "C5",
+              "Eb5"
+            ],
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Ab4",
+              "Db5"
+            ],
+            "beat": 5.5,
+            "dur": 3
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 2",
       "barNumber": 68,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Chorus 2 · Bar 68",
       "lh": [
         {
           "note": "Gb2",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7
         },
         {
           "note": "Db3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Gb3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 4
         },
         {
-          "notes": [
-            "Bb3",
-            "Db4"
-          ],
-          "beat": 3,
+          "note": "Bb3",
+          "beat": 3.5,
           "dur": 3
         }
       ],
       "rh": [
         {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 2,
-          "motion": "="
-        },
-        {
-          "note": "Gb5",
-          "beat": 5,
-          "dur": 1,
+          "notes": [
+            "Db5",
+            "Ab5"
+          ],
+          "beat": 3.5,
+          "dur": 4,
           "motion": "↑"
         },
         {
+          "note": "Gb5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
           "note": "F5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Eb5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Db5",
+              "Ab5"
+            ],
+            "beat": 3.5,
+            "dur": 2
+          },
+          {
+            "note": "Gb5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Chorus 2",
       "barNumber": 69,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "f",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Chorus 2 — 全都是你不知道的事!",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Chorus 2 · Bar 69",
       "lh": [
         {
-          "notes": [
-            "Db2",
-            "Db4"
-          ],
-          "beat": 0,
+          "note": "Db2",
+          "beat": 0.5,
           "dur": 5
         },
         {
           "note": "Ab2",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 4
         },
         {
           "note": "Ab3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 4
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 3
         }
       ],
       "rh": [
         {
           "note": "F5",
-          "beat": 0,
-          "dur": 1,
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Ab4",
-          "beat": 2,
+          "beat": 1.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 3,
+          "notes": [
+            "Ab4",
+            "F5"
+          ],
+          "beat": 2.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Gb4",
-          "beat": 4,
-          "dur": 1,
+          "notes": [
+            "Db4",
+            "F4",
+            "Gb4",
+            "Eb5"
+          ],
+          "beat": 3.5,
+          "dur": 3,
           "motion": "↓"
         },
         {
-          "note": "F4",
-          "beat": 5,
+          "notes": [
+            "Gb4",
+            "Eb5"
+          ],
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "F4",
+            "Db5"
+          ],
+          "beat": 5.5,
           "dur": 3,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F5",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Ab4",
+              "F5"
+            ],
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Gb4",
+              "Eb5"
+            ],
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Gb4",
+              "Eb5"
+            ],
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "F4",
+              "Db5"
+            ],
+            "beat": 5.5,
+            "dur": 3
+          }
+        ]
+      }
     },
     {
       "section": "Bridge",
       "barNumber": 70,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Bridge · Bar 70",
       "lh": [
         {
           "notes": [
             "Gb2",
-            "Bb3"
+            "Gb3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Db3",
-          "beat": 1,
-          "dur": 4
+          "beat": 1.5,
+          "dur": 5
         },
         {
           "note": "Gb3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1
         },
         {
           "notes": [
             "Gb3",
-            "Db4"
+            "Bb3"
           ],
-          "beat": 3,
+          "beat": 3.5,
           "dur": 5
         }
       ],
       "rh": [
         {
-          "note": "Gb4",
-          "beat": 0,
+          "notes": [
+            "Gb4",
+            "Bb4"
+          ],
+          "beat": 0.5,
           "dur": 2,
-          "motion": "↑"
+          "motion": "↓"
         },
         {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 2,
+          "notes": [
+            "Db5",
+            "Ab5"
+          ],
+          "beat": 3.5,
+          "dur": 5,
           "motion": "↑"
         },
         {
           "note": "Gb5",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
-          "motion": "↑"
+          "motion": "↓"
         },
         {
           "note": "F5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Eb5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Gb4",
+              "Bb4"
+            ],
+            "beat": 0.5,
+            "dur": 2
+          },
+          {
+            "notes": [
+              "Db5",
+              "Ab5"
+            ],
+            "beat": 3.5,
+            "dur": 2
+          },
+          {
+            "note": "Gb5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Bridge",
       "barNumber": 71,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db | Ab",
+      "roman": "Db:I | Db:V",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+      "lhLabel": "Full Piano (Db | Ab)",
+      "cue": "Bridge · Bar 71",
       "lh": [
         {
-          "notes": [
-            "Db2",
-            "Db4"
-          ],
-          "beat": 0,
-          "dur": 6
+          "note": "Db2",
+          "beat": 0.5,
+          "dur": 7
         },
         {
           "note": "Ab2",
-          "beat": 1,
-          "dur": 3
+          "beat": 1.5,
+          "dur": 4
         },
         {
           "note": "Ab3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 3
         },
         {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 2
-        },
-        {
           "note": "Ab2",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "note": "Eb4",
-          "beat": 6,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 7,
+          "beat": 5.5,
           "dur": 1
         }
       ],
       "rh": [
         {
           "note": "F5",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Ab4",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Ab5",
-          "beat": 3,
-          "dur": 2,
+          "notes": [
+            "F4",
+            "Ab5"
+          ],
+          "beat": 3.5,
+          "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Gb5",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "F5",
-          "beat": 6,
+          "notes": [
+            "Eb4",
+            "F5"
+          ],
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Db5",
-          "beat": 7,
+          "notes": [
+            "Db4",
+            "Db5"
+          ],
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F5",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Ab4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab5",
+            "beat": 3.5,
+            "dur": 2
+          },
+          {
+            "note": "Gb5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Bridge",
       "barNumber": 72,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Bridge · Bar 72",
       "lh": [
         {
-          "notes": [
-            "Ab2",
-            "Eb4"
-          ],
-          "beat": 0,
-          "dur": 7
+          "note": "Ab2",
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Eb3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 2
         },
         {
           "note": "Ab3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1
         },
         {
-          "notes": [
-            "Ab3",
-            "C4"
-          ],
-          "beat": 3,
+          "note": "Ab3",
+          "beat": 3.5,
           "dur": 3
         },
         {
           "note": "Eb3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 2
         },
         {
           "note": "Ab3",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 2
-        },
-        {
-          "note": "C4",
-          "beat": 7,
-          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Eb5",
-          "beat": 0,
+          "notes": [
+            "Eb4",
+            "Eb5"
+          ],
+          "beat": 0.5,
           "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "C5",
-          "beat": 3,
-          "dur": 2,
+          "notes": [
+            "C4",
+            "C5"
+          ],
+          "beat": 3.5,
+          "dur": 3,
           "motion": "↓"
         },
         {
           "note": "Bb4",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab4",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Bb4",
-          "beat": 7,
+          "notes": [
+            "C4",
+            "Bb4"
+          ],
+          "beat": 7.5,
           "dur": 1,
           "motion": "↑"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb5",
+            "beat": 0.5,
+            "dur": 2
+          },
+          {
+            "note": "Db5",
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 3.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Bridge",
       "barNumber": 73,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb | Db",
+      "roman": "Db:IV | Db:I",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+      "lhLabel": "Full Piano (Gb | Db)",
+      "cue": "Bridge · Bar 73",
       "lh": [
         {
           "notes": [
             "Gb2",
-            "Bb3"
+            "Gb3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7
         },
         {
           "note": "Db3",
-          "beat": 1,
-          "dur": 2
+          "beat": 1.5,
+          "dur": 3
         },
         {
           "note": "Gb3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1
         },
         {
           "note": "Db3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 2
         },
         {
           "note": "Gb3",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1
         },
         {
           "note": "Bb3",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Ab5",
-          "beat": 3,
-          "dur": 1,
+          "notes": [
+            "Gb4",
+            "Ab5"
+          ],
+          "beat": 3.5,
+          "dur": 5,
           "motion": "↑"
         },
         {
-          "note": "Gb5",
+          "note": "Bb5",
           "beat": 4,
           "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "F5",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Eb5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "F5",
-          "beat": 7,
-          "dur": 1,
           "motion": "↑"
+        },
+        {
+          "notes": [
+            "Gb5",
+            "Bb5"
+          ],
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "F5",
+            "Ab5"
+          ],
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Eb5",
+            "Gb5"
+          ],
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Db5",
+            "F5"
+          ],
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Ab5",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb5",
+            "beat": 4,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Gb5",
+              "Bb5"
+            ],
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "F5",
+              "Ab5"
+            ],
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Eb5",
+              "Gb5"
+            ],
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Db5",
+              "F5"
+            ],
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Bridge",
       "barNumber": 74,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Bridge · Bar 74",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 8
         },
         {
           "note": "Eb3",
-          "beat": 1,
-          "dur": 2
+          "beat": 1.5,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1
+        },
+        {
+          "note": "Eb3",
+          "beat": 5.5,
+          "dur": 3
+        },
+        {
+          "note": "Ab3",
+          "beat": 6.5,
+          "dur": 2
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "Eb5",
+            "Ab5"
+          ],
+          "beat": 0.5,
+          "dur": 4,
+          "motion": "↑"
         },
         {
           "notes": [
             "C4",
             "Eb4"
           ],
-          "beat": 3,
-          "dur": 5
-        },
-        {
-          "note": "Eb3",
-          "beat": 5,
-          "dur": 3
-        },
-        {
-          "note": "Ab3",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "C4",
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Ab5",
-          "beat": 0,
-          "dur": 4,
-          "motion": "↑"
-        },
-        {
-          "note": "C5",
-          "beat": 4,
-          "dur": 1,
+          "beat": 3.5,
+          "dur": 5,
           "motion": "↓"
         },
         {
+          "note": "C5",
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
           "note": "Bb4",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab4",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Eb4",
-          "beat": 7,
+          "notes": [
+            "C4",
+            "Eb4"
+          ],
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Eb5",
+              "Ab5"
+            ],
+            "beat": 0.5,
+            "dur": 4
+          },
+          {
+            "note": "C5",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Bridge",
       "barNumber": 75,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Bridge · Bar 75",
       "lh": [
         {
           "notes": [
             "Gb2",
-            "Bb3"
+            "Gb3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 8
         }
       ],
       "rh": [
         {
           "note": "Bb4",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 2,
           "motion": "↑"
-        },
-        {
-          "note": "Gb4",
-          "beat": 2,
-          "dur": 3,
-          "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 3,
-          "motion": "↑"
+          "motion": "="
         },
         {
-          "note": "Db4",
-          "beat": 4,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "Bb3",
-          "beat": 5,
+          "note": "Ab4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "="
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Db4",
+            "beat": 0.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "Bb3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 4.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 6.5,
+            "dur": 2
+          },
+          {
+            "note": "Bb3",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Bridge",
       "barNumber": 76,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Bridge · Bar 76",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 8
         },
         {
           "note": "Eb3",
-          "beat": 5,
-          "dur": 2
+          "beat": 5.5,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 6,
-          "dur": 1
+          "beat": 6.5,
+          "dur": 2
         }
       ],
       "rh": [
         {
-          "note": "Eb5",
-          "beat": 0,
-          "dur": 2,
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 6,
           "motion": "↑"
         },
         {
-          "note": "C4",
-          "beat": 1,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 3,
-          "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "Eb4",
-          "beat": 4,
+          "beat": 3.5,
           "dur": 2,
           "motion": "↓"
         },
         {
           "note": "Ab4",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 3,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab4",
-          "beat": 6,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "C4",
-          "beat": 7,
-          "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb4",
+            "beat": 0.5,
+            "dur": 2
+          },
+          {
+            "note": "C4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Eb4",
+              "Ab4"
+            ],
+            "beat": 2.5,
+            "dur": 3
+          },
+          {
+            "note": "C4",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb4",
+            "beat": 4.5,
+            "dur": 2
+          },
+          {
+            "note": "C4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "C4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Bridge",
       "barNumber": 77,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "mf",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Bridge · Bar 77",
       "lh": [
         {
           "notes": [
             "Db3",
-            "Db4"
+            "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7
         },
         {
-          "notes": [
-            "Db2",
-            "Ab3"
-          ],
-          "beat": 4,
-          "dur": 4
+          "note": "Ab3",
+          "beat": 1.5,
+          "dur": 1
         },
         {
-          "note": "Db4",
-          "beat": 5,
-          "dur": 2
+          "note": "F3",
+          "beat": 2.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 3.5,
+          "dur": 1
+        },
+        {
+          "note": "Db2",
+          "beat": 4.5,
+          "dur": 4
         }
       ],
       "rh": [
         {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 1,
+          "note": "Db4",
+          "beat": 0.5,
+          "dur": 5,
           "motion": "↓"
         },
         {
           "note": "F4",
-          "beat": 2,
-          "dur": 1,
+          "beat": 3.5,
+          "dur": 2,
           "motion": "↑"
-        },
-        {
-          "note": "Ab3",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
         },
         {
           "note": "F4",
-          "beat": 4,
-          "dur": 1,
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "Db4",
+            "Gb4"
+          ],
+          "beat": 5.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
-          "note": "Gb4",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab4",
-          "beat": 6,
-          "dur": 1,
+          "notes": [
+            "F4",
+            "Ab4"
+          ],
+          "beat": 6.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Db4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Ab3",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "F3",
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab3",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 2
+          },
+          {
+            "note": "Gb4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Final Chorus",
       "barNumber": 78,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db | Fm7",
+      "roman": "Db:I | Db:iii7",
       "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Final Chorus — soaring climax!",
+      "lhLabel": "Full Piano (Db | Fm7)",
+      "cue": "Final Chorus · Bar 78",
       "lh": [
         {
           "notes": [
             "Db2",
-            "Db4"
+            "Db3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 4
         },
         {
           "note": "Db3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 2
         },
         {
           "note": "Ab3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1
         },
         {
           "notes": [
             "F2",
-            "Db4"
+            "Db3",
+            "Ab3"
           ],
-          "beat": 4,
+          "beat": 4.5,
           "dur": 4
         },
         {
@@ -6019,1099 +8096,1370 @@
             "Ab3",
             "B3"
           ],
-          "beat": 6,
+          "beat": 6.5,
           "dur": 2
         }
       ],
       "rh": [
         {
-          "note": "Ab4",
-          "beat": 0,
-          "dur": 3,
-          "motion": "↑"
+          "note": "Db4",
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "="
         },
         {
           "note": "Db5",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "F5",
-          "beat": 4,
+          "notes": [
+            "F4",
+            "F5"
+          ],
+          "beat": 4.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Gb5",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Ab5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Ab4",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Db4",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F4",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb4",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Db4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Final Chorus",
       "barNumber": 79,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb | Db",
+      "roman": "Db:IV | Db:I",
       "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Final Chorus — soaring climax!",
+      "lhLabel": "Full Piano (Gb | Db)",
+      "cue": "Final Chorus · Bar 79",
       "lh": [
         {
-          "notes": [
-            "Gb2",
-            "Bb3"
-          ],
-          "beat": 0,
-          "dur": 7
+          "note": "Gb2",
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Db3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Gb3",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
+          "beat": 2.5,
           "dur": 1
         },
         {
           "note": "Db3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 6,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 7,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
           "note": "Bb5",
-          "beat": 0,
-          "dur": 1,
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Ab5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab5",
-          "beat": 3,
-          "dur": 2,
+          "beat": 3.5,
+          "dur": 3,
           "motion": "="
         },
         {
-          "note": "Gb5",
-          "beat": 6,
-          "dur": 1,
+          "note": "Gb4",
+          "beat": 4.5,
+          "dur": 2,
           "motion": "↓"
         },
         {
+          "note": "Gb5",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
           "note": "F5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Gb4",
+              "Bb4"
+            ],
+            "beat": 0.5,
+            "dur": 4
+          }
+        ]
+      }
     },
     {
       "section": "Final Chorus",
       "barNumber": 80,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "Final Chorus — soaring climax!",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Final Chorus · Bar 80",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 6
+          "beat": 0.5,
+          "dur": 7
         },
         {
           "note": "Eb3",
-          "beat": 1,
-          "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 2,
-          "dur": 1
+          "beat": 1.5,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 2
         },
         {
           "note": "Eb3",
-          "beat": 4,
-          "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 5,
+          "beat": 4.5,
           "dur": 2
         },
         {
           "note": "Ab3",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
+          "note": "C4",
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
           "note": "Eb5",
-          "beat": 1,
+          "beat": 1.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
+          "beat": 3.5,
+          "dur": 2,
+          "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "F5",
-          "beat": 5,
-          "dur": 1,
+          "notes": [
+            "Eb4",
+            "F5"
+          ],
+          "beat": 5.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Gb5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Ab4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Db5",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Final Chorus",
       "barNumber": 81,
-      "chord": "Fm",
-      "roman": "iii",
+      "key": "Db",
+      "chord": "Fm7",
+      "roman": "Db:iii7",
       "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (Fm)",
-      "cue": "Final Chorus — soaring climax!",
+      "lhLabel": "Full Piano (Fm7)",
+      "cue": "Final Chorus · Bar 81",
       "lh": [
         {
-          "notes": [
-            "F3",
-            "C4"
-          ],
-          "beat": 0,
-          "dur": 5
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
+          "note": "F3",
+          "beat": 0.5,
           "dur": 6
         },
         {
-          "note": "C4",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 5,
-          "dur": 1
+          "note": "Ab3",
+          "beat": 1.5,
+          "dur": 6
         },
         {
           "note": "F3",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 2
-        },
-        {
-          "note": "C4",
-          "beat": 7,
-          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Ab5",
-          "beat": 0,
-          "dur": 1,
+          "notes": [
+            "F4",
+            "Ab5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Gb5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "F5",
-          "beat": 3,
+          "notes": [
+            "Ab4",
+            "F5"
+          ],
+          "beat": 3.5,
           "dur": 2,
           "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 5,
-          "dur": 1,
+          "notes": [
+            "C4",
+            "F4",
+            "Eb5"
+          ],
+          "beat": 5.5,
+          "dur": 3,
           "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 7,
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 7.5,
           "dur": 1,
           "motion": "="
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F5",
+            "beat": 0.5,
+            "dur": 7
+          }
+        ]
+      }
     },
     {
       "section": "Final Chorus",
       "barNumber": 82,
-      "chord": "B♭m",
-      "roman": "vi",
+      "key": "Db",
+      "chord": "Bbm7 | Fm7",
+      "roman": "Db:vi7 | Db:iii7",
       "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (B♭m)",
-      "cue": "Final Chorus — soaring climax!",
+      "lhLabel": "Full Piano (Bbm7 | Fm7)",
+      "cue": "Final Chorus · Bar 82",
       "lh": [
         {
           "notes": [
             "Bb2",
-            "Db4"
+            "Bb3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7
         },
         {
           "note": "F3",
-          "beat": 1,
-          "dur": 2
+          "beat": 1.5,
+          "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 3
         },
         {
           "note": "F3",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 6,
-          "dur": 1
+          "beat": 6.5,
+          "dur": 2
         }
       ],
       "rh": [
         {
+          "note": "Db4",
+          "beat": 0.5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
           "note": "Db5",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 2,
-          "motion": "↓"
-        },
-        {
-          "note": "C6",
-          "beat": 2,
-          "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Ab4",
-          "beat": 3,
-          "dur": 1,
+          "notes": [
+            "Ab4",
+            "Bb4"
+          ],
+          "beat": 3.5,
+          "dur": 4,
           "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 4,
+          "beat": 4.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Eb5",
-          "beat": 5,
-          "dur": 1,
+          "notes": [
+            "F4",
+            "Eb5"
+          ],
+          "beat": 5.5,
+          "dur": 3,
           "motion": "↑"
         },
         {
           "note": "F5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Db6",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "note": "C6",
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab5",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "C5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb4",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Final Chorus",
       "barNumber": 83,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb | Db",
+      "roman": "Db:IV | Db:I",
       "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Final Chorus — soaring climax!",
+      "lhLabel": "Full Piano (Gb | Db)",
+      "cue": "Final Chorus · Bar 83",
       "lh": [
         {
-          "notes": [
-            "Gb2",
-            "Db4"
-          ],
-          "beat": 0,
-          "dur": 7
+          "note": "Gb2",
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Db3",
-          "beat": 1,
-          "dur": 2
-        },
-        {
-          "note": "Bb3",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "Db3",
-          "beat": 4,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 5,
+          "beat": 2.5,
           "dur": 1
         },
         {
-          "note": "Db4",
-          "beat": 6,
+          "note": "Db3",
+          "beat": 4.5,
+          "dur": 4
+        },
+        {
+          "note": "Bb3",
+          "beat": 5.5,
           "dur": 1
         }
       ],
       "rh": [
         {
           "note": "Gb5",
-          "beat": 0,
-          "dur": 1,
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 3,
-          "dur": 2,
+          "notes": [
+            "Db4",
+            "Gb4",
+            "Eb5"
+          ],
+          "beat": 3.5,
+          "dur": 4,
           "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 2,
           "motion": "↓"
+        },
+        {
+          "note": "Db4",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Eb5",
+              "Gb5"
+            ],
+            "beat": 0.5,
+            "dur": 7
+          }
+        ]
+      }
     },
     {
       "section": "Final Chorus",
       "barNumber": 84,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "Final Chorus — soaring climax!",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Final Chorus · Bar 84",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Eb3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
-          "note": "Eb4",
-          "beat": 2,
-          "dur": 4
-        },
-        {
           "note": "Eb3",
-          "beat": 5,
-          "dur": 2
-        },
-        {
-          "notes": [
-            "Ab3",
-            "Eb4"
-          ],
-          "beat": 6,
-          "dur": 2
+          "beat": 5.5,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 7,
+          "beat": 6.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 7.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Db5",
-          "beat": 0,
+          "notes": [
+            "C4",
+            "Db5"
+          ],
+          "beat": 0.5,
           "dur": 2,
-          "motion": "="
+          "motion": "↑"
         },
         {
-          "note": "C5",
-          "beat": 2,
-          "dur": 1,
+          "notes": [
+            "Eb4",
+            "C5"
+          ],
+          "beat": 2.5,
+          "dur": 4,
           "motion": "↓"
         },
         {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 2,
+          "notes": [
+            "Ab4",
+            "Db5"
+          ],
+          "beat": 3.5,
+          "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 5,
-          "dur": 2,
+          "beat": 5.5,
+          "dur": 3,
           "motion": "↑"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb4",
+            "Ab4"
+          ],
+          "beat": 6.5,
+          "dur": 2,
+          "motion": "↓"
         }
       ]
     },
     {
       "section": "Final Chorus",
       "barNumber": 85,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Final Chorus — soaring climax!",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Final Chorus · Bar 85",
       "lh": [
         {
           "notes": [
             "Db3",
-            "Db4"
+            "Ab3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 8
         },
         {
           "note": "F3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 7
         },
         {
           "note": "Ab3",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "notes": [
-            "Ab3",
-            "Eb4"
-          ],
-          "beat": 3,
-          "dur": 3
-        },
-        {
-          "note": "Ab3",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 6,
+          "beat": 2.5,
           "dur": 1
         },
         {
           "note": "Ab3",
-          "beat": 7,
+          "beat": 3.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 5.5,
+          "dur": 2
+        },
+        {
+          "note": "Ab3",
+          "beat": 7.5,
           "dur": 1
         }
       ],
       "rh": [
         {
           "note": "Gb5",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 2,
           "motion": "↑"
         },
         {
           "note": "F5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "F5",
-          "beat": 3,
-          "dur": 1,
+          "notes": [
+            "Eb4",
+            "F5"
+          ],
+          "beat": 3.5,
+          "dur": 4,
           "motion": "="
         },
         {
-          "note": "Ab5",
-          "beat": 4,
-          "dur": 3,
-          "motion": "↑"
+          "note": "Eb5",
+          "beat": 5.5,
+          "dur": 2,
+          "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 5,
+          "note": "Db4",
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "F5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↑"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "C6",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab5",
+            "beat": 4.5,
+            "dur": 3
+          }
+        ]
+      }
     },
     {
       "section": "Final Chorus",
       "barNumber": 86,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Final Chorus — soaring climax!",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Final Chorus · Bar 86",
       "lh": [
         {
           "notes": [
             "Db3",
+            "Ab3",
             "B3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 4
         },
         {
           "note": "F3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 3,
-          "dur": 1
         },
         {
           "notes": [
             "Db3",
             "B3"
           ],
-          "beat": 4,
+          "beat": 4.5,
           "dur": 4
         },
         {
           "note": "Ab3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 2
         },
         {
           "note": "B3",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "F5",
-          "beat": 0,
-          "dur": 3,
-          "motion": "="
-        },
-        {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 1,
+          "note": "F4",
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↓"
         },
         {
-          "note": "F5",
-          "beat": 4,
+          "notes": [
+            "Eb4",
+            "Db5"
+          ],
+          "beat": 3.5,
           "dur": 1,
           "motion": "↑"
         },
         {
+          "notes": [
+            "F4",
+            "F5"
+          ],
+          "beat": 4.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
           "note": "Gb5",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
           "motion": "↑"
         },
         {
           "note": "Ab5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Db5",
-          "beat": 7,
+          "notes": [
+            "F4",
+            "Db5"
+          ],
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F5",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Gb5",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab5",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Db5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Final Chorus",
       "barNumber": 87,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb | Db",
+      "roman": "Db:IV | Db:I",
       "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Final Chorus — soaring climax!",
+      "lhLabel": "Full Piano (Gb | Db)",
+      "cue": "Final Chorus · Bar 87",
       "lh": [
         {
-          "notes": [
-            "Gb2",
-            "Bb3"
-          ],
-          "beat": 0,
-          "dur": 7
+          "note": "Gb2",
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Db3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Gb3",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
+          "beat": 2.5,
           "dur": 1
         },
         {
           "note": "Db3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 3
         },
         {
           "note": "Bb3",
-          "beat": 6,
-          "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 7,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
           "note": "Bb5",
-          "beat": 0,
-          "dur": 1,
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Ab5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Ab5",
-          "beat": 3,
-          "dur": 2,
+          "beat": 3.5,
+          "dur": 3,
           "motion": "="
         },
         {
-          "note": "Gb5",
-          "beat": 6,
-          "dur": 1,
+          "note": "Gb4",
+          "beat": 4.5,
+          "dur": 2,
           "motion": "↓"
         },
         {
+          "note": "Gb5",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
           "note": "F5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Bb4",
+            "beat": 0.5,
+            "dur": 6
+          },
+          {
+            "note": "Gb5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Final Chorus",
       "barNumber": 88,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab | Ebm7",
+      "roman": "Db:V | Db:ii7",
       "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "Final Chorus — soaring climax!",
+      "lhLabel": "Full Piano (Ab | Ebm7)",
+      "cue": "Final Chorus · Bar 88",
       "lh": [
         {
           "notes": [
             "Ab2",
-            "C4"
+            "Ab3"
           ],
-          "beat": 0,
-          "dur": 6
+          "beat": 0.5,
+          "dur": 7
         },
         {
           "note": "Eb3",
-          "beat": 1,
-          "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 2,
-          "dur": 1
+          "beat": 1.5,
+          "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 2
         },
         {
           "note": "Eb3",
-          "beat": 4,
-          "dur": 2
-        },
-        {
-          "note": "Eb4",
-          "beat": 5,
+          "beat": 4.5,
           "dur": 2
         },
         {
           "note": "Ab3",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Eb5",
-          "beat": 0,
-          "dur": 3,
-          "motion": "↓"
-        },
-        {
-          "note": "Eb5",
-          "beat": 1,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Ab4",
-          "beat": 3,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Eb5",
-          "beat": 4,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "F5",
-          "beat": 5,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Gb5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Ab4",
-          "beat": 7,
-          "dur": 1,
-          "motion": "↓"
-        }
-      ]
-    },
-    {
-      "section": "Final Chorus",
-      "barNumber": 89,
-      "chord": "Fm",
-      "roman": "iii",
-      "dynamic": "ff",
-      "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (Fm)",
-      "cue": "Final Chorus — soaring climax!",
-      "lh": [
-        {
-          "notes": [
-            "F3",
-            "C4"
-          ],
-          "beat": 0,
-          "dur": 5
-        },
-        {
-          "note": "Ab3",
-          "beat": 1,
-          "dur": 6
-        },
-        {
           "note": "C4",
-          "beat": 2,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 3,
-          "dur": 1
-        },
-        {
-          "note": "C4",
-          "beat": 5,
-          "dur": 1
-        },
-        {
-          "note": "F3",
-          "beat": 6,
-          "dur": 2
-        },
-        {
-          "note": "C4",
-          "beat": 7,
-          "dur": 1
-        }
-      ],
-      "rh": [
-        {
-          "note": "Ab5",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↑"
-        },
-        {
-          "note": "Gb5",
-          "beat": 2,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "F5",
-          "beat": 3,
+          "beat": 0.5,
           "dur": 2,
           "motion": "↓"
         },
         {
           "note": "Eb5",
-          "beat": 5,
+          "beat": 1.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Eb4",
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "C5",
-          "beat": 6,
-          "dur": 1,
-          "motion": "↓"
+          "note": "Ab4",
+          "beat": 3.5,
+          "dur": 2,
+          "motion": "↑"
         },
         {
           "note": "Eb5",
-          "beat": 7,
+          "beat": 4.5,
           "dur": 1,
           "motion": "↑"
+        },
+        {
+          "notes": [
+            "Eb4",
+            "F5"
+          ],
+          "beat": 5.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Gb5",
+          "beat": 6.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "note": "Ab4",
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Eb5",
+            "beat": 0.5,
+            "dur": 3
+          },
+          {
+            "note": "Db6",
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "note": "C6",
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "note": "Bb5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Final Chorus",
-      "barNumber": 90,
-      "chord": "B♭m",
-      "roman": "vi",
+      "barNumber": 89,
+      "key": "Db",
+      "chord": "Fm7",
+      "roman": "Db:iii7",
       "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (B♭m)",
-      "cue": "Final Chorus — soaring climax!",
+      "lhLabel": "Full Piano (Fm7)",
+      "cue": "Final Chorus · Bar 89",
       "lh": [
         {
-          "notes": [
-            "Bb2",
-            "Db4"
-          ],
-          "beat": 0,
-          "dur": 7
+          "note": "F3",
+          "beat": 0.5,
+          "dur": 6
+        },
+        {
+          "note": "Ab3",
+          "beat": 1.5,
+          "dur": 6
         },
         {
           "note": "F3",
-          "beat": 1,
+          "beat": 6.5,
           "dur": 2
-        },
-        {
-          "note": "Bb3",
-          "beat": 2,
-          "dur": 3
-        },
-        {
-          "note": "F3",
-          "beat": 4,
-          "dur": 3
-        },
-        {
-          "note": "Bb3",
-          "beat": 6,
-          "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Db5",
-          "beat": 0,
-          "dur": 7,
+          "notes": [
+            "F4",
+            "Ab5"
+          ],
+          "beat": 0.5,
+          "dur": 2,
+          "motion": "↑"
+        },
+        {
+          "note": "Gb5",
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "Ab4",
+            "F5"
+          ],
+          "beat": 3.5,
+          "dur": 2,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "F4",
+            "Eb5"
+          ],
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "notes": [
+            "C4",
+            "Eb5"
+          ],
+          "beat": 7.5,
+          "dur": 1,
+          "motion": "="
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "Ab5",
+            "beat": 0.5,
+            "dur": 5
+          },
+          {
+            "note": "C5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "C5",
+              "Ab5"
+            ],
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Gb5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
+    },
+    {
+      "section": "Final Chorus",
+      "barNumber": 90,
+      "key": "Db",
+      "chord": "Bbm7 | Fm7",
+      "roman": "Db:vi7 | Db:iii7",
+      "dynamic": "ff",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Bbm7 | Fm7)",
+      "cue": "Final Chorus · Bar 90",
+      "lh": [
+        {
+          "notes": [
+            "Bb2",
+            "Bb3"
+          ],
+          "beat": 0.5,
+          "dur": 7
+        },
+        {
+          "note": "F3",
+          "beat": 1.5,
+          "dur": 3
+        },
+        {
+          "note": "Bb3",
+          "beat": 2.5,
+          "dur": 3
+        },
+        {
+          "note": "F3",
+          "beat": 4.5,
+          "dur": 3
+        },
+        {
+          "note": "Bb3",
+          "beat": 6.5,
+          "dur": 2
+        }
+      ],
+      "rh": [
+        {
+          "note": "Db4",
+          "beat": 0.5,
+          "dur": 3,
           "motion": "↓"
         },
         {
           "note": "Db5",
-          "beat": 1,
-          "dur": 6,
-          "motion": "="
+          "beat": 1.5,
+          "dur": 7,
+          "motion": "↑"
+        },
+        {
+          "note": "Bb4",
+          "beat": 3.5,
+          "dur": 4,
+          "motion": "↓"
+        },
+        {
+          "note": "F4",
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Db5",
+              "F5"
+            ],
+            "beat": 0.5,
+            "dur": 8
+          }
+        ]
+      }
     },
     {
       "section": "Final Chorus",
       "barNumber": 91,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "ff",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Final Chorus — soaring climax!",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Final Chorus · Bar 91",
       "lh": [
         {
           "notes": [
             "Gb2",
-            "Bb3"
+            "Gb3"
           ],
-          "beat": 0,
+          "beat": 0.5,
           "dur": 6
         },
         {
           "note": "Db3",
-          "beat": 1,
-          "dur": 5
+          "beat": 1.5,
+          "dur": 6
         },
         {
           "note": "Gb3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 4
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 3
-        },
-        {
-          "notes": [
-            "Ab3",
-            "C4"
-          ],
-          "beat": 7,
-          "dur": 1
         }
       ],
       "rh": [
         {
           "note": "Bb4",
-          "beat": 0,
-          "dur": 1,
-          "motion": "↓"
-        },
-        {
-          "note": "Db5",
-          "beat": 2,
-          "dur": 1,
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 3,
-          "dur": 3,
+          "beat": 2.5,
+          "dur": 1,
+          "motion": "↑"
+        },
+        {
+          "notes": [
+            "Db4",
+            "Db5"
+          ],
+          "beat": 3.5,
+          "dur": 4,
           "motion": "="
         },
         {
           "note": "Ab4",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
@@ -7120,69 +9468,80 @@
     {
       "section": "Outro",
       "barNumber": 92,
-      "chord": "A♭",
-      "roman": "V",
+      "key": "Db",
+      "chord": "Ab",
+      "roman": "Db:V",
       "dynamic": "p",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (A♭)",
-      "cue": "Outro — echoing sparkling piano motif",
+      "lhLabel": "Full Piano (Ab)",
+      "cue": "Outro · Bar 92",
       "lh": [
         {
-          "notes": [
-            "Ab2",
-            "Eb4"
-          ],
+          "note": "Ab3",
           "beat": 0,
+          "dur": 1
+        },
+        {
+          "note": "Ab2",
+          "beat": 0.5,
           "dur": 8
         },
         {
           "note": "Eb3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 4
         },
         {
           "note": "Ab3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 2
         },
         {
           "note": "Ab3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1
         },
         {
-          "note": "C4",
-          "beat": 6,
-          "dur": 2
-        },
-        {
           "note": "Ab3",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1
         }
       ],
       "rh": [
         {
-          "note": "Eb5",
-          "beat": 0,
-          "dur": 1,
+          "notes": [
+            "C4",
+            "Eb4",
+            "Eb5"
+          ],
+          "beat": 0.5,
+          "dur": 3,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "F5",
-          "beat": 3,
-          "dur": 1,
+          "notes": [
+            "Ab4",
+            "F5"
+          ],
+          "beat": 3.5,
+          "dur": 5,
           "motion": "↑"
         },
         {
           "note": "Db5",
-          "beat": 5,
+          "beat": 5.5,
+          "dur": 3,
+          "motion": "↓"
+        },
+        {
+          "note": "C4",
+          "beat": 6.5,
           "dur": 2,
           "motion": "↓"
         }
@@ -7191,274 +9550,519 @@
     {
       "section": "Outro",
       "barNumber": 93,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "p",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "Outro — echoing sparkling piano motif",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Outro · Bar 93",
       "lh": [
         {
           "note": "Db2",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 6
         },
         {
           "note": "Ab2",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 5
         },
         {
           "note": "Db3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 3
         },
         {
           "note": "Ab3",
-          "beat": 3,
+          "beat": 3.5,
           "dur": 3
         },
         {
           "note": "Db3",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1
-        },
-        {
-          "note": "Db4",
-          "beat": 6,
-          "dur": 2
         }
       ],
       "rh": [
         {
           "note": "Db5",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7,
-          "motion": "="
-        },
-        {
-          "note": "Db5",
-          "beat": 2,
-          "dur": 1,
-          "motion": "="
-        },
-        {
-          "note": "Eb5",
-          "beat": 3,
-          "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "C5",
-          "beat": 4,
-          "dur": 1,
+          "note": "Db4",
+          "beat": 6.5,
+          "dur": 2,
           "motion": "↓"
-        },
-        {
-          "note": "Db5",
-          "beat": 5,
-          "dur": 3,
-          "motion": "↑"
         }
-      ]
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Db5",
+              "F5"
+            ],
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "C5",
+              "Eb5"
+            ],
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "C5",
+              "Eb5"
+            ],
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Ab4",
+              "Db5"
+            ],
+            "beat": 5.5,
+            "dur": 3
+          }
+        ]
+      }
     },
     {
       "section": "Outro",
       "barNumber": 94,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "p",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "Outro — echoing sparkling piano motif",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Outro · Bar 94",
       "lh": [
         {
           "note": "Gb2",
-          "beat": 0,
+          "beat": 0.5,
           "dur": 7
         },
         {
           "note": "Db3",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 3
         },
         {
           "note": "Gb3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 4
         },
         {
-          "notes": [
-            "Bb3",
-            "Db4"
-          ],
-          "beat": 3,
+          "note": "Bb3",
+          "beat": 3.5,
           "dur": 3
         }
       ],
       "rh": [
         {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 2,
-          "motion": "="
-        },
-        {
-          "note": "Gb5",
-          "beat": 5,
-          "dur": 1,
+          "notes": [
+            "Db5",
+            "Ab5"
+          ],
+          "beat": 3.5,
+          "dur": 4,
           "motion": "↑"
         },
         {
+          "note": "Gb5",
+          "beat": 5.5,
+          "dur": 1,
+          "motion": "↓"
+        },
+        {
           "note": "F5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Eb5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
         }
       ],
-      "ritFactor": 0.8
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Db5",
+              "Ab5"
+            ],
+            "beat": 3.5,
+            "dur": 2
+          },
+          {
+            "note": "Gb5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      }
     },
     {
       "section": "Outro",
       "barNumber": 95,
-      "chord": "D♭",
-      "roman": "I",
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
       "dynamic": "pp",
       "pedal": "clean-bar",
-      "lhLabel": "MIDI Piano Track (D♭)",
-      "cue": "rit. — Gentle D♭ Major fading coda",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Outro · Bar 95",
       "lh": [
         {
-          "notes": [
-            "Db2",
-            "Db4"
-          ],
-          "beat": 0,
+          "note": "Db2",
+          "beat": 0.5,
           "dur": 5
         },
         {
           "note": "Ab2",
-          "beat": 1,
+          "beat": 1.5,
           "dur": 4
         },
         {
           "note": "Ab3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 4
-        },
-        {
-          "note": "Db4",
-          "beat": 3,
-          "dur": 3
         }
       ],
       "rh": [
         {
           "note": "F5",
-          "beat": 0,
-          "dur": 1,
+          "beat": 0.5,
+          "dur": 2,
           "motion": "↑"
         },
         {
           "note": "Ab4",
-          "beat": 2,
+          "beat": 1.5,
           "dur": 1,
           "motion": "↓"
         },
         {
-          "note": "Eb5",
-          "beat": 3,
+          "notes": [
+            "Ab4",
+            "F5"
+          ],
+          "beat": 2.5,
           "dur": 1,
           "motion": "↑"
         },
         {
-          "note": "Gb4",
-          "beat": 4,
-          "dur": 1,
+          "notes": [
+            "Db4",
+            "F4",
+            "Gb4",
+            "Eb5"
+          ],
+          "beat": 3.5,
+          "dur": 3,
           "motion": "↓"
         },
         {
-          "note": "F4",
-          "beat": 5,
+          "notes": [
+            "Gb4",
+            "Eb5"
+          ],
+          "beat": 4.5,
+          "dur": 1,
+          "motion": "="
+        },
+        {
+          "notes": [
+            "F4",
+            "Db5"
+          ],
+          "beat": 5.5,
           "dur": 3,
           "motion": "↓"
         }
       ],
-      "ritFactor": 0.8
+      "extras": {
+        "strings": [
+          {
+            "note": "F5",
+            "beat": 0.5,
+            "dur": 1
+          },
+          {
+            "note": "Ab4",
+            "beat": 1.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Ab4",
+              "F5"
+            ],
+            "beat": 2.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Gb4",
+              "Eb5"
+            ],
+            "beat": 3.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "Gb4",
+              "Eb5"
+            ],
+            "beat": 4.5,
+            "dur": 1
+          },
+          {
+            "notes": [
+              "F4",
+              "Db5"
+            ],
+            "beat": 5.5,
+            "dur": 3
+          }
+        ]
+      }
     },
     {
       "section": "Outro",
       "barNumber": 96,
-      "chord": "G♭",
-      "roman": "IV",
+      "key": "Db",
+      "chord": "Gb",
+      "roman": "Db:IV",
       "dynamic": "pp",
-      "pedal": "hold",
-      "lhLabel": "MIDI Piano Track (G♭)",
-      "cue": "rit. — Gentle D♭ Major fading coda",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Gb)",
+      "cue": "Outro · Bar 96",
       "lh": [
         {
           "notes": [
             "Gb2",
-            "Bb3"
+            "Gb3"
           ],
-          "beat": 0,
-          "dur": 7
+          "beat": 0.5,
+          "dur": 8
         },
         {
           "note": "Db3",
-          "beat": 1,
-          "dur": 4
+          "beat": 1.5,
+          "dur": 5
         },
         {
           "note": "Gb3",
-          "beat": 2,
+          "beat": 2.5,
           "dur": 1
         },
         {
           "notes": [
             "Gb3",
-            "Db4"
+            "Bb3"
           ],
-          "beat": 3,
+          "beat": 3.5,
           "dur": 5
         }
       ],
       "rh": [
         {
-          "note": "Gb4",
-          "beat": 0,
+          "notes": [
+            "Gb4",
+            "Bb4"
+          ],
+          "beat": 0.5,
           "dur": 2,
-          "motion": "↑"
+          "motion": "↓"
         },
         {
-          "note": "Db5",
-          "beat": 3,
-          "dur": 2,
+          "notes": [
+            "Db5",
+            "Ab5"
+          ],
+          "beat": 3.5,
+          "dur": 5,
           "motion": "↑"
         },
         {
           "note": "Gb5",
-          "beat": 5,
+          "beat": 5.5,
           "dur": 1,
-          "motion": "↑"
+          "motion": "↓"
         },
         {
           "note": "F5",
-          "beat": 6,
+          "beat": 6.5,
           "dur": 1,
           "motion": "↓"
         },
         {
           "note": "Eb5",
-          "beat": 7,
+          "beat": 7.5,
           "dur": 1,
           "motion": "↓"
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "notes": [
+              "Gb4",
+              "Bb4"
+            ],
+            "beat": 0.5,
+            "dur": 2
+          },
+          {
+            "notes": [
+              "Db5",
+              "Ab5"
+            ],
+            "beat": 3.5,
+            "dur": 2
+          },
+          {
+            "note": "Gb5",
+            "beat": 5.5,
+            "dur": 1
+          },
+          {
+            "note": "F5",
+            "beat": 6.5,
+            "dur": 1
+          },
+          {
+            "note": "Eb5",
+            "beat": 7.5,
+            "dur": 1
+          }
+        ]
+      },
+      "ritFactor": 0.8
+    },
+    {
+      "section": "Outro",
+      "barNumber": 97,
+      "key": "Db",
+      "chord": "Db",
+      "roman": "Db:I",
+      "dynamic": "pp",
+      "pedal": "clean-bar",
+      "lhLabel": "Full Piano (Db)",
+      "cue": "Outro · Bar 97",
+      "lh": [
+        {
+          "note": "Db2",
+          "beat": 0.5,
+          "dur": 8
+        },
+        {
+          "note": "Ab2",
+          "beat": 1,
+          "dur": 6
+        },
+        {
+          "note": "Db3",
+          "beat": 1.5,
+          "dur": 1
+        },
+        {
+          "note": "Eb3",
+          "beat": 2,
+          "dur": 1
+        },
+        {
+          "note": "F3",
+          "beat": 2.5,
+          "dur": 1
+        },
+        {
+          "note": "Ab3",
+          "beat": 3.5,
+          "dur": 1
+        }
+      ],
+      "rh": [
+        {
+          "note": "F5",
+          "beat": 0.5,
+          "dur": 3,
+          "motion": "↑"
+        },
+        {
+          "note": "Db4",
+          "beat": 4,
+          "dur": 1,
+          "motion": "↓"
+        }
+      ],
+      "extras": {
+        "strings": [
+          {
+            "note": "F5",
+            "beat": 0.5,
+            "dur": 3
+          }
+        ]
+      },
+      "ritFactor": 0.8
+    },
+    {
+      "section": "Outro",
+      "barNumber": 98,
+      "key": "Db",
+      "chord": "Ab",
+      "roman": "Db:V",
+      "dynamic": "pp",
+      "pedal": "hold",
+      "lhLabel": "Full Piano (Ab)",
+      "cue": "Outro · Bar 98",
+      "lh": [
+        {
+          "note": "Ab2",
+          "beat": 0,
+          "dur": 6
+        }
+      ],
+      "rh": [
+        {
+          "notes": [
+            "Db4",
+            "Eb4",
+            "F4"
+          ],
+          "beat": 0.5,
+          "dur": 7,
+          "motion": "↑"
+        },
+        {
+          "note": "Db5",
+          "beat": 1,
+          "dur": 6,
+          "motion": "↑"
         }
       ],
       "ritFactor": 0.56,
@@ -7471,7 +10075,7 @@
       "version": 1,
       "timestamp": "1 · Original MIDI",
       "userPrompt": "原曲完整复刻 127_王力宏_你不知道的事.mid（合并加花，零空白小节）",
-      "assistantSummary": "完整提取 96 小节原曲 MIDI（87 BPM，D♭ 大调），人声休止拍自动由 BRIDGE/PIANO 钢琴加花补齐，零空白小节。",
+      "assistantSummary": "SOTA MIDI 高保真还原全曲 98 小节（保留 1635/1552 音符 · 105.3% · 独立声部: strings）。",
       "tags": [
         "original-midi",
         "96 bars",
@@ -7483,1249 +10087,1756 @@
           {
             "section": "Intro",
             "barNumber": 1,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Iconic sparkling D♭ piano intro (你不知道的事)",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Intro · Bar 1",
             "lh": [
               {
                 "notes": [
                   "Db2",
                   "Ab2"
                 ],
-                "beat": 0,
-                "dur": 6
+                "beat": 0.5,
+                "dur": 7
+              },
+              {
+                "note": "Ab3",
+                "beat": 1.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 5.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 7.5,
+                "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "F4",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
+                "beat": 0.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Db4",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 3,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 3,
-                "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "F4",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 4,
                 "motion": "↑"
               },
               {
-                "note": "Ab3",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "Db4",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 7,
-                "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F4",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 4
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Intro",
             "barNumber": 2,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Iconic sparkling D♭ piano intro (你不知道的事)",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Intro · Bar 2",
             "lh": [
               {
                 "notes": [
                   "Gb2",
                   "Db3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 6
               }
             ],
             "rh": [
               {
                 "note": "Gb4",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Bb3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Db4",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Bb3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Gb4",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Bb3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Db4",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Bb3",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Gb4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 3,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 1 · Bar 3",
             "lh": [
               {
                 "notes": [
                   "Db3",
                   "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7
               }
             ],
             "rh": [
               {
-                "note": "F4",
-                "beat": 0,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Eb5",
-                "beat": 4,
-                "dur": 1,
+                "beat": 4.5,
+                "dur": 2,
                 "motion": "="
               },
               {
-                "note": "Ab3",
-                "beat": 5,
+                "note": "Db5",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Db5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
                 "note": "Eb5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↑"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 4,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 1 · Bar 4",
             "lh": [
               {
                 "notes": [
                   "Db3",
                   "Gb3"
                 ],
-                "beat": 0,
-                "dur": 6
+                "beat": 0.5,
+                "dur": 7
               }
             ],
             "rh": [
               {
-                "note": "Gb4",
-                "beat": 0,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb3",
-                "beat": 1,
+                "note": "Bb4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Bb4",
-                "beat": 2,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb4",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 5,
                 "motion": "="
-              },
-              {
-                "note": "Gb4",
-                "beat": 4,
-                "dur": 3,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb3",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Db4",
-                "beat": 6,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb3",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Gb4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 4.5,
+                  "dur": 4
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 5,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 1 · Bar 5",
             "lh": [
               {
                 "notes": [
                   "Db3",
                   "Ab3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
               }
             ],
             "rh": [
               {
-                "note": "F4",
-                "beat": 0,
-                "dur": 3,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
+                "note": "Ab4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Ab4",
-                "beat": 2,
+                "note": "Db5",
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Db5",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 2,
                 "motion": "="
               },
               {
-                "note": "Ab3",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "Eb5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "="
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 6,
-            "chord": "E♭m7",
-            "roman": "ii7",
+            "key": "Db",
+            "chord": "Ebm7",
+            "roman": "Db:ii7",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (E♭m7)",
-            "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+            "lhLabel": "Full Piano (Ebm7)",
+            "cue": "Verse 1 · Bar 6",
             "lh": [
               {
                 "notes": [
                   "Eb3",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
+              },
+              {
+                "note": "Ab3",
+                "beat": 1.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 3.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 5.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 7.5,
+                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Eb4",
-                "beat": 0,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 2,
+                "notes": [
+                  "C4",
+                  "Eb4"
+                ],
+                "beat": 0.5,
+                "dur": 8,
                 "motion": "↓"
               },
               {
                 "note": "C4",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 3,
-                "dur": 2,
                 "motion": "↓"
               },
               {
                 "note": "Eb4",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 3,
                 "motion": "↑"
               },
               {
-                "note": "Ab3",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "C4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 7,
-                "dur": 1,
+                "beat": 6.5,
+                "dur": 2,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb4",
+                  "beat": 0.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 2
+                },
+                {
+                  "note": "C4",
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 7,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 1 · Bar 7",
             "lh": [
               {
                 "notes": [
                   "Db3",
                   "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7
               }
             ],
             "rh": [
               {
-                "note": "F4",
-                "beat": 0,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Eb5",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 2,
                 "motion": "="
               },
               {
-                "note": "Ab3",
-                "beat": 5,
+                "note": "Db5",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Db5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
                 "note": "Eb5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↑"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 8,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 1 · Bar 8",
             "lh": [
               {
                 "notes": [
                   "Db3",
                   "Gb3"
                 ],
-                "beat": 0,
-                "dur": 6
+                "beat": 0.5,
+                "dur": 7
               }
             ],
             "rh": [
               {
-                "note": "Gb4",
-                "beat": 0,
-                "dur": 2,
+                "note": "Bb4",
+                "beat": 1.5,
+                "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Bb4",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb4",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 6,
                 "motion": "="
-              },
-              {
-                "note": "Bb3",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Gb4",
-                "beat": 4,
-                "dur": 3,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb3",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Db4",
-                "beat": 6,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb3",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Gb4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 4.5,
+                  "dur": 4
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 9,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 1 · Bar 9",
             "lh": [
               {
                 "notes": [
                   "Db3",
                   "Ab3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
               }
             ],
             "rh": [
               {
-                "note": "F4",
-                "beat": 0,
-                "dur": 3,
-                "motion": "↑"
-              },
-              {
                 "note": "Ab4",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 1,
-                "motion": "↑"
+                "motion": "↓"
               },
               {
                 "note": "Ab4",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "="
               },
               {
                 "note": "Db5",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 2,
                 "motion": "↑"
               },
               {
-                "note": "F4",
-                "beat": 4,
-                "dur": 3,
-                "motion": "↓"
-              },
-              {
                 "note": "Db5",
-                "beat": 5,
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Eb5",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Eb5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "="
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 10,
-            "chord": "E♭m7",
-            "roman": "ii7",
+            "key": "Db",
+            "chord": "Ebm7",
+            "roman": "Db:ii7",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (E♭m7)",
-            "cue": "蝴蝶眨幾次眼睛 才學會飛行",
+            "lhLabel": "Full Piano (Ebm7)",
+            "cue": "Verse 1 · Bar 10",
             "lh": [
               {
                 "notes": [
                   "Eb3",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
+              },
+              {
+                "note": "Ab3",
+                "beat": 1.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 3.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 5.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 7.5,
+                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Eb4",
-                "beat": 0,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 2,
+                "notes": [
+                  "C4",
+                  "Eb4"
+                ],
+                "beat": 0.5,
+                "dur": 8,
                 "motion": "↓"
               },
               {
                 "note": "C4",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 3,
-                "dur": 2,
                 "motion": "↓"
               },
               {
                 "note": "Eb4",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 3,
                 "motion": "↑"
               },
               {
-                "note": "Ab3",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "C4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 7,
-                "dur": 1,
+                "beat": 6.5,
+                "dur": 2,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb4",
+                  "beat": 0.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 2
+                },
+                {
+                  "note": "C4",
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 11,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "夜空灑滿了星星 但幾顆會落地",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Verse 1 · Bar 11",
             "lh": [
               {
                 "notes": [
                   "Gb2",
-                  "Bb3"
+                  "Gb3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 8
               }
             ],
             "rh": [
               {
                 "note": "Bb4",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 2,
                 "motion": "↑"
-              },
-              {
-                "note": "Db4",
-                "beat": 2,
-                "dur": 2,
-                "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 3,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Gb4",
-                "beat": 4,
+                "beat": 3.5,
                 "dur": 3,
-                "motion": "↓"
+                "motion": "="
               },
               {
-                "note": "Bb3",
-                "beat": 5,
+                "note": "Ab4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "="
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Gb4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 4.5,
+                  "dur": 4
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 12,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab",
+            "roman": "Db:V",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "夜空灑滿了星星 但幾顆會落地",
+            "lhLabel": "Full Piano (Ab)",
+            "cue": "Verse 1 · Bar 12",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
               }
             ],
             "rh": [
               {
-                "note": "Eb5",
-                "beat": 0,
-                "dur": 2,
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 7,
                 "motion": "↑"
               },
               {
-                "note": "C4",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 3,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "Ab4",
-                "beat": 4,
+                "beat": 3.5,
                 "dur": 2,
                 "motion": "↓"
               },
               {
                 "note": "Bb4",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Eb4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "C4",
-                "beat": 7,
-                "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb4",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 2.5,
+                  "dur": 2
+                },
+                {
+                  "note": "C4",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "C4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 13,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "夜空灑滿了星星 但幾顆會落地",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Verse 1 · Bar 13",
             "lh": [
               {
                 "notes": [
                   "Gb2",
-                  "Bb3"
+                  "Gb3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 8
               }
             ],
             "rh": [
               {
                 "note": "Bb4",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 1,
-                "motion": "↑"
+                "motion": "="
               },
               {
                 "note": "Db5",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 2,
                 "motion": "↑"
               },
               {
-                "note": "Db4",
-                "beat": 2,
+                "note": "Db5",
+                "beat": 3.5,
                 "dur": 3,
-                "motion": "↓"
+                "motion": "="
               },
               {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Gb4",
-                "beat": 4,
-                "dur": 4,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb3",
-                "beat": 5,
+                "note": "Ab4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "="
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Db4",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 4.5,
+                  "dur": 4
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 14,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab",
+            "roman": "Db:V",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "夜空灑滿了星星 但幾顆會落地",
+            "lhLabel": "Full Piano (Ab)",
+            "cue": "Verse 1 · Bar 14",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 3
               },
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 3,
-                "dur": 4
+                "beat": 3.5,
+                "dur": 5
               }
             ],
             "rh": [
               {
-                "note": "Eb5",
-                "beat": 0,
-                "dur": 2,
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 3,
                 "motion": "↑"
-              },
-              {
-                "note": "C4",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
               },
               {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 4,
-                "motion": "↓"
-              },
-              {
-                "note": "Eb4",
-                "beat": 4,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "C4",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Ab4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "C4",
-                "beat": 7,
-                "dur": 1,
+                "notes": [
+                  "C4",
+                  "Db5"
+                ],
+                "beat": 3.5,
+                "dur": 5,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb4",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "C4",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "C4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 15,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "夜空灑滿了星星 但幾顆會落地",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Verse 1 · Bar 15",
             "lh": [
               {
                 "notes": [
                   "Gb2",
-                  "Bb3"
+                  "Gb3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 8
               }
             ],
             "rh": [
               {
                 "note": "Bb4",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Db5",
-                "beat": 1,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Gb4",
-                "beat": 2,
-                "dur": 3,
-                "motion": "↓"
-              },
-              {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 3,
-                "motion": "↑"
-              },
-              {
-                "note": "Db4",
-                "beat": 4,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb3",
-                "beat": 5,
+                "beat": 0.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Gb4",
-                "beat": 6,
+                "note": "Db5",
+                "beat": 1.5,
                 "dur": 2,
                 "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 3.5,
+                "dur": 3,
+                "motion": "="
               },
               {
                 "note": "Ab4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
-                "motion": "↑"
+                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Db4",
+                  "beat": 0.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 4.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 16,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "夜空灑滿了星星 但幾顆會落地",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Verse 1 · Bar 16",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 8
               },
               {
                 "note": "Eb3",
-                "beat": 5,
-                "dur": 2
+                "beat": 5.5,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 6,
-                "dur": 1
+                "beat": 6.5,
+                "dur": 2
               }
             ],
             "rh": [
               {
-                "note": "Eb5",
-                "beat": 0,
-                "dur": 2,
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 6,
                 "motion": "↑"
-              },
-              {
-                "note": "C4",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
-                "motion": "↑"
+                "motion": "↓"
               },
               {
                 "note": "F5",
-                "beat": 3,
-                "dur": 2,
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "↑"
               },
               {
-                "note": "Eb4",
-                "beat": 4,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "C4",
-                "beat": 5,
+                "note": "Db5",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Db5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "="
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb4",
+                  "beat": 0.5,
+                  "dur": 2
+                },
+                {
+                  "note": "C4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Eb4",
+                    "Ab4"
+                  ],
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "C4",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 4.5,
+                  "dur": 2
+                },
+                {
+                  "note": "C4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 1",
             "barNumber": 17,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "夜空灑滿了星星 但幾顆會落地",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 1 · Bar 17",
             "lh": [
               {
                 "notes": [
                   "Db3",
-                  "Db4"
+                  "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7
               },
               {
                 "note": "Ab3",
-                "beat": 4,
-                "dur": 2
+                "beat": 1.5,
+                "dur": 1
               },
               {
-                "note": "Db4",
-                "beat": 5,
+                "note": "F3",
+                "beat": 2.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 4.5,
                 "dur": 2
               }
             ],
             "rh": [
               {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 1,
+                "note": "Db4",
+                "beat": 0.5,
+                "dur": 5,
                 "motion": "↓"
               },
               {
                 "note": "F4",
-                "beat": 2,
-                "dur": 1,
+                "beat": 3.5,
+                "dur": 2,
                 "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
               },
               {
                 "note": "Db4",
-                "beat": 4,
-                "dur": 1,
-                "motion": "↑"
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↓"
               },
               {
-                "note": "Eb4",
-                "beat": 5,
-                "dur": 1,
+                "notes": [
+                  "Db4",
+                  "Eb4"
+                ],
+                "beat": 5.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "F4",
-                "beat": 6,
-                "dur": 1,
+                "beat": 6.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Db4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F3",
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 4.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 1",
             "barNumber": 18,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Chorus 1 · Bar 18",
             "lh": [
               {
                 "notes": [
                   "Db3",
-                  "Db4"
+                  "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 2
               },
               {
                 "note": "Db3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 2
               },
               {
                 "note": "Ab3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1
               },
               {
                 "notes": [
                   "Db3",
-                  "Db4"
+                  "Ab3"
                 ],
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 3
               },
               {
@@ -8733,1175 +11844,1468 @@
                   "Ab3",
                   "B3"
                 ],
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 2
               }
             ],
             "rh": [
               {
-                "note": "Ab4",
-                "beat": 0,
-                "dur": 3,
-                "motion": "↑"
+                "note": "Db4",
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "="
               },
               {
                 "note": "Db5",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "F5",
-                "beat": 4,
+                "notes": [
+                  "F4",
+                  "F5"
+                ],
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Gb5",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Ab5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Ab4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Db4",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 1",
             "barNumber": 19,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb | Db",
+            "roman": "Db:IV | Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+            "lhLabel": "Full Piano (Gb | Db)",
+            "cue": "Chorus 1 · Bar 19",
             "lh": [
               {
-                "notes": [
-                  "Gb2",
-                  "Bb3"
-                ],
-                "beat": 0,
-                "dur": 7
+                "note": "Gb2",
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Db3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Gb3",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
+                "beat": 2.5,
                 "dur": 1
               },
               {
                 "note": "Db3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 6,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 7,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "Bb5",
-                "beat": 0,
-                "dur": 1,
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Ab5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab5",
-                "beat": 3,
-                "dur": 2,
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "="
               },
               {
-                "note": "Gb5",
-                "beat": 6,
-                "dur": 1,
+                "note": "Gb4",
+                "beat": 4.5,
+                "dur": 2,
                 "motion": "↓"
               },
               {
+                "note": "Gb5",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
                 "note": "F5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Gb4",
+                    "Bb4"
+                  ],
+                  "beat": 0.5,
+                  "dur": 4
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 1",
             "barNumber": 20,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Chorus 1 · Bar 20",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 6
+                "beat": 0.5,
+                "dur": 7
               },
               {
                 "note": "Eb3",
-                "beat": 1,
-                "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 2,
-                "dur": 1
+                "beat": 1.5,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 2
               },
               {
                 "note": "Eb3",
-                "beat": 4,
-                "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 5,
+                "beat": 4.5,
                 "dur": 2
               },
               {
                 "note": "Ab3",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
+                "note": "C4",
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
                 "note": "Eb5",
-                "beat": 1,
+                "beat": 1.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
+                "beat": 3.5,
+                "dur": 2,
+                "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "F5",
-                "beat": 5,
-                "dur": 1,
+                "notes": [
+                  "Eb4",
+                  "F5"
+                ],
+                "beat": 5.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Gb5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Ab4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Db5",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 1",
             "barNumber": 21,
-            "chord": "Fm",
-            "roman": "iii",
+            "key": "Db",
+            "chord": "Fm7",
+            "roman": "Db:iii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (Fm)",
-            "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+            "lhLabel": "Full Piano (Fm7)",
+            "cue": "Chorus 1 · Bar 21",
             "lh": [
               {
-                "notes": [
-                  "F3",
-                  "C4"
-                ],
-                "beat": 0,
-                "dur": 5
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
+                "note": "F3",
+                "beat": 0.5,
                 "dur": 6
               },
               {
-                "note": "C4",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 5,
-                "dur": 1
+                "note": "Ab3",
+                "beat": 1.5,
+                "dur": 6
               },
               {
                 "note": "F3",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 2
-              },
-              {
-                "note": "C4",
-                "beat": 7,
-                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Ab5",
-                "beat": 0,
-                "dur": 1,
+                "notes": [
+                  "F4",
+                  "Ab5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Gb5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "F5",
-                "beat": 3,
+                "notes": [
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 3.5,
                 "dur": 2,
                 "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 5,
-                "dur": 1,
+                "notes": [
+                  "C4",
+                  "F4",
+                  "Eb5"
+                ],
+                "beat": 5.5,
+                "dur": 3,
                 "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 7,
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "="
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F5",
+                  "beat": 0.5,
+                  "dur": 7
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 1",
             "barNumber": 22,
-            "chord": "B♭m",
-            "roman": "vi",
+            "key": "Db",
+            "chord": "Bbm7 | Fm7",
+            "roman": "Db:vi7 | Db:iii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (B♭m)",
-            "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+            "lhLabel": "Full Piano (Bbm7 | Fm7)",
+            "cue": "Chorus 1 · Bar 22",
             "lh": [
               {
                 "notes": [
                   "Bb2",
-                  "Db4"
+                  "Bb3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7
               },
               {
                 "note": "F3",
-                "beat": 1,
-                "dur": 2
+                "beat": 1.5,
+                "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 3
               },
               {
                 "note": "F3",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 6,
-                "dur": 1
+                "beat": 6.5,
+                "dur": 2
               }
             ],
             "rh": [
               {
+                "note": "Db4",
+                "beat": 0.5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
                 "note": "Db5",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "C6",
-                "beat": 2,
-                "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Ab4",
-                "beat": 3,
-                "dur": 1,
+                "notes": [
+                  "Ab4",
+                  "Bb4"
+                ],
+                "beat": 3.5,
+                "dur": 4,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Eb5",
-                "beat": 5,
-                "dur": 1,
+                "notes": [
+                  "F4",
+                  "Eb5"
+                ],
+                "beat": 5.5,
+                "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "F5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Db6",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C6",
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab5",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 1",
             "barNumber": 23,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb | Db",
+            "roman": "Db:IV | Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+            "lhLabel": "Full Piano (Gb | Db)",
+            "cue": "Chorus 1 · Bar 23",
             "lh": [
               {
-                "notes": [
-                  "Gb2",
-                  "Db4"
-                ],
-                "beat": 0,
-                "dur": 7
+                "note": "Gb2",
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Db3",
-                "beat": 1,
-                "dur": 2
-              },
-              {
-                "note": "Bb3",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "Db3",
-                "beat": 4,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 5,
+                "beat": 2.5,
                 "dur": 1
               },
               {
-                "note": "Db4",
-                "beat": 6,
+                "note": "Db3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Bb3",
+                "beat": 5.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "Gb5",
-                "beat": 0,
-                "dur": 1,
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 3,
-                "dur": 2,
+                "notes": [
+                  "Db4",
+                  "Gb4",
+                  "Eb5"
+                ],
+                "beat": 3.5,
+                "dur": 4,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 2,
                 "motion": "↓"
+              },
+              {
+                "note": "Db4",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Eb5",
+                    "Gb5"
+                  ],
+                  "beat": 0.5,
+                  "dur": 7
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 1",
             "barNumber": 24,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Chorus 1 · Bar 24",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Eb3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
-                "note": "Eb4",
-                "beat": 2,
-                "dur": 4
-              },
-              {
                 "note": "Eb3",
-                "beat": 5,
-                "dur": 2
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "Eb4"
-                ],
-                "beat": 6,
-                "dur": 2
+                "beat": 5.5,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 7,
+                "beat": 6.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 7.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Db5",
-                "beat": 0,
+                "notes": [
+                  "C4",
+                  "Db5"
+                ],
+                "beat": 0.5,
                 "dur": 2,
-                "motion": "="
+                "motion": "↑"
               },
               {
-                "note": "C5",
-                "beat": 2,
-                "dur": 1,
+                "notes": [
+                  "Eb4",
+                  "C5"
+                ],
+                "beat": 2.5,
+                "dur": 4,
                 "motion": "↓"
               },
               {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 2,
+                "notes": [
+                  "Ab4",
+                  "Db5"
+                ],
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 5,
-                "dur": 2,
+                "beat": 5.5,
+                "dur": 3,
                 "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb4",
+                  "Ab4"
+                ],
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "↓"
               }
             ]
           },
           {
             "section": "Chorus 1",
             "barNumber": 25,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "你不知道我為什麼離開你 我堅持不能說放任你哭泣",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Chorus 1 · Bar 25",
             "lh": [
               {
                 "notes": [
                   "Db3",
-                  "Db4"
+                  "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 8
               },
               {
                 "note": "F3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 7
               },
               {
                 "note": "Ab3",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "Eb4"
-                ],
-                "beat": 3,
-                "dur": 3
-              },
-              {
-                "note": "Ab3",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 6,
+                "beat": 2.5,
                 "dur": 1
               },
               {
                 "note": "Ab3",
-                "beat": 7,
+                "beat": 3.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 5.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 7.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "Gb5",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "F5",
-                "beat": 3,
-                "dur": 1,
+                "notes": [
+                  "Eb4",
+                  "F5"
+                ],
+                "beat": 3.5,
+                "dur": 4,
                 "motion": "="
               },
               {
-                "note": "Ab5",
-                "beat": 4,
-                "dur": 3,
-                "motion": "↑"
+                "note": "Eb5",
+                "beat": 5.5,
+                "dur": 2,
+                "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 5,
+                "note": "Db4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "F5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↑"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "C6",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab5",
+                  "beat": 4.5,
+                  "dur": 3
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 1",
             "barNumber": 26,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "你的淚滴像傾盆大雨碎了滿地",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Chorus 1 · Bar 26",
             "lh": [
               {
                 "notes": [
                   "Db3",
+                  "Ab3",
                   "B3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 4
               },
               {
                 "note": "F3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 3,
-                "dur": 1
               },
               {
                 "notes": [
                   "Db3",
                   "B3"
                 ],
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 4
               },
               {
                 "note": "Ab3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 2
               },
               {
                 "note": "B3",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "F5",
-                "beat": 0,
-                "dur": 3,
-                "motion": "="
-              },
-              {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 1,
+                "note": "F4",
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↓"
               },
               {
-                "note": "F5",
-                "beat": 4,
+                "notes": [
+                  "Eb4",
+                  "Db5"
+                ],
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
+                "notes": [
+                  "F4",
+                  "F5"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
                 "note": "Gb5",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Ab5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Db5",
-                "beat": 7,
+                "notes": [
+                  "F4",
+                  "Db5"
+                ],
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F5",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab5",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 1",
             "barNumber": 27,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb | Db",
+            "roman": "Db:IV | Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "你的淚滴像傾盆大雨碎了滿地",
+            "lhLabel": "Full Piano (Gb | Db)",
+            "cue": "Chorus 1 · Bar 27",
             "lh": [
               {
-                "notes": [
-                  "Gb2",
-                  "Bb3"
-                ],
-                "beat": 0,
-                "dur": 7
+                "note": "Gb2",
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Db3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Gb3",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
+                "beat": 2.5,
                 "dur": 1
               },
               {
                 "note": "Db3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 6,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 7,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "Bb5",
-                "beat": 0,
-                "dur": 1,
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Ab5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab5",
-                "beat": 3,
-                "dur": 2,
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "="
               },
               {
-                "note": "Gb5",
-                "beat": 6,
-                "dur": 1,
+                "note": "Gb4",
+                "beat": 4.5,
+                "dur": 2,
                 "motion": "↓"
               },
               {
+                "note": "Gb5",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
                 "note": "F5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Bb4",
+                  "beat": 0.5,
+                  "dur": 6
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 1",
             "barNumber": 28,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "你的淚滴像傾盆大雨碎了滿地",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Chorus 1 · Bar 28",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 6
+                "beat": 0.5,
+                "dur": 7
               },
               {
                 "note": "Eb3",
-                "beat": 1,
-                "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 2,
-                "dur": 1
+                "beat": 1.5,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 2
               },
               {
                 "note": "Eb3",
-                "beat": 4,
-                "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 5,
+                "beat": 4.5,
                 "dur": 2
               },
               {
                 "note": "Ab3",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Eb5",
-                "beat": 0,
-                "dur": 3,
-                "motion": "↓"
-              },
-              {
-                "note": "Eb5",
-                "beat": 1,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Ab4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Eb5",
-                "beat": 4,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "F5",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Gb5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab4",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Chorus 1",
-            "barNumber": 29,
-            "chord": "Fm",
-            "roman": "iii",
-            "dynamic": "f",
-            "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (Fm)",
-            "cue": "你的淚滴像傾盆大雨碎了滿地",
-            "lh": [
-              {
-                "notes": [
-                  "F3",
-                  "C4"
-                ],
-                "beat": 0,
-                "dur": 5
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 6
-              },
-              {
                 "note": "C4",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "note": "F3",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "C4",
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Ab5",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Gb5",
-                "beat": 2,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "F5",
-                "beat": 3,
+                "beat": 0.5,
                 "dur": 2,
                 "motion": "↓"
               },
               {
                 "note": "Eb5",
-                "beat": 5,
+                "beat": 1.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "C5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↓"
+                "note": "Ab4",
+                "beat": 3.5,
+                "dur": 2,
+                "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 7,
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "F5"
+                ],
+                "beat": 5.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Gb5",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb5",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Db6",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C6",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
+          },
+          {
+            "section": "Chorus 1",
+            "barNumber": 29,
+            "key": "Db",
+            "chord": "Fm7",
+            "roman": "Db:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Fm7)",
+            "cue": "Chorus 1 · Bar 29",
+            "lh": [
+              {
+                "note": "F3",
+                "beat": 0.5,
+                "dur": 6
+              },
+              {
+                "note": "Ab3",
+                "beat": 1.5,
+                "dur": 6
+              },
+              {
+                "note": "F3",
+                "beat": 6.5,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "F4",
+                  "Ab5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Gb5",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 3.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4",
+                  "Eb5"
+                ],
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Ab5",
+                  "beat": 0.5,
+                  "dur": 5
+                },
+                {
+                  "note": "C5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "C5",
+                    "Ab5"
+                  ],
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 1",
             "barNumber": 30,
-            "chord": "B♭m",
-            "roman": "vi",
+            "key": "Db",
+            "chord": "Bbm7 | Fm7",
+            "roman": "Db:vi7 | Db:iii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (B♭m)",
-            "cue": "你的淚滴像傾盆大雨碎了滿地",
+            "lhLabel": "Full Piano (Bbm7 | Fm7)",
+            "cue": "Chorus 1 · Bar 30",
             "lh": [
               {
                 "notes": [
                   "Bb2",
-                  "Db4"
+                  "Bb3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7
               },
               {
                 "note": "F3",
-                "beat": 1,
-                "dur": 2
+                "beat": 1.5,
+                "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 3
               },
               {
                 "note": "F3",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 6,
-                "dur": 1
+                "beat": 6.5,
+                "dur": 2
               }
             ],
             "rh": [
               {
-                "note": "Db5",
-                "beat": 0,
-                "dur": 7,
+                "note": "Db4",
+                "beat": 0.5,
+                "dur": 3,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 1,
-                "dur": 6,
-                "motion": "="
+                "beat": 1.5,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "Bb4",
+                "beat": 3.5,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Db5",
+                    "F5"
+                  ],
+                  "beat": 0.5,
+                  "dur": 8
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 1",
             "barNumber": 31,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb | Db",
+            "roman": "Db:IV | Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "你的淚滴像傾盆大雨碎了滿地",
+            "lhLabel": "Full Piano (Gb | Db)",
+            "cue": "Chorus 1 · Bar 31",
             "lh": [
               {
-                "notes": [
-                  "Gb2",
-                  "Db4"
-                ],
-                "beat": 0,
-                "dur": 7
+                "note": "Gb2",
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Db3",
-                "beat": 1,
-                "dur": 2
-              },
-              {
-                "note": "Bb3",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "Db3",
-                "beat": 4,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 5,
+                "beat": 2.5,
                 "dur": 1
               },
               {
-                "note": "Db4",
-                "beat": 6,
+                "note": "Db3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Bb3",
+                "beat": 5.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Bb4",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Db5",
-                "beat": 2,
-                "dur": 1,
+                "notes": [
+                  "Db4",
+                  "Bb4"
+                ],
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 3,
-                "dur": 3,
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Gb4",
+                  "Db5"
+                ],
+                "beat": 3.5,
+                "dur": 4,
                 "motion": "="
               },
               {
-                "note": "Ab4",
-                "beat": 7,
+                "note": "Db4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
+              },
+              {
+                "note": "Ab4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↑"
               }
             ]
           },
           {
             "section": "Chorus 1",
             "barNumber": 32,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "你的淚滴像傾盆大雨碎了滿地",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Chorus 1 · Bar 32",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Eb3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
-                "note": "Eb4",
-                "beat": 2,
-                "dur": 4
-              },
-              {
                 "note": "Eb3",
-                "beat": 5,
-                "dur": 2
+                "beat": 5.5,
+                "dur": 3
               },
               {
-                "notes": [
-                  "Ab3",
-                  "Eb4"
-                ],
-                "beat": 6,
-                "dur": 2
+                "note": "Ab3",
+                "beat": 6.5,
+                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Eb5",
-                "beat": 0,
-                "dur": 1,
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
-                "note": "Db5",
-                "beat": 2,
-                "dur": 1,
+                "notes": [
+                  "Eb4",
+                  "Db5"
+                ],
+                "beat": 2.5,
+                "dur": 4,
                 "motion": "↓"
               },
               {
-                "note": "F5",
-                "beat": 3,
-                "dur": 1,
+                "notes": [
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 5,
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb4",
+                  "Ab4"
+                ],
+                "beat": 6.5,
                 "dur": 2,
                 "motion": "↓"
               }
@@ -9910,1389 +13314,1944 @@
           {
             "section": "Chorus 1",
             "barNumber": 33,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "你的淚滴像傾盆大雨碎了滿地",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Chorus 1 · Bar 33",
             "lh": [
               {
                 "notes": [
                   "Db2",
                   "Ab2"
                 ],
-                "beat": 0,
-                "dur": 6
+                "beat": 0.5,
+                "dur": 7
               }
             ],
             "rh": [
               {
                 "note": "Db5",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7,
-                "motion": "="
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Db4",
-                "beat": 2,
-                "dur": 3,
                 "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "F4",
-                "beat": 4,
-                "dur": 4,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Db4",
-                "beat": 6,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F4",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 4
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Interlude",
             "barNumber": 34,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Sparkling piano interlude",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Interlude · Bar 34",
             "lh": [
               {
                 "notes": [
                   "Gb2",
                   "Db3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 6
               }
             ],
             "rh": [
               {
                 "note": "Gb4",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 3,
-                "motion": "↑"
+                "motion": "↓"
               },
               {
                 "note": "Bb3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Db4",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Bb3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Gb4",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Bb3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Db4",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Bb3",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Gb4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Interlude",
             "barNumber": 35,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Sparkling piano interlude",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Interlude · Bar 35",
             "lh": [
               {
                 "notes": [
                   "Db2",
                   "Ab2"
                 ],
-                "beat": 0,
-                "dur": 6
+                "beat": 0.5,
+                "dur": 7
+              },
+              {
+                "note": "Ab3",
+                "beat": 1.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 5.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 7.5,
+                "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "F4",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 1,
                 "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
               },
               {
                 "note": "Db4",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 3,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 3,
-                "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "F4",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 4,
                 "motion": "↑"
               },
               {
-                "note": "Ab3",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "Db4",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 7,
-                "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F4",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 4
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Interlude",
             "barNumber": 36,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Sparkling piano interlude",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Interlude · Bar 36",
             "lh": [
               {
                 "notes": [
                   "Gb2",
                   "Db3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 6
               }
             ],
             "rh": [
               {
                 "note": "Gb4",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Bb3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Db4",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Bb3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Gb4",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Bb3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Db4",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Bb3",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Gb4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Interlude",
             "barNumber": 37,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Sparkling piano interlude",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Interlude · Bar 37",
             "lh": [
               {
                 "notes": [
                   "Db3",
                   "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7
               }
             ],
             "rh": [
               {
-                "note": "F4",
-                "beat": 0,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Eb5",
-                "beat": 4,
-                "dur": 1,
+                "beat": 4.5,
+                "dur": 2,
                 "motion": "="
               },
               {
-                "note": "Ab3",
-                "beat": 5,
+                "note": "Db5",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Db5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
                 "note": "Eb5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↑"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 38,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 2 · Bar 38",
             "lh": [
               {
                 "notes": [
                   "Db3",
                   "Gb3"
                 ],
-                "beat": 0,
-                "dur": 6
+                "beat": 0.5,
+                "dur": 7
               }
             ],
             "rh": [
               {
-                "note": "Gb4",
-                "beat": 0,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb3",
-                "beat": 1,
+                "note": "Bb4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Bb4",
-                "beat": 2,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb4",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 5,
                 "motion": "="
-              },
-              {
-                "note": "Gb4",
-                "beat": 4,
-                "dur": 3,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb3",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Db4",
-                "beat": 6,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb3",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Gb4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 4.5,
+                  "dur": 4
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 39,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 2 · Bar 39",
             "lh": [
               {
                 "notes": [
                   "Db3",
                   "Ab3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
               }
             ],
             "rh": [
               {
-                "note": "F4",
-                "beat": 0,
-                "dur": 3,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
+                "note": "Ab4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Ab4",
-                "beat": 2,
+                "note": "Db5",
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Db5",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 2,
                 "motion": "="
               },
               {
-                "note": "Ab3",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "Eb5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "="
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 40,
-            "chord": "E♭m7",
-            "roman": "ii7",
+            "key": "Db",
+            "chord": "Ebm7",
+            "roman": "Db:ii7",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (E♭m7)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Ebm7)",
+            "cue": "Verse 2 · Bar 40",
             "lh": [
               {
                 "notes": [
                   "Eb3",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
+              },
+              {
+                "note": "Ab3",
+                "beat": 1.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 3.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 5.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 7.5,
+                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Eb4",
-                "beat": 0,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 2,
+                "notes": [
+                  "C4",
+                  "Eb4"
+                ],
+                "beat": 0.5,
+                "dur": 8,
                 "motion": "↓"
               },
               {
                 "note": "C4",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 3,
-                "dur": 2,
                 "motion": "↓"
               },
               {
                 "note": "Eb4",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 3,
                 "motion": "↑"
               },
               {
-                "note": "Ab3",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "C4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 7,
-                "dur": 1,
+                "beat": 6.5,
+                "dur": 2,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb4",
+                  "beat": 0.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 2
+                },
+                {
+                  "note": "C4",
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 41,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 2 · Bar 41",
             "lh": [
               {
                 "notes": [
                   "Db3",
                   "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7
               }
             ],
             "rh": [
               {
-                "note": "F4",
-                "beat": 0,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Eb5",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 2,
                 "motion": "="
               },
               {
-                "note": "Ab3",
-                "beat": 5,
+                "note": "Db5",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Db5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
                 "note": "Eb5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↑"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 42,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 2 · Bar 42",
             "lh": [
               {
                 "notes": [
                   "Db3",
                   "Gb3"
                 ],
-                "beat": 0,
-                "dur": 6
+                "beat": 0.5,
+                "dur": 7
               }
             ],
             "rh": [
               {
-                "note": "Gb4",
-                "beat": 0,
-                "dur": 2,
+                "note": "Bb4",
+                "beat": 1.5,
+                "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Bb4",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb4",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 6,
                 "motion": "="
-              },
-              {
-                "note": "Bb3",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Gb4",
-                "beat": 4,
-                "dur": 3,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb3",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Db4",
-                "beat": 6,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Bb3",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Gb4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 4.5,
+                  "dur": 4
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 43,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 2 · Bar 43",
             "lh": [
               {
                 "notes": [
                   "Db3",
                   "Ab3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
               }
             ],
             "rh": [
               {
-                "note": "F4",
-                "beat": 0,
-                "dur": 3,
-                "motion": "↑"
-              },
-              {
                 "note": "Ab4",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 1,
-                "motion": "↑"
+                "motion": "↓"
               },
               {
                 "note": "Ab4",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "="
               },
               {
                 "note": "Db5",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 2,
                 "motion": "↑"
               },
               {
-                "note": "F4",
-                "beat": 4,
-                "dur": 3,
-                "motion": "↓"
-              },
-              {
                 "note": "Db5",
-                "beat": 5,
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "note": "Eb5",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Eb5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "="
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 44,
-            "chord": "E♭m7",
-            "roman": "ii7",
+            "key": "Db",
+            "chord": "Ebm7",
+            "roman": "Db:ii7",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (E♭m7)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Ebm7)",
+            "cue": "Verse 2 · Bar 44",
             "lh": [
               {
                 "notes": [
                   "Eb3",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
+              },
+              {
+                "note": "Ab3",
+                "beat": 1.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 3.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 5.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 7.5,
+                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Eb4",
-                "beat": 0,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 2,
+                "notes": [
+                  "C4",
+                  "Eb4"
+                ],
+                "beat": 0.5,
+                "dur": 8,
                 "motion": "↓"
               },
               {
                 "note": "C4",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 3,
-                "dur": 2,
                 "motion": "↓"
               },
               {
                 "note": "Eb4",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 3,
                 "motion": "↑"
               },
               {
-                "note": "Ab3",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "C4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 7,
-                "dur": 1,
+                "beat": 6.5,
+                "dur": 2,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb4",
+                  "beat": 0.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 2
+                },
+                {
+                  "note": "C4",
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 45,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Verse 2 · Bar 45",
             "lh": [
               {
                 "notes": [
                   "Gb2",
-                  "Bb3"
+                  "Gb3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 8
               }
             ],
             "rh": [
               {
                 "note": "Bb4",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 2,
                 "motion": "↑"
-              },
-              {
-                "note": "Db4",
-                "beat": 2,
-                "dur": 2,
-                "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 3,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Gb4",
-                "beat": 4,
+                "beat": 3.5,
                 "dur": 3,
-                "motion": "↓"
+                "motion": "="
               },
               {
-                "note": "Bb3",
-                "beat": 5,
+                "note": "Ab4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "="
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Gb4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 4.5,
+                  "dur": 4
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 46,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab",
+            "roman": "Db:V",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Ab)",
+            "cue": "Verse 2 · Bar 46",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
               }
             ],
             "rh": [
               {
-                "note": "Eb5",
-                "beat": 0,
-                "dur": 2,
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 7,
                 "motion": "↑"
               },
               {
-                "note": "C4",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 3,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "Ab4",
-                "beat": 4,
+                "beat": 3.5,
                 "dur": 2,
                 "motion": "↓"
               },
               {
                 "note": "Bb4",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Eb4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "C4",
-                "beat": 7,
-                "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb4",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 2.5,
+                  "dur": 2
+                },
+                {
+                  "note": "C4",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "C4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 47,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Verse 2 · Bar 47",
             "lh": [
               {
                 "notes": [
                   "Gb2",
-                  "Bb3"
+                  "Gb3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 8
               }
             ],
             "rh": [
               {
                 "note": "Bb4",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 1,
-                "motion": "↑"
+                "motion": "="
               },
               {
                 "note": "Db5",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 2,
                 "motion": "↑"
               },
               {
-                "note": "Db4",
-                "beat": 2,
+                "note": "Db5",
+                "beat": 3.5,
                 "dur": 3,
-                "motion": "↓"
+                "motion": "="
               },
               {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Gb4",
-                "beat": 4,
-                "dur": 4,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb3",
-                "beat": 5,
+                "note": "Ab4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "="
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Db4",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 4.5,
+                  "dur": 4
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 48,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab",
+            "roman": "Db:V",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Ab)",
+            "cue": "Verse 2 · Bar 48",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 3
               },
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 3,
-                "dur": 4
+                "beat": 3.5,
+                "dur": 5
               }
             ],
             "rh": [
               {
-                "note": "Eb5",
-                "beat": 0,
-                "dur": 2,
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 3,
                 "motion": "↑"
-              },
-              {
-                "note": "C4",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
               },
               {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 4,
-                "motion": "↓"
-              },
-              {
-                "note": "Eb4",
-                "beat": 4,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "C4",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Ab4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "C4",
-                "beat": 7,
-                "dur": 1,
+                "notes": [
+                  "C4",
+                  "Db5"
+                ],
+                "beat": 3.5,
+                "dur": 5,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb4",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "C4",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 4.5,
+                  "dur": 3
+                },
+                {
+                  "note": "C4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 49,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Verse 2 · Bar 49",
             "lh": [
               {
                 "notes": [
                   "Gb2",
-                  "Bb3"
+                  "Gb3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 8
               }
             ],
             "rh": [
               {
                 "note": "Bb4",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Db5",
-                "beat": 1,
-                "dur": 2,
-                "motion": "↑"
-              },
-              {
-                "note": "Gb4",
-                "beat": 2,
-                "dur": 3,
-                "motion": "↓"
-              },
-              {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 3,
-                "motion": "↑"
-              },
-              {
-                "note": "Db4",
-                "beat": 4,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb3",
-                "beat": 5,
+                "beat": 0.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Gb4",
-                "beat": 6,
+                "note": "Db5",
+                "beat": 1.5,
                 "dur": 2,
                 "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 3.5,
+                "dur": 3,
+                "motion": "="
               },
               {
                 "note": "Ab4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
-                "motion": "↑"
+                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Db4",
+                  "beat": 0.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 4.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 50,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Verse 2 · Bar 50",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 8
               },
               {
                 "note": "Eb3",
-                "beat": 5,
-                "dur": 2
+                "beat": 5.5,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 6,
-                "dur": 1
+                "beat": 6.5,
+                "dur": 2
               }
             ],
             "rh": [
               {
-                "note": "Eb5",
-                "beat": 0,
-                "dur": 2,
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 6,
                 "motion": "↑"
-              },
-              {
-                "note": "C4",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
-                "motion": "↑"
+                "motion": "↓"
               },
               {
                 "note": "F5",
-                "beat": 3,
-                "dur": 2,
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "↑"
               },
               {
-                "note": "Eb4",
-                "beat": 4,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "C4",
-                "beat": 5,
+                "note": "Db5",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Db5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "="
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb4",
+                  "beat": 0.5,
+                  "dur": 2
+                },
+                {
+                  "note": "C4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Eb4",
+                    "Ab4"
+                  ],
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "C4",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 4.5,
+                  "dur": 2
+                },
+                {
+                  "note": "C4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 51,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 2 · Bar 51",
             "lh": [
               {
                 "notes": [
                   "Db3",
-                  "Db4"
+                  "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7
               },
               {
                 "note": "Ab3",
-                "beat": 4,
-                "dur": 2
+                "beat": 1.5,
+                "dur": 1
               },
               {
-                "note": "Db4",
-                "beat": 5,
+                "note": "F3",
+                "beat": 2.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 4.5,
                 "dur": 2
               }
             ],
             "rh": [
               {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 1,
+                "note": "Db4",
+                "beat": 0.5,
+                "dur": 5,
                 "motion": "↓"
               },
               {
                 "note": "F4",
-                "beat": 2,
-                "dur": 1,
+                "beat": 3.5,
+                "dur": 2,
                 "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
               },
               {
                 "note": "Db4",
-                "beat": 4,
-                "dur": 1,
-                "motion": "↑"
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↓"
               },
               {
-                "note": "Eb4",
-                "beat": 5,
-                "dur": 1,
+                "notes": [
+                  "Db4",
+                  "Eb4"
+                ],
+                "beat": 5.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "F4",
-                "beat": 6,
-                "dur": 1,
+                "beat": 6.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Db4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F3",
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 4.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 52,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Verse 2 · Bar 52",
             "lh": [
               {
                 "notes": [
                   "Db3",
-                  "Db4"
+                  "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 2
               },
               {
                 "note": "Db3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 2
               },
               {
                 "note": "Ab3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1
               },
               {
                 "notes": [
                   "Db3",
-                  "Db4"
+                  "Ab3"
                 ],
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 3
               },
               {
@@ -11300,1099 +15259,1370 @@
                   "Ab3",
                   "B3"
                 ],
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 2
               }
             ],
             "rh": [
               {
-                "note": "Ab4",
-                "beat": 0,
-                "dur": 3,
-                "motion": "↑"
+                "note": "Db4",
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "="
               },
               {
                 "note": "Db5",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "F5",
-                "beat": 4,
+                "notes": [
+                  "F4",
+                  "F5"
+                ],
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Gb5",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Ab5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Ab4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Db4",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Verse 2",
             "barNumber": 53,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb | Db",
+            "roman": "Db:IV | Db:I",
             "dynamic": "mp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Verse 2 — 我飛行 但你墜落之際 很靠近 還聽見呼吸",
+            "lhLabel": "Full Piano (Gb | Db)",
+            "cue": "Verse 2 · Bar 53",
             "lh": [
               {
-                "notes": [
-                  "Gb2",
-                  "Bb3"
-                ],
-                "beat": 0,
-                "dur": 7
+                "note": "Gb2",
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Db3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Gb3",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
+                "beat": 2.5,
                 "dur": 1
               },
               {
                 "note": "Db3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 6,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 7,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "Bb5",
-                "beat": 0,
-                "dur": 1,
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Ab5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab5",
-                "beat": 3,
-                "dur": 2,
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "="
               },
               {
-                "note": "Gb5",
-                "beat": 6,
-                "dur": 1,
+                "note": "Gb4",
+                "beat": 4.5,
+                "dur": 2,
                 "motion": "↓"
               },
               {
+                "note": "Gb5",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
                 "note": "F5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Gb4",
+                    "Bb4"
+                  ],
+                  "beat": 0.5,
+                  "dur": 4
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 2",
             "barNumber": 54,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Chorus 2 · Bar 54",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 6
+                "beat": 0.5,
+                "dur": 7
               },
               {
                 "note": "Eb3",
-                "beat": 1,
-                "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 2,
-                "dur": 1
+                "beat": 1.5,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 2
               },
               {
                 "note": "Eb3",
-                "beat": 4,
-                "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 5,
+                "beat": 4.5,
                 "dur": 2
               },
               {
                 "note": "Ab3",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
+                "note": "C4",
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
                 "note": "Eb5",
-                "beat": 1,
+                "beat": 1.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
+                "beat": 3.5,
+                "dur": 2,
+                "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "F5",
-                "beat": 5,
-                "dur": 1,
+                "notes": [
+                  "Eb4",
+                  "F5"
+                ],
+                "beat": 5.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Gb5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Ab4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Db5",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 2",
             "barNumber": 55,
-            "chord": "Fm",
-            "roman": "iii",
+            "key": "Db",
+            "chord": "Fm7",
+            "roman": "Db:iii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (Fm)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Fm7)",
+            "cue": "Chorus 2 · Bar 55",
             "lh": [
               {
-                "notes": [
-                  "F3",
-                  "C4"
-                ],
-                "beat": 0,
-                "dur": 5
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
+                "note": "F3",
+                "beat": 0.5,
                 "dur": 6
               },
               {
-                "note": "C4",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 5,
-                "dur": 1
+                "note": "Ab3",
+                "beat": 1.5,
+                "dur": 6
               },
               {
                 "note": "F3",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 2
-              },
-              {
-                "note": "C4",
-                "beat": 7,
-                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Ab5",
-                "beat": 0,
-                "dur": 1,
+                "notes": [
+                  "F4",
+                  "Ab5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Gb5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "F5",
-                "beat": 3,
+                "notes": [
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 3.5,
                 "dur": 2,
                 "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 5,
-                "dur": 1,
+                "notes": [
+                  "C4",
+                  "F4",
+                  "Eb5"
+                ],
+                "beat": 5.5,
+                "dur": 3,
                 "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 7,
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "="
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F5",
+                  "beat": 0.5,
+                  "dur": 7
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 2",
             "barNumber": 56,
-            "chord": "B♭m",
-            "roman": "vi",
+            "key": "Db",
+            "chord": "Bbm7 | Fm7",
+            "roman": "Db:vi7 | Db:iii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (B♭m)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Bbm7 | Fm7)",
+            "cue": "Chorus 2 · Bar 56",
             "lh": [
               {
                 "notes": [
                   "Bb2",
-                  "Db4"
+                  "Bb3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7
               },
               {
                 "note": "F3",
-                "beat": 1,
-                "dur": 2
+                "beat": 1.5,
+                "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 3
               },
               {
                 "note": "F3",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 6,
-                "dur": 1
+                "beat": 6.5,
+                "dur": 2
               }
             ],
             "rh": [
               {
+                "note": "Db4",
+                "beat": 0.5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
                 "note": "Db5",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "C6",
-                "beat": 2,
-                "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Ab4",
-                "beat": 3,
-                "dur": 1,
+                "notes": [
+                  "Ab4",
+                  "Bb4"
+                ],
+                "beat": 3.5,
+                "dur": 4,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Eb5",
-                "beat": 5,
-                "dur": 1,
+                "notes": [
+                  "F4",
+                  "Eb5"
+                ],
+                "beat": 5.5,
+                "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "F5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Db6",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C6",
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab5",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 2",
             "barNumber": 57,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb | Db",
+            "roman": "Db:IV | Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Gb | Db)",
+            "cue": "Chorus 2 · Bar 57",
             "lh": [
               {
-                "notes": [
-                  "Gb2",
-                  "Db4"
-                ],
-                "beat": 0,
-                "dur": 7
+                "note": "Gb2",
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Db3",
-                "beat": 1,
-                "dur": 2
-              },
-              {
-                "note": "Bb3",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "Db3",
-                "beat": 4,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 5,
+                "beat": 2.5,
                 "dur": 1
               },
               {
-                "note": "Db4",
-                "beat": 6,
+                "note": "Db3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Bb3",
+                "beat": 5.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "Gb5",
-                "beat": 0,
-                "dur": 1,
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 3,
-                "dur": 2,
+                "notes": [
+                  "Db4",
+                  "Gb4",
+                  "Eb5"
+                ],
+                "beat": 3.5,
+                "dur": 4,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 2,
                 "motion": "↓"
+              },
+              {
+                "note": "Db4",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Eb5",
+                    "Gb5"
+                  ],
+                  "beat": 0.5,
+                  "dur": 7
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 2",
             "barNumber": 58,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Chorus 2 · Bar 58",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Eb3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
-                "note": "Eb4",
-                "beat": 2,
-                "dur": 4
-              },
-              {
                 "note": "Eb3",
-                "beat": 5,
-                "dur": 2
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "Eb4"
-                ],
-                "beat": 6,
-                "dur": 2
+                "beat": 5.5,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 7,
+                "beat": 6.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 7.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Db5",
-                "beat": 0,
+                "notes": [
+                  "C4",
+                  "Db5"
+                ],
+                "beat": 0.5,
                 "dur": 2,
-                "motion": "="
+                "motion": "↑"
               },
               {
-                "note": "C5",
-                "beat": 2,
-                "dur": 1,
+                "notes": [
+                  "Eb4",
+                  "C5"
+                ],
+                "beat": 2.5,
+                "dur": 4,
                 "motion": "↓"
               },
               {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 2,
+                "notes": [
+                  "Ab4",
+                  "Db5"
+                ],
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 5,
-                "dur": 2,
+                "beat": 5.5,
+                "dur": 3,
                 "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb4",
+                  "Ab4"
+                ],
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "↓"
               }
             ]
           },
           {
             "section": "Chorus 2",
             "barNumber": 59,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Chorus 2 · Bar 59",
             "lh": [
               {
                 "notes": [
                   "Db3",
-                  "Db4"
+                  "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 8
               },
               {
                 "note": "F3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 7
               },
               {
                 "note": "Ab3",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "Eb4"
-                ],
-                "beat": 3,
-                "dur": 3
-              },
-              {
-                "note": "Ab3",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 6,
+                "beat": 2.5,
                 "dur": 1
               },
               {
                 "note": "Ab3",
-                "beat": 7,
+                "beat": 3.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 5.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 7.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "Gb5",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "F5",
-                "beat": 3,
-                "dur": 1,
+                "notes": [
+                  "Eb4",
+                  "F5"
+                ],
+                "beat": 3.5,
+                "dur": 4,
                 "motion": "="
               },
               {
-                "note": "Ab5",
-                "beat": 4,
-                "dur": 3,
-                "motion": "↑"
+                "note": "Eb5",
+                "beat": 5.5,
+                "dur": 2,
+                "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 5,
+                "note": "Db4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "F5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↑"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "C6",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab5",
+                  "beat": 4.5,
+                  "dur": 3
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 2",
             "barNumber": 60,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Chorus 2 · Bar 60",
             "lh": [
               {
                 "notes": [
                   "Db3",
+                  "Ab3",
                   "B3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 4
               },
               {
                 "note": "F3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 3,
-                "dur": 1
               },
               {
                 "notes": [
                   "Db3",
                   "B3"
                 ],
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 4
               },
               {
                 "note": "Ab3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 2
               },
               {
                 "note": "B3",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "F5",
-                "beat": 0,
-                "dur": 3,
-                "motion": "="
-              },
-              {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 1,
+                "note": "F4",
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↓"
               },
               {
-                "note": "F5",
-                "beat": 4,
+                "notes": [
+                  "Eb4",
+                  "Db5"
+                ],
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
+                "notes": [
+                  "F4",
+                  "F5"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
                 "note": "Gb5",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Ab5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Db5",
-                "beat": 7,
+                "notes": [
+                  "F4",
+                  "Db5"
+                ],
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F5",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab5",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 2",
             "barNumber": 61,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb | Db",
+            "roman": "Db:IV | Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Gb | Db)",
+            "cue": "Chorus 2 · Bar 61",
             "lh": [
               {
-                "notes": [
-                  "Gb2",
-                  "Bb3"
-                ],
-                "beat": 0,
-                "dur": 7
+                "note": "Gb2",
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Db3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Gb3",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
+                "beat": 2.5,
                 "dur": 1
               },
               {
                 "note": "Db3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 6,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 7,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "Bb5",
-                "beat": 0,
-                "dur": 1,
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Ab5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab5",
-                "beat": 3,
-                "dur": 2,
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "="
               },
               {
-                "note": "Gb5",
-                "beat": 6,
-                "dur": 1,
+                "note": "Gb4",
+                "beat": 4.5,
+                "dur": 2,
                 "motion": "↓"
               },
               {
+                "note": "Gb5",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
                 "note": "F5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Bb4",
+                  "beat": 0.5,
+                  "dur": 6
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 2",
             "barNumber": 62,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Chorus 2 · Bar 62",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 6
+                "beat": 0.5,
+                "dur": 7
               },
               {
                 "note": "Eb3",
-                "beat": 1,
-                "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 2,
-                "dur": 1
+                "beat": 1.5,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 2
               },
               {
                 "note": "Eb3",
-                "beat": 4,
-                "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 5,
+                "beat": 4.5,
                 "dur": 2
               },
               {
                 "note": "Ab3",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Eb5",
-                "beat": 0,
-                "dur": 3,
-                "motion": "↓"
-              },
-              {
-                "note": "Eb5",
-                "beat": 1,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Ab4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Eb5",
-                "beat": 4,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "F5",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Gb5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab4",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Chorus 2",
-            "barNumber": 63,
-            "chord": "Fm",
-            "roman": "iii",
-            "dynamic": "f",
-            "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (Fm)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
-            "lh": [
-              {
-                "notes": [
-                  "F3",
-                  "C4"
-                ],
-                "beat": 0,
-                "dur": 5
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 6
-              },
-              {
                 "note": "C4",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "note": "F3",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "C4",
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Ab5",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Gb5",
-                "beat": 2,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "F5",
-                "beat": 3,
+                "beat": 0.5,
                 "dur": 2,
                 "motion": "↓"
               },
               {
                 "note": "Eb5",
-                "beat": 5,
+                "beat": 1.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "C5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↓"
+                "note": "Ab4",
+                "beat": 3.5,
+                "dur": 2,
+                "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 7,
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "F5"
+                ],
+                "beat": 5.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Gb5",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb5",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Db6",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C6",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 2",
-            "barNumber": 64,
-            "chord": "B♭m",
-            "roman": "vi",
+            "barNumber": 63,
+            "key": "Db",
+            "chord": "Fm7",
+            "roman": "Db:iii7",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (B♭m)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Fm7)",
+            "cue": "Chorus 2 · Bar 63",
             "lh": [
               {
-                "notes": [
-                  "Bb2",
-                  "Db4"
-                ],
-                "beat": 0,
-                "dur": 7
+                "note": "F3",
+                "beat": 0.5,
+                "dur": 6
+              },
+              {
+                "note": "Ab3",
+                "beat": 1.5,
+                "dur": 6
               },
               {
                 "note": "F3",
-                "beat": 1,
+                "beat": 6.5,
                 "dur": 2
-              },
-              {
-                "note": "Bb3",
-                "beat": 2,
-                "dur": 3
-              },
-              {
-                "note": "F3",
-                "beat": 4,
-                "dur": 3
-              },
-              {
-                "note": "Bb3",
-                "beat": 6,
-                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Db5",
-                "beat": 0,
-                "dur": 7,
+                "notes": [
+                  "F4",
+                  "Ab5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Gb5",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 3.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4",
+                  "Eb5"
+                ],
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Ab5",
+                  "beat": 0.5,
+                  "dur": 5
+                },
+                {
+                  "note": "C5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "C5",
+                    "Ab5"
+                  ],
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
+          },
+          {
+            "section": "Chorus 2",
+            "barNumber": 64,
+            "key": "Db",
+            "chord": "Bbm7 | Fm7",
+            "roman": "Db:vi7 | Db:iii7",
+            "dynamic": "f",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Bbm7 | Fm7)",
+            "cue": "Chorus 2 · Bar 64",
+            "lh": [
+              {
+                "notes": [
+                  "Bb2",
+                  "Bb3"
+                ],
+                "beat": 0.5,
+                "dur": 7
+              },
+              {
+                "note": "F3",
+                "beat": 1.5,
+                "dur": 3
+              },
+              {
+                "note": "Bb3",
+                "beat": 2.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 4.5,
+                "dur": 3
+              },
+              {
+                "note": "Bb3",
+                "beat": 6.5,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "Db4",
+                "beat": 0.5,
+                "dur": 3,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 1,
-                "dur": 6,
-                "motion": "="
+                "beat": 1.5,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "Bb4",
+                "beat": 3.5,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Db5",
+                    "F5"
+                  ],
+                  "beat": 0.5,
+                  "dur": 8
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 2",
             "barNumber": 65,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Chorus 2 · Bar 65",
             "lh": [
               {
                 "notes": [
                   "Gb2",
-                  "Bb3"
+                  "Gb3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 6
               },
               {
                 "note": "Db3",
-                "beat": 1,
-                "dur": 5
+                "beat": 1.5,
+                "dur": 6
               },
               {
                 "note": "Gb3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 4
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 3
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "C4"
-                ],
-                "beat": 7,
-                "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "Bb4",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Db5",
-                "beat": 2,
-                "dur": 1,
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 3,
-                "dur": 3,
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Db5"
+                ],
+                "beat": 3.5,
+                "dur": 4,
                 "motion": "="
               },
               {
                 "note": "Ab4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
@@ -12401,69 +16631,80 @@
           {
             "section": "Chorus 2",
             "barNumber": 66,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab",
+            "roman": "Db:V",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Ab)",
+            "cue": "Chorus 2 · Bar 66",
             "lh": [
               {
-                "notes": [
-                  "Ab2",
-                  "Eb4"
-                ],
+                "note": "Ab3",
                 "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "Ab2",
+                "beat": 0.5,
                 "dur": 8
               },
               {
                 "note": "Eb3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 4
               },
               {
                 "note": "Ab3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 2
               },
               {
                 "note": "Ab3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1
               },
               {
-                "note": "C4",
-                "beat": 6,
-                "dur": 2
-              },
-              {
                 "note": "Ab3",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Eb5",
-                "beat": 0,
-                "dur": 1,
+                "notes": [
+                  "C4",
+                  "Eb4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "F5",
-                "beat": 3,
-                "dur": 1,
+                "notes": [
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 3.5,
+                "dur": 5,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 5,
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "C4",
+                "beat": 6.5,
                 "dur": 2,
                 "motion": "↓"
               }
@@ -12472,888 +16713,1301 @@
           {
             "section": "Chorus 2",
             "barNumber": 67,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Chorus 2 · Bar 67",
             "lh": [
               {
                 "note": "Db2",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 6
               },
               {
                 "note": "Ab2",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 5
               },
               {
                 "note": "Db3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 3
               },
               {
                 "note": "Db3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 6,
-                "dur": 2
               }
             ],
             "rh": [
               {
                 "note": "Db5",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7,
-                "motion": "="
-              },
-              {
-                "note": "Db5",
-                "beat": 2,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Eb5",
-                "beat": 3,
-                "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "C5",
-                "beat": 4,
-                "dur": 1,
+                "note": "Db4",
+                "beat": 6.5,
+                "dur": 2,
                 "motion": "↓"
-              },
-              {
-                "note": "Db5",
-                "beat": 5,
-                "dur": 3,
-                "motion": "↑"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Db5",
+                    "F5"
+                  ],
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "C5",
+                    "Eb5"
+                  ],
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "C5",
+                    "Eb5"
+                  ],
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Ab4",
+                    "Db5"
+                  ],
+                  "beat": 5.5,
+                  "dur": 3
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 2",
             "barNumber": 68,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Chorus 2 · Bar 68",
             "lh": [
               {
                 "note": "Gb2",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7
               },
               {
                 "note": "Db3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Gb3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 4
               },
               {
-                "notes": [
-                  "Bb3",
-                  "Db4"
-                ],
-                "beat": 3,
+                "note": "Bb3",
+                "beat": 3.5,
                 "dur": 3
               }
             ],
             "rh": [
               {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 2,
-                "motion": "="
-              },
-              {
-                "note": "Gb5",
-                "beat": 5,
-                "dur": 1,
+                "notes": [
+                  "Db5",
+                  "Ab5"
+                ],
+                "beat": 3.5,
+                "dur": 4,
                 "motion": "↑"
               },
               {
+                "note": "Gb5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
                 "note": "F5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Eb5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Db5",
+                    "Ab5"
+                  ],
+                  "beat": 3.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Chorus 2",
             "barNumber": 69,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "f",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Chorus 2 — 全都是你不知道的事!",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Chorus 2 · Bar 69",
             "lh": [
               {
-                "notes": [
-                  "Db2",
-                  "Db4"
-                ],
-                "beat": 0,
+                "note": "Db2",
+                "beat": 0.5,
                 "dur": 5
               },
               {
                 "note": "Ab2",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 4
               },
               {
                 "note": "Ab3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 4
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 3
               }
             ],
             "rh": [
               {
                 "note": "F5",
-                "beat": 0,
-                "dur": 1,
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Ab4",
-                "beat": 2,
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 3,
+                "notes": [
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Gb4",
-                "beat": 4,
-                "dur": 1,
+                "notes": [
+                  "Db4",
+                  "F4",
+                  "Gb4",
+                  "Eb5"
+                ],
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "↓"
               },
               {
-                "note": "F4",
-                "beat": 5,
+                "notes": [
+                  "Gb4",
+                  "Eb5"
+                ],
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Db5"
+                ],
+                "beat": 5.5,
                 "dur": 3,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F5",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Ab4",
+                    "F5"
+                  ],
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Gb4",
+                    "Eb5"
+                  ],
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Gb4",
+                    "Eb5"
+                  ],
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "F4",
+                    "Db5"
+                  ],
+                  "beat": 5.5,
+                  "dur": 3
+                }
+              ]
+            }
           },
           {
             "section": "Bridge",
             "barNumber": 70,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Bridge · Bar 70",
             "lh": [
               {
                 "notes": [
                   "Gb2",
-                  "Bb3"
+                  "Gb3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Db3",
-                "beat": 1,
-                "dur": 4
+                "beat": 1.5,
+                "dur": 5
               },
               {
                 "note": "Gb3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1
               },
               {
                 "notes": [
                   "Gb3",
-                  "Db4"
+                  "Bb3"
                 ],
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 5
               }
             ],
             "rh": [
               {
-                "note": "Gb4",
-                "beat": 0,
+                "notes": [
+                  "Gb4",
+                  "Bb4"
+                ],
+                "beat": 0.5,
                 "dur": 2,
-                "motion": "↑"
+                "motion": "↓"
               },
               {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 2,
+                "notes": [
+                  "Db5",
+                  "Ab5"
+                ],
+                "beat": 3.5,
+                "dur": 5,
                 "motion": "↑"
               },
               {
                 "note": "Gb5",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
-                "motion": "↑"
+                "motion": "↓"
               },
               {
                 "note": "F5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Eb5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Gb4",
+                    "Bb4"
+                  ],
+                  "beat": 0.5,
+                  "dur": 2
+                },
+                {
+                  "notes": [
+                    "Db5",
+                    "Ab5"
+                  ],
+                  "beat": 3.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Bridge",
             "barNumber": 71,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db | Ab",
+            "roman": "Db:I | Db:V",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+            "lhLabel": "Full Piano (Db | Ab)",
+            "cue": "Bridge · Bar 71",
             "lh": [
               {
-                "notes": [
-                  "Db2",
-                  "Db4"
-                ],
-                "beat": 0,
-                "dur": 6
+                "note": "Db2",
+                "beat": 0.5,
+                "dur": 7
               },
               {
                 "note": "Ab2",
-                "beat": 1,
-                "dur": 3
+                "beat": 1.5,
+                "dur": 4
               },
               {
                 "note": "Ab3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 3
               },
               {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 2
-              },
-              {
                 "note": "Ab2",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "note": "Eb4",
-                "beat": 6,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 7,
+                "beat": 5.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "F5",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Ab4",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Ab5",
-                "beat": 3,
-                "dur": 2,
+                "notes": [
+                  "F4",
+                  "Ab5"
+                ],
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Gb5",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "F5",
-                "beat": 6,
+                "notes": [
+                  "Eb4",
+                  "F5"
+                ],
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Db5",
-                "beat": 7,
+                "notes": [
+                  "Db4",
+                  "Db5"
+                ],
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F5",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab5",
+                  "beat": 3.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Bridge",
             "barNumber": 72,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Bridge · Bar 72",
             "lh": [
               {
-                "notes": [
-                  "Ab2",
-                  "Eb4"
-                ],
-                "beat": 0,
-                "dur": 7
+                "note": "Ab2",
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Eb3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 2
               },
               {
                 "note": "Ab3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1
               },
               {
-                "notes": [
-                  "Ab3",
-                  "C4"
-                ],
-                "beat": 3,
+                "note": "Ab3",
+                "beat": 3.5,
                 "dur": 3
               },
               {
                 "note": "Eb3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 2
               },
               {
                 "note": "Ab3",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 2
-              },
-              {
-                "note": "C4",
-                "beat": 7,
-                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Eb5",
-                "beat": 0,
+                "notes": [
+                  "Eb4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
                 "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "C5",
-                "beat": 3,
-                "dur": 2,
+                "notes": [
+                  "C4",
+                  "C5"
+                ],
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "↓"
               },
               {
                 "note": "Bb4",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab4",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Bb4",
-                "beat": 7,
+                "notes": [
+                  "C4",
+                  "Bb4"
+                ],
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↑"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb5",
+                  "beat": 0.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Db5",
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 3.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Bridge",
             "barNumber": 73,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb | Db",
+            "roman": "Db:IV | Db:I",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+            "lhLabel": "Full Piano (Gb | Db)",
+            "cue": "Bridge · Bar 73",
             "lh": [
               {
                 "notes": [
                   "Gb2",
-                  "Bb3"
+                  "Gb3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7
               },
               {
                 "note": "Db3",
-                "beat": 1,
-                "dur": 2
+                "beat": 1.5,
+                "dur": 3
               },
               {
                 "note": "Gb3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1
               },
               {
                 "note": "Db3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 2
               },
               {
                 "note": "Gb3",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1
               },
               {
                 "note": "Bb3",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Ab5",
-                "beat": 3,
-                "dur": 1,
+                "notes": [
+                  "Gb4",
+                  "Ab5"
+                ],
+                "beat": 3.5,
+                "dur": 5,
                 "motion": "↑"
               },
               {
-                "note": "Gb5",
+                "note": "Bb5",
                 "beat": 4,
                 "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "F5",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Eb5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "F5",
-                "beat": 7,
-                "dur": 1,
                 "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Gb5",
+                  "Bb5"
+                ],
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "F5",
+                  "Ab5"
+                ],
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Eb5",
+                  "Gb5"
+                ],
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Db5",
+                  "F5"
+                ],
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Ab5",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb5",
+                  "beat": 4,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Gb5",
+                    "Bb5"
+                  ],
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "F5",
+                    "Ab5"
+                  ],
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Eb5",
+                    "Gb5"
+                  ],
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Db5",
+                    "F5"
+                  ],
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Bridge",
             "barNumber": 74,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Bridge · Bar 74",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 8
               },
               {
                 "note": "Eb3",
-                "beat": 1,
-                "dur": 2
+                "beat": 1.5,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1
+              },
+              {
+                "note": "Eb3",
+                "beat": 5.5,
+                "dur": 3
+              },
+              {
+                "note": "Ab3",
+                "beat": 6.5,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "Eb5",
+                  "Ab5"
+                ],
+                "beat": 0.5,
+                "dur": 4,
+                "motion": "↑"
               },
               {
                 "notes": [
                   "C4",
                   "Eb4"
                 ],
-                "beat": 3,
-                "dur": 5
-              },
-              {
-                "note": "Eb3",
-                "beat": 5,
-                "dur": 3
-              },
-              {
-                "note": "Ab3",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "C4",
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Ab5",
-                "beat": 0,
-                "dur": 4,
-                "motion": "↑"
-              },
-              {
-                "note": "C5",
-                "beat": 4,
-                "dur": 1,
+                "beat": 3.5,
+                "dur": 5,
                 "motion": "↓"
               },
               {
+                "note": "C5",
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
                 "note": "Bb4",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab4",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Eb4",
-                "beat": 7,
+                "notes": [
+                  "C4",
+                  "Eb4"
+                ],
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Eb5",
+                    "Ab5"
+                  ],
+                  "beat": 0.5,
+                  "dur": 4
+                },
+                {
+                  "note": "C5",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Bridge",
             "barNumber": 75,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Bridge · Bar 75",
             "lh": [
               {
                 "notes": [
                   "Gb2",
-                  "Bb3"
+                  "Gb3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 8
               }
             ],
             "rh": [
               {
                 "note": "Bb4",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 2,
                 "motion": "↑"
-              },
-              {
-                "note": "Gb4",
-                "beat": 2,
-                "dur": 3,
-                "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 3,
-                "motion": "↑"
+                "motion": "="
               },
               {
-                "note": "Db4",
-                "beat": 4,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "Bb3",
-                "beat": 5,
+                "note": "Ab4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "="
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Db4",
+                  "beat": 0.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 4.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 6.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Bb3",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Bridge",
             "barNumber": 76,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Bridge · Bar 76",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 8
               },
               {
                 "note": "Eb3",
-                "beat": 5,
-                "dur": 2
+                "beat": 5.5,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 6,
-                "dur": 1
+                "beat": 6.5,
+                "dur": 2
               }
             ],
             "rh": [
               {
-                "note": "Eb5",
-                "beat": 0,
-                "dur": 2,
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 6,
                 "motion": "↑"
               },
               {
-                "note": "C4",
-                "beat": 1,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 3,
-                "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "Eb4",
-                "beat": 4,
+                "beat": 3.5,
                 "dur": 2,
                 "motion": "↓"
               },
               {
                 "note": "Ab4",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 3,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab4",
-                "beat": 6,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "C4",
-                "beat": 7,
-                "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb4",
+                  "beat": 0.5,
+                  "dur": 2
+                },
+                {
+                  "note": "C4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Eb4",
+                    "Ab4"
+                  ],
+                  "beat": 2.5,
+                  "dur": 3
+                },
+                {
+                  "note": "C4",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb4",
+                  "beat": 4.5,
+                  "dur": 2
+                },
+                {
+                  "note": "C4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Bridge",
             "barNumber": 77,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "mf",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Bridge — 多的是 你不知道的事 (emotional lift)",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Bridge · Bar 77",
             "lh": [
               {
                 "notes": [
                   "Db3",
-                  "Db4"
+                  "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7
               },
               {
-                "notes": [
-                  "Db2",
-                  "Ab3"
-                ],
-                "beat": 4,
-                "dur": 4
+                "note": "Ab3",
+                "beat": 1.5,
+                "dur": 1
               },
               {
-                "note": "Db4",
-                "beat": 5,
-                "dur": 2
+                "note": "F3",
+                "beat": 2.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 3.5,
+                "dur": 1
+              },
+              {
+                "note": "Db2",
+                "beat": 4.5,
+                "dur": 4
               }
             ],
             "rh": [
               {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 1,
+                "note": "Db4",
+                "beat": 0.5,
+                "dur": 5,
                 "motion": "↓"
               },
               {
                 "note": "F4",
-                "beat": 2,
-                "dur": 1,
+                "beat": 3.5,
+                "dur": 2,
                 "motion": "↑"
-              },
-              {
-                "note": "Ab3",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
               },
               {
                 "note": "F4",
-                "beat": 4,
-                "dur": 1,
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Gb4"
+                ],
+                "beat": 5.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
-                "note": "Gb4",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab4",
-                "beat": 6,
-                "dur": 1,
+                "notes": [
+                  "F4",
+                  "Ab4"
+                ],
+                "beat": 6.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Db4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Ab3",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F3",
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab3",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Final Chorus",
             "barNumber": 78,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db | Fm7",
+            "roman": "Db:I | Db:iii7",
             "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Final Chorus — soaring climax!",
+            "lhLabel": "Full Piano (Db | Fm7)",
+            "cue": "Final Chorus · Bar 78",
             "lh": [
               {
                 "notes": [
                   "Db2",
-                  "Db4"
+                  "Db3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 4
               },
               {
                 "note": "Db3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 2
               },
               {
                 "note": "Ab3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1
               },
               {
                 "notes": [
                   "F2",
-                  "Db4"
+                  "Db3",
+                  "Ab3"
                 ],
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 4
               },
               {
@@ -13361,1099 +18015,1370 @@
                   "Ab3",
                   "B3"
                 ],
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 2
               }
             ],
             "rh": [
               {
-                "note": "Ab4",
-                "beat": 0,
-                "dur": 3,
-                "motion": "↑"
+                "note": "Db4",
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "="
               },
               {
                 "note": "Db5",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "F5",
-                "beat": 4,
+                "notes": [
+                  "F4",
+                  "F5"
+                ],
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Gb5",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Ab5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Ab4",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Db4",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F4",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb4",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Final Chorus",
             "barNumber": 79,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb | Db",
+            "roman": "Db:IV | Db:I",
             "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Final Chorus — soaring climax!",
+            "lhLabel": "Full Piano (Gb | Db)",
+            "cue": "Final Chorus · Bar 79",
             "lh": [
               {
-                "notes": [
-                  "Gb2",
-                  "Bb3"
-                ],
-                "beat": 0,
-                "dur": 7
+                "note": "Gb2",
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Db3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Gb3",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
+                "beat": 2.5,
                 "dur": 1
               },
               {
                 "note": "Db3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 6,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 7,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "Bb5",
-                "beat": 0,
-                "dur": 1,
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Ab5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab5",
-                "beat": 3,
-                "dur": 2,
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "="
               },
               {
-                "note": "Gb5",
-                "beat": 6,
-                "dur": 1,
+                "note": "Gb4",
+                "beat": 4.5,
+                "dur": 2,
                 "motion": "↓"
               },
               {
+                "note": "Gb5",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
                 "note": "F5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Gb4",
+                    "Bb4"
+                  ],
+                  "beat": 0.5,
+                  "dur": 4
+                }
+              ]
+            }
           },
           {
             "section": "Final Chorus",
             "barNumber": 80,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "Final Chorus — soaring climax!",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Final Chorus · Bar 80",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 6
+                "beat": 0.5,
+                "dur": 7
               },
               {
                 "note": "Eb3",
-                "beat": 1,
-                "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 2,
-                "dur": 1
+                "beat": 1.5,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 2
               },
               {
                 "note": "Eb3",
-                "beat": 4,
-                "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 5,
+                "beat": 4.5,
                 "dur": 2
               },
               {
                 "note": "Ab3",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
+                "note": "C4",
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
                 "note": "Eb5",
-                "beat": 1,
+                "beat": 1.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
+                "beat": 3.5,
+                "dur": 2,
+                "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "F5",
-                "beat": 5,
-                "dur": 1,
+                "notes": [
+                  "Eb4",
+                  "F5"
+                ],
+                "beat": 5.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Gb5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Ab4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Db5",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Final Chorus",
             "barNumber": 81,
-            "chord": "Fm",
-            "roman": "iii",
+            "key": "Db",
+            "chord": "Fm7",
+            "roman": "Db:iii7",
             "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (Fm)",
-            "cue": "Final Chorus — soaring climax!",
+            "lhLabel": "Full Piano (Fm7)",
+            "cue": "Final Chorus · Bar 81",
             "lh": [
               {
-                "notes": [
-                  "F3",
-                  "C4"
-                ],
-                "beat": 0,
-                "dur": 5
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
+                "note": "F3",
+                "beat": 0.5,
                 "dur": 6
               },
               {
-                "note": "C4",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 5,
-                "dur": 1
+                "note": "Ab3",
+                "beat": 1.5,
+                "dur": 6
               },
               {
                 "note": "F3",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 2
-              },
-              {
-                "note": "C4",
-                "beat": 7,
-                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Ab5",
-                "beat": 0,
-                "dur": 1,
+                "notes": [
+                  "F4",
+                  "Ab5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Gb5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "F5",
-                "beat": 3,
+                "notes": [
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 3.5,
                 "dur": 2,
                 "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 5,
-                "dur": 1,
+                "notes": [
+                  "C4",
+                  "F4",
+                  "Eb5"
+                ],
+                "beat": 5.5,
+                "dur": 3,
                 "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 7,
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "="
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F5",
+                  "beat": 0.5,
+                  "dur": 7
+                }
+              ]
+            }
           },
           {
             "section": "Final Chorus",
             "barNumber": 82,
-            "chord": "B♭m",
-            "roman": "vi",
+            "key": "Db",
+            "chord": "Bbm7 | Fm7",
+            "roman": "Db:vi7 | Db:iii7",
             "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (B♭m)",
-            "cue": "Final Chorus — soaring climax!",
+            "lhLabel": "Full Piano (Bbm7 | Fm7)",
+            "cue": "Final Chorus · Bar 82",
             "lh": [
               {
                 "notes": [
                   "Bb2",
-                  "Db4"
+                  "Bb3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7
               },
               {
                 "note": "F3",
-                "beat": 1,
-                "dur": 2
+                "beat": 1.5,
+                "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 3
               },
               {
                 "note": "F3",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 6,
-                "dur": 1
+                "beat": 6.5,
+                "dur": 2
               }
             ],
             "rh": [
               {
+                "note": "Db4",
+                "beat": 0.5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
                 "note": "Db5",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 2,
-                "motion": "↓"
-              },
-              {
-                "note": "C6",
-                "beat": 2,
-                "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Ab4",
-                "beat": 3,
-                "dur": 1,
+                "notes": [
+                  "Ab4",
+                  "Bb4"
+                ],
+                "beat": 3.5,
+                "dur": 4,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Eb5",
-                "beat": 5,
-                "dur": 1,
+                "notes": [
+                  "F4",
+                  "Eb5"
+                ],
+                "beat": 5.5,
+                "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "F5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Db6",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C6",
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab5",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb4",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Final Chorus",
             "barNumber": 83,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb | Db",
+            "roman": "Db:IV | Db:I",
             "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Final Chorus — soaring climax!",
+            "lhLabel": "Full Piano (Gb | Db)",
+            "cue": "Final Chorus · Bar 83",
             "lh": [
               {
-                "notes": [
-                  "Gb2",
-                  "Db4"
-                ],
-                "beat": 0,
-                "dur": 7
+                "note": "Gb2",
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Db3",
-                "beat": 1,
-                "dur": 2
-              },
-              {
-                "note": "Bb3",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "Db3",
-                "beat": 4,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 5,
+                "beat": 2.5,
                 "dur": 1
               },
               {
-                "note": "Db4",
-                "beat": 6,
+                "note": "Db3",
+                "beat": 4.5,
+                "dur": 4
+              },
+              {
+                "note": "Bb3",
+                "beat": 5.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "Gb5",
-                "beat": 0,
-                "dur": 1,
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 3,
-                "dur": 2,
+                "notes": [
+                  "Db4",
+                  "Gb4",
+                  "Eb5"
+                ],
+                "beat": 3.5,
+                "dur": 4,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 2,
                 "motion": "↓"
+              },
+              {
+                "note": "Db4",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Eb5",
+                    "Gb5"
+                  ],
+                  "beat": 0.5,
+                  "dur": 7
+                }
+              ]
+            }
           },
           {
             "section": "Final Chorus",
             "barNumber": 84,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "Final Chorus — soaring climax!",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Final Chorus · Bar 84",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Eb3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
-                "note": "Eb4",
-                "beat": 2,
-                "dur": 4
-              },
-              {
                 "note": "Eb3",
-                "beat": 5,
-                "dur": 2
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "Eb4"
-                ],
-                "beat": 6,
-                "dur": 2
+                "beat": 5.5,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 7,
+                "beat": 6.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 7.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Db5",
-                "beat": 0,
+                "notes": [
+                  "C4",
+                  "Db5"
+                ],
+                "beat": 0.5,
                 "dur": 2,
-                "motion": "="
+                "motion": "↑"
               },
               {
-                "note": "C5",
-                "beat": 2,
-                "dur": 1,
+                "notes": [
+                  "Eb4",
+                  "C5"
+                ],
+                "beat": 2.5,
+                "dur": 4,
                 "motion": "↓"
               },
               {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 2,
+                "notes": [
+                  "Ab4",
+                  "Db5"
+                ],
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 5,
-                "dur": 2,
+                "beat": 5.5,
+                "dur": 3,
                 "motion": "↑"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb4",
+                  "Ab4"
+                ],
+                "beat": 6.5,
+                "dur": 2,
+                "motion": "↓"
               }
             ]
           },
           {
             "section": "Final Chorus",
             "barNumber": 85,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Final Chorus — soaring climax!",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Final Chorus · Bar 85",
             "lh": [
               {
                 "notes": [
                   "Db3",
-                  "Db4"
+                  "Ab3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 8
               },
               {
                 "note": "F3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 7
               },
               {
                 "note": "Ab3",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "Eb4"
-                ],
-                "beat": 3,
-                "dur": 3
-              },
-              {
-                "note": "Ab3",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 6,
+                "beat": 2.5,
                 "dur": 1
               },
               {
                 "note": "Ab3",
-                "beat": 7,
+                "beat": 3.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 5.5,
+                "dur": 2
+              },
+              {
+                "note": "Ab3",
+                "beat": 7.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "Gb5",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "F5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "F5",
-                "beat": 3,
-                "dur": 1,
+                "notes": [
+                  "Eb4",
+                  "F5"
+                ],
+                "beat": 3.5,
+                "dur": 4,
                 "motion": "="
               },
               {
-                "note": "Ab5",
-                "beat": 4,
-                "dur": 3,
-                "motion": "↑"
+                "note": "Eb5",
+                "beat": 5.5,
+                "dur": 2,
+                "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 5,
+                "note": "Db4",
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "F5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↑"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "C6",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab5",
+                  "beat": 4.5,
+                  "dur": 3
+                }
+              ]
+            }
           },
           {
             "section": "Final Chorus",
             "barNumber": 86,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Final Chorus — soaring climax!",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Final Chorus · Bar 86",
             "lh": [
               {
                 "notes": [
                   "Db3",
+                  "Ab3",
                   "B3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 4
               },
               {
                 "note": "F3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 3,
-                "dur": 1
               },
               {
                 "notes": [
                   "Db3",
                   "B3"
                 ],
-                "beat": 4,
+                "beat": 4.5,
                 "dur": 4
               },
               {
                 "note": "Ab3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 2
               },
               {
                 "note": "B3",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "F5",
-                "beat": 0,
-                "dur": 3,
-                "motion": "="
-              },
-              {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 1,
+                "note": "F4",
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↓"
               },
               {
-                "note": "F5",
-                "beat": 4,
+                "notes": [
+                  "Eb4",
+                  "Db5"
+                ],
+                "beat": 3.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
+                "notes": [
+                  "F4",
+                  "F5"
+                ],
+                "beat": 4.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
                 "note": "Gb5",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
                 "note": "Ab5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Db5",
-                "beat": 7,
+                "notes": [
+                  "F4",
+                  "Db5"
+                ],
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F5",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab5",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Db5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Final Chorus",
             "barNumber": 87,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb | Db",
+            "roman": "Db:IV | Db:I",
             "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Final Chorus — soaring climax!",
+            "lhLabel": "Full Piano (Gb | Db)",
+            "cue": "Final Chorus · Bar 87",
             "lh": [
               {
-                "notes": [
-                  "Gb2",
-                  "Bb3"
-                ],
-                "beat": 0,
-                "dur": 7
+                "note": "Gb2",
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Db3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Gb3",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
+                "beat": 2.5,
                 "dur": 1
               },
               {
                 "note": "Db3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 3
               },
               {
                 "note": "Bb3",
-                "beat": 6,
-                "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 7,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "Bb5",
-                "beat": 0,
-                "dur": 1,
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Ab5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Ab5",
-                "beat": 3,
-                "dur": 2,
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "="
               },
               {
-                "note": "Gb5",
-                "beat": 6,
-                "dur": 1,
+                "note": "Gb4",
+                "beat": 4.5,
+                "dur": 2,
                 "motion": "↓"
               },
               {
+                "note": "Gb5",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
                 "note": "F5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Bb4",
+                  "beat": 0.5,
+                  "dur": 6
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Final Chorus",
             "barNumber": 88,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab | Ebm7",
+            "roman": "Db:V | Db:ii7",
             "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "Final Chorus — soaring climax!",
+            "lhLabel": "Full Piano (Ab | Ebm7)",
+            "cue": "Final Chorus · Bar 88",
             "lh": [
               {
                 "notes": [
                   "Ab2",
-                  "C4"
+                  "Ab3"
                 ],
-                "beat": 0,
-                "dur": 6
+                "beat": 0.5,
+                "dur": 7
               },
               {
                 "note": "Eb3",
-                "beat": 1,
-                "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 2,
-                "dur": 1
+                "beat": 1.5,
+                "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 2
               },
               {
                 "note": "Eb3",
-                "beat": 4,
-                "dur": 2
-              },
-              {
-                "note": "Eb4",
-                "beat": 5,
+                "beat": 4.5,
                 "dur": 2
               },
               {
                 "note": "Ab3",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Eb5",
-                "beat": 0,
-                "dur": 3,
-                "motion": "↓"
-              },
-              {
-                "note": "Eb5",
-                "beat": 1,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Ab4",
-                "beat": 3,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Eb5",
-                "beat": 4,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "F5",
-                "beat": 5,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Gb5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Ab4",
-                "beat": 7,
-                "dur": 1,
-                "motion": "↓"
-              }
-            ]
-          },
-          {
-            "section": "Final Chorus",
-            "barNumber": 89,
-            "chord": "Fm",
-            "roman": "iii",
-            "dynamic": "ff",
-            "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (Fm)",
-            "cue": "Final Chorus — soaring climax!",
-            "lh": [
-              {
-                "notes": [
-                  "F3",
-                  "C4"
-                ],
-                "beat": 0,
-                "dur": 5
-              },
-              {
-                "note": "Ab3",
-                "beat": 1,
-                "dur": 6
-              },
-              {
                 "note": "C4",
-                "beat": 2,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 3,
-                "dur": 1
-              },
-              {
-                "note": "C4",
-                "beat": 5,
-                "dur": 1
-              },
-              {
-                "note": "F3",
-                "beat": 6,
-                "dur": 2
-              },
-              {
-                "note": "C4",
-                "beat": 7,
-                "dur": 1
-              }
-            ],
-            "rh": [
-              {
-                "note": "Ab5",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↑"
-              },
-              {
-                "note": "Gb5",
-                "beat": 2,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "F5",
-                "beat": 3,
+                "beat": 0.5,
                 "dur": 2,
                 "motion": "↓"
               },
               {
                 "note": "Eb5",
-                "beat": 5,
+                "beat": 1.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Eb4",
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "C5",
-                "beat": 6,
-                "dur": 1,
-                "motion": "↓"
+                "note": "Ab4",
+                "beat": 3.5,
+                "dur": 2,
+                "motion": "↑"
               },
               {
                 "note": "Eb5",
-                "beat": 7,
+                "beat": 4.5,
                 "dur": 1,
                 "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Eb4",
+                  "F5"
+                ],
+                "beat": 5.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Gb5",
+                "beat": 6.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "note": "Ab4",
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Eb5",
+                  "beat": 0.5,
+                  "dur": 3
+                },
+                {
+                  "note": "Db6",
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "note": "C6",
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Bb5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Final Chorus",
-            "barNumber": 90,
-            "chord": "B♭m",
-            "roman": "vi",
+            "barNumber": 89,
+            "key": "Db",
+            "chord": "Fm7",
+            "roman": "Db:iii7",
             "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (B♭m)",
-            "cue": "Final Chorus — soaring climax!",
+            "lhLabel": "Full Piano (Fm7)",
+            "cue": "Final Chorus · Bar 89",
             "lh": [
               {
-                "notes": [
-                  "Bb2",
-                  "Db4"
-                ],
-                "beat": 0,
-                "dur": 7
+                "note": "F3",
+                "beat": 0.5,
+                "dur": 6
+              },
+              {
+                "note": "Ab3",
+                "beat": 1.5,
+                "dur": 6
               },
               {
                 "note": "F3",
-                "beat": 1,
+                "beat": 6.5,
                 "dur": 2
-              },
-              {
-                "note": "Bb3",
-                "beat": 2,
-                "dur": 3
-              },
-              {
-                "note": "F3",
-                "beat": 4,
-                "dur": 3
-              },
-              {
-                "note": "Bb3",
-                "beat": 6,
-                "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Db5",
-                "beat": 0,
-                "dur": 7,
+                "notes": [
+                  "F4",
+                  "Ab5"
+                ],
+                "beat": 0.5,
+                "dur": 2,
+                "motion": "↑"
+              },
+              {
+                "note": "Gb5",
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 3.5,
+                "dur": 2,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "F4",
+                  "Eb5"
+                ],
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "notes": [
+                  "C4",
+                  "Eb5"
+                ],
+                "beat": 7.5,
+                "dur": 1,
+                "motion": "="
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "Ab5",
+                  "beat": 0.5,
+                  "dur": 5
+                },
+                {
+                  "note": "C5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "C5",
+                    "Ab5"
+                  ],
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
+          },
+          {
+            "section": "Final Chorus",
+            "barNumber": 90,
+            "key": "Db",
+            "chord": "Bbm7 | Fm7",
+            "roman": "Db:vi7 | Db:iii7",
+            "dynamic": "ff",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Bbm7 | Fm7)",
+            "cue": "Final Chorus · Bar 90",
+            "lh": [
+              {
+                "notes": [
+                  "Bb2",
+                  "Bb3"
+                ],
+                "beat": 0.5,
+                "dur": 7
+              },
+              {
+                "note": "F3",
+                "beat": 1.5,
+                "dur": 3
+              },
+              {
+                "note": "Bb3",
+                "beat": 2.5,
+                "dur": 3
+              },
+              {
+                "note": "F3",
+                "beat": 4.5,
+                "dur": 3
+              },
+              {
+                "note": "Bb3",
+                "beat": 6.5,
+                "dur": 2
+              }
+            ],
+            "rh": [
+              {
+                "note": "Db4",
+                "beat": 0.5,
+                "dur": 3,
                 "motion": "↓"
               },
               {
                 "note": "Db5",
-                "beat": 1,
-                "dur": 6,
-                "motion": "="
+                "beat": 1.5,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "Bb4",
+                "beat": 3.5,
+                "dur": 4,
+                "motion": "↓"
+              },
+              {
+                "note": "F4",
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Db5",
+                    "F5"
+                  ],
+                  "beat": 0.5,
+                  "dur": 8
+                }
+              ]
+            }
           },
           {
             "section": "Final Chorus",
             "barNumber": 91,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "ff",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Final Chorus — soaring climax!",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Final Chorus · Bar 91",
             "lh": [
               {
                 "notes": [
                   "Gb2",
-                  "Bb3"
+                  "Gb3"
                 ],
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 6
               },
               {
                 "note": "Db3",
-                "beat": 1,
-                "dur": 5
+                "beat": 1.5,
+                "dur": 6
               },
               {
                 "note": "Gb3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 4
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 3
-              },
-              {
-                "notes": [
-                  "Ab3",
-                  "C4"
-                ],
-                "beat": 7,
-                "dur": 1
               }
             ],
             "rh": [
               {
                 "note": "Bb4",
-                "beat": 0,
-                "dur": 1,
-                "motion": "↓"
-              },
-              {
-                "note": "Db5",
-                "beat": 2,
-                "dur": 1,
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 3,
-                "dur": 3,
+                "beat": 2.5,
+                "dur": 1,
+                "motion": "↑"
+              },
+              {
+                "notes": [
+                  "Db4",
+                  "Db5"
+                ],
+                "beat": 3.5,
+                "dur": 4,
                 "motion": "="
               },
               {
                 "note": "Ab4",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
@@ -14462,69 +19387,80 @@
           {
             "section": "Outro",
             "barNumber": 92,
-            "chord": "A♭",
-            "roman": "V",
+            "key": "Db",
+            "chord": "Ab",
+            "roman": "Db:V",
             "dynamic": "p",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (A♭)",
-            "cue": "Outro — echoing sparkling piano motif",
+            "lhLabel": "Full Piano (Ab)",
+            "cue": "Outro · Bar 92",
             "lh": [
               {
-                "notes": [
-                  "Ab2",
-                  "Eb4"
-                ],
+                "note": "Ab3",
                 "beat": 0,
+                "dur": 1
+              },
+              {
+                "note": "Ab2",
+                "beat": 0.5,
                 "dur": 8
               },
               {
                 "note": "Eb3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 4
               },
               {
                 "note": "Ab3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 2
               },
               {
                 "note": "Ab3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1
               },
               {
-                "note": "C4",
-                "beat": 6,
-                "dur": 2
-              },
-              {
                 "note": "Ab3",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1
               }
             ],
             "rh": [
               {
-                "note": "Eb5",
-                "beat": 0,
-                "dur": 1,
+                "notes": [
+                  "C4",
+                  "Eb4",
+                  "Eb5"
+                ],
+                "beat": 0.5,
+                "dur": 3,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "F5",
-                "beat": 3,
-                "dur": 1,
+                "notes": [
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 3.5,
+                "dur": 5,
                 "motion": "↑"
               },
               {
                 "note": "Db5",
-                "beat": 5,
+                "beat": 5.5,
+                "dur": 3,
+                "motion": "↓"
+              },
+              {
+                "note": "C4",
+                "beat": 6.5,
                 "dur": 2,
                 "motion": "↓"
               }
@@ -14533,274 +19469,519 @@
           {
             "section": "Outro",
             "barNumber": 93,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "p",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "Outro — echoing sparkling piano motif",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Outro · Bar 93",
             "lh": [
               {
                 "note": "Db2",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 6
               },
               {
                 "note": "Ab2",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 5
               },
               {
                 "note": "Db3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 3
               },
               {
                 "note": "Ab3",
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 3
               },
               {
                 "note": "Db3",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1
-              },
-              {
-                "note": "Db4",
-                "beat": 6,
-                "dur": 2
               }
             ],
             "rh": [
               {
                 "note": "Db5",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7,
-                "motion": "="
-              },
-              {
-                "note": "Db5",
-                "beat": 2,
-                "dur": 1,
-                "motion": "="
-              },
-              {
-                "note": "Eb5",
-                "beat": 3,
-                "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "C5",
-                "beat": 4,
-                "dur": 1,
+                "note": "Db4",
+                "beat": 6.5,
+                "dur": 2,
                 "motion": "↓"
-              },
-              {
-                "note": "Db5",
-                "beat": 5,
-                "dur": 3,
-                "motion": "↑"
               }
-            ]
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Db5",
+                    "F5"
+                  ],
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "C5",
+                    "Eb5"
+                  ],
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "C5",
+                    "Eb5"
+                  ],
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Ab4",
+                    "Db5"
+                  ],
+                  "beat": 5.5,
+                  "dur": 3
+                }
+              ]
+            }
           },
           {
             "section": "Outro",
             "barNumber": 94,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "p",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "Outro — echoing sparkling piano motif",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Outro · Bar 94",
             "lh": [
               {
                 "note": "Gb2",
-                "beat": 0,
+                "beat": 0.5,
                 "dur": 7
               },
               {
                 "note": "Db3",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 3
               },
               {
                 "note": "Gb3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 4
               },
               {
-                "notes": [
-                  "Bb3",
-                  "Db4"
-                ],
-                "beat": 3,
+                "note": "Bb3",
+                "beat": 3.5,
                 "dur": 3
               }
             ],
             "rh": [
               {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 2,
-                "motion": "="
-              },
-              {
-                "note": "Gb5",
-                "beat": 5,
-                "dur": 1,
+                "notes": [
+                  "Db5",
+                  "Ab5"
+                ],
+                "beat": 3.5,
+                "dur": 4,
                 "motion": "↑"
               },
               {
+                "note": "Gb5",
+                "beat": 5.5,
+                "dur": 1,
+                "motion": "↓"
+              },
+              {
                 "note": "F5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Eb5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
               }
             ],
-            "ritFactor": 0.8
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Db5",
+                    "Ab5"
+                  ],
+                  "beat": 3.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            }
           },
           {
             "section": "Outro",
             "barNumber": 95,
-            "chord": "D♭",
-            "roman": "I",
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
             "dynamic": "pp",
             "pedal": "clean-bar",
-            "lhLabel": "MIDI Piano Track (D♭)",
-            "cue": "rit. — Gentle D♭ Major fading coda",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Outro · Bar 95",
             "lh": [
               {
-                "notes": [
-                  "Db2",
-                  "Db4"
-                ],
-                "beat": 0,
+                "note": "Db2",
+                "beat": 0.5,
                 "dur": 5
               },
               {
                 "note": "Ab2",
-                "beat": 1,
+                "beat": 1.5,
                 "dur": 4
               },
               {
                 "note": "Ab3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 4
-              },
-              {
-                "note": "Db4",
-                "beat": 3,
-                "dur": 3
               }
             ],
             "rh": [
               {
                 "note": "F5",
-                "beat": 0,
-                "dur": 1,
+                "beat": 0.5,
+                "dur": 2,
                 "motion": "↑"
               },
               {
                 "note": "Ab4",
-                "beat": 2,
+                "beat": 1.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
-                "note": "Eb5",
-                "beat": 3,
+                "notes": [
+                  "Ab4",
+                  "F5"
+                ],
+                "beat": 2.5,
                 "dur": 1,
                 "motion": "↑"
               },
               {
-                "note": "Gb4",
-                "beat": 4,
-                "dur": 1,
+                "notes": [
+                  "Db4",
+                  "F4",
+                  "Gb4",
+                  "Eb5"
+                ],
+                "beat": 3.5,
+                "dur": 3,
                 "motion": "↓"
               },
               {
-                "note": "F4",
-                "beat": 5,
+                "notes": [
+                  "Gb4",
+                  "Eb5"
+                ],
+                "beat": 4.5,
+                "dur": 1,
+                "motion": "="
+              },
+              {
+                "notes": [
+                  "F4",
+                  "Db5"
+                ],
+                "beat": 5.5,
                 "dur": 3,
                 "motion": "↓"
               }
             ],
-            "ritFactor": 0.8
+            "extras": {
+              "strings": [
+                {
+                  "note": "F5",
+                  "beat": 0.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Ab4",
+                  "beat": 1.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Ab4",
+                    "F5"
+                  ],
+                  "beat": 2.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Gb4",
+                    "Eb5"
+                  ],
+                  "beat": 3.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "Gb4",
+                    "Eb5"
+                  ],
+                  "beat": 4.5,
+                  "dur": 1
+                },
+                {
+                  "notes": [
+                    "F4",
+                    "Db5"
+                  ],
+                  "beat": 5.5,
+                  "dur": 3
+                }
+              ]
+            }
           },
           {
             "section": "Outro",
             "barNumber": 96,
-            "chord": "G♭",
-            "roman": "IV",
+            "key": "Db",
+            "chord": "Gb",
+            "roman": "Db:IV",
             "dynamic": "pp",
-            "pedal": "hold",
-            "lhLabel": "MIDI Piano Track (G♭)",
-            "cue": "rit. — Gentle D♭ Major fading coda",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Gb)",
+            "cue": "Outro · Bar 96",
             "lh": [
               {
                 "notes": [
                   "Gb2",
-                  "Bb3"
+                  "Gb3"
                 ],
-                "beat": 0,
-                "dur": 7
+                "beat": 0.5,
+                "dur": 8
               },
               {
                 "note": "Db3",
-                "beat": 1,
-                "dur": 4
+                "beat": 1.5,
+                "dur": 5
               },
               {
                 "note": "Gb3",
-                "beat": 2,
+                "beat": 2.5,
                 "dur": 1
               },
               {
                 "notes": [
                   "Gb3",
-                  "Db4"
+                  "Bb3"
                 ],
-                "beat": 3,
+                "beat": 3.5,
                 "dur": 5
               }
             ],
             "rh": [
               {
-                "note": "Gb4",
-                "beat": 0,
+                "notes": [
+                  "Gb4",
+                  "Bb4"
+                ],
+                "beat": 0.5,
                 "dur": 2,
-                "motion": "↑"
+                "motion": "↓"
               },
               {
-                "note": "Db5",
-                "beat": 3,
-                "dur": 2,
+                "notes": [
+                  "Db5",
+                  "Ab5"
+                ],
+                "beat": 3.5,
+                "dur": 5,
                 "motion": "↑"
               },
               {
                 "note": "Gb5",
-                "beat": 5,
+                "beat": 5.5,
                 "dur": 1,
-                "motion": "↑"
+                "motion": "↓"
               },
               {
                 "note": "F5",
-                "beat": 6,
+                "beat": 6.5,
                 "dur": 1,
                 "motion": "↓"
               },
               {
                 "note": "Eb5",
-                "beat": 7,
+                "beat": 7.5,
                 "dur": 1,
                 "motion": "↓"
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "notes": [
+                    "Gb4",
+                    "Bb4"
+                  ],
+                  "beat": 0.5,
+                  "dur": 2
+                },
+                {
+                  "notes": [
+                    "Db5",
+                    "Ab5"
+                  ],
+                  "beat": 3.5,
+                  "dur": 2
+                },
+                {
+                  "note": "Gb5",
+                  "beat": 5.5,
+                  "dur": 1
+                },
+                {
+                  "note": "F5",
+                  "beat": 6.5,
+                  "dur": 1
+                },
+                {
+                  "note": "Eb5",
+                  "beat": 7.5,
+                  "dur": 1
+                }
+              ]
+            },
+            "ritFactor": 0.8
+          },
+          {
+            "section": "Outro",
+            "barNumber": 97,
+            "key": "Db",
+            "chord": "Db",
+            "roman": "Db:I",
+            "dynamic": "pp",
+            "pedal": "clean-bar",
+            "lhLabel": "Full Piano (Db)",
+            "cue": "Outro · Bar 97",
+            "lh": [
+              {
+                "note": "Db2",
+                "beat": 0.5,
+                "dur": 8
+              },
+              {
+                "note": "Ab2",
+                "beat": 1,
+                "dur": 6
+              },
+              {
+                "note": "Db3",
+                "beat": 1.5,
+                "dur": 1
+              },
+              {
+                "note": "Eb3",
+                "beat": 2,
+                "dur": 1
+              },
+              {
+                "note": "F3",
+                "beat": 2.5,
+                "dur": 1
+              },
+              {
+                "note": "Ab3",
+                "beat": 3.5,
+                "dur": 1
+              }
+            ],
+            "rh": [
+              {
+                "note": "F5",
+                "beat": 0.5,
+                "dur": 3,
+                "motion": "↑"
+              },
+              {
+                "note": "Db4",
+                "beat": 4,
+                "dur": 1,
+                "motion": "↓"
+              }
+            ],
+            "extras": {
+              "strings": [
+                {
+                  "note": "F5",
+                  "beat": 0.5,
+                  "dur": 3
+                }
+              ]
+            },
+            "ritFactor": 0.8
+          },
+          {
+            "section": "Outro",
+            "barNumber": 98,
+            "key": "Db",
+            "chord": "Ab",
+            "roman": "Db:V",
+            "dynamic": "pp",
+            "pedal": "hold",
+            "lhLabel": "Full Piano (Ab)",
+            "cue": "Outro · Bar 98",
+            "lh": [
+              {
+                "note": "Ab2",
+                "beat": 0,
+                "dur": 6
+              }
+            ],
+            "rh": [
+              {
+                "notes": [
+                  "Db4",
+                  "Eb4",
+                  "F4"
+                ],
+                "beat": 0.5,
+                "dur": 7,
+                "motion": "↑"
+              },
+              {
+                "note": "Db5",
+                "beat": 1,
+                "dur": 6,
+                "motion": "↑"
               }
             ],
             "ritFactor": 0.56,
