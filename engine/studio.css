@@ -1,0 +1,174 @@
+body {
+  background-color: #0b0f19;
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(56, 189, 248, 0.11), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 85% 15%, rgba(251, 191, 36, 0.08), transparent 65%);
+  color: #f1f5f9;
+  font-family: 'Inter', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Glass panel aesthetics */
+.glass-panel {
+  background: rgba(18, 24, 38, 0.82);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.55);
+}
+
+/* Smooth custom scrollbars for section strip on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Piano key styling */
+.piano-white-key {
+  background: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 92%, #cbd5e1 100%);
+  border: 1px solid #94a3b8;
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+  transition: background 75ms ease, transform 60ms ease, box-shadow 75ms ease;
+  box-shadow: inset 0 -4px 6px rgba(15, 23, 42, 0.12);
+}
+.piano-white-key:hover {
+  background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+}
+.piano-white-key.active-lh {
+  background: linear-gradient(180deg, #7dd3fc 0%, #38bdf8 65%, #0284c7 100%);
+  box-shadow: 0 0 16px rgba(56, 189, 248, 0.65), inset 0 -2px 4px rgba(15, 23, 42, 0.2);
+  transform: translateY(2px);
+}
+.piano-white-key.active-rh {
+  background: linear-gradient(180deg, #fde68a 0%, #fbbf24 65%, #ea580c 100%);
+  box-shadow: 0 0 16px rgba(251, 191, 36, 0.65), inset 0 -2px 4px rgba(15, 23, 42, 0.2);
+  transform: translateY(2px);
+}
+.piano-white-key.active-both {
+  background: linear-gradient(180deg, #a5f3fc 0%, #c084fc 55%, #fbbf24 100%);
+  box-shadow: 0 0 18px rgba(192, 132, 252, 0.75);
+  transform: translateY(2px);
+}
+
+.piano-black-key {
+  background: linear-gradient(180deg, #273248 0%, #0f172a 80%, #020617 100%);
+  border: 1px solid #0f172a;
+  border-top: none;
+  border-radius: 0 0 5px 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.65), inset 0 -3px 3px rgba(255, 255, 255, 0.08);
+  transition: background 75ms ease, transform 60ms ease, box-shadow 75ms ease;
+}
+.piano-black-key:hover {
+  background: linear-gradient(180deg, #334155 0%, #1e293b 100%);
+}
+.piano-black-key.active-lh {
+  background: linear-gradient(180deg, #38bdf8 0%, #4f46e5 100%);
+  box-shadow: 0 0 16px rgba(56, 189, 248, 0.8);
+  transform: translateY(2px);
+}
+.piano-black-key.active-rh {
+  background: linear-gradient(180deg, #fbbf24 0%, #ea580c 100%);
+  box-shadow: 0 0 16px rgba(251, 191, 36, 0.85);
+  transform: translateY(2px);
+}
+.piano-black-key.active-both {
+  background: linear-gradient(180deg, #38bdf8 0%, #f97316 100%);
+  box-shadow: 0 0 18px rgba(249, 115, 22, 0.85);
+  transform: translateY(2px);
+}
+
+/* Key re-strike tactile bounce for repeated chords/notes */
+@keyframes keyRestrike {
+  0% { transform: translateY(0px); filter: brightness(0.72); }
+  35% { transform: translateY(4px); filter: brightness(1.38); }
+  100% { transform: translateY(2px); filter: brightness(1); }
+}
+.key-strike {
+  animation: keyRestrike 140ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Pedal pulse animation */
+@keyframes pedalLift {
+  0% { transform: scaleY(0.35); opacity: 0.45; }
+  30% { transform: scaleY(1); opacity: 1; }
+  100% { transform: scaleY(1); opacity: 0.92; }
+}
+.pedal-pulse {
+  animation: pedalLift 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Custom range slider */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #1e293b;
+  height: 6px;
+  border-radius: 999px;
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fbbf24;
+  border: 2px solid #0b0f19;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(251, 191, 36, 0.55);
+}
+
+/* =========================================================================
+   THEME: TAIPEI NOCTURNE (Warm Vintage Vinyl / Rose-Gold RH + Jade LH)
+   ========================================================================= */
+body[data-theme="taipei-nocturne"] {
+  background-color: #0e0b14;
+  background-image:
+    radial-gradient(ellipse 85% 50% at 15% -10%, rgba(244, 114, 182, 0.14), transparent 65%),
+    radial-gradient(ellipse 75% 45% at 85% 10%, rgba(45, 212, 191, 0.12), transparent 65%),
+    radial-gradient(ellipse 60% 40% at 50% 100%, rgba(251, 191, 36, 0.08), transparent 70%);
+}
+
+body[data-theme="taipei-nocturne"] .glass-panel {
+  background: rgba(22, 17, 32, 0.84);
+  border-color: rgba(244, 114, 182, 0.16);
+  box-shadow: 0 14px 36px -12px rgba(8, 4, 16, 0.72);
+}
+
+body[data-theme="taipei-nocturne"] .piano-white-key.active-lh {
+  background: linear-gradient(180deg, #99f6e4 0%, #2dd4bf 65%, #0f766e 100%);
+  box-shadow: 0 0 18px rgba(45, 212, 191, 0.7), inset 0 -2px 4px rgba(15, 23, 42, 0.2);
+}
+
+body[data-theme="taipei-nocturne"] .piano-white-key.active-rh {
+  background: linear-gradient(180deg, #fbcfe8 0%, #f472b6 60%, #e11d48 100%);
+  box-shadow: 0 0 18px rgba(244, 114, 182, 0.7), inset 0 -2px 4px rgba(15, 23, 42, 0.2);
+}
+
+body[data-theme="taipei-nocturne"] .piano-black-key.active-lh {
+  background: linear-gradient(180deg, #2dd4bf 0%, #0d9488 100%);
+  box-shadow: 0 0 18px rgba(45, 212, 191, 0.85);
+}
+
+body[data-theme="taipei-nocturne"] .piano-black-key.active-rh {
+  background: linear-gradient(180deg, #f472b6 0%, #be123c 100%);
+  box-shadow: 0 0 18px rgba(244, 114, 182, 0.85);
+}
+
+body[data-theme="taipei-nocturne"] #playPauseBtn {
+  background-image: linear-gradient(to right, #f472b6, #fb7185, #fbbf24);
+  box-shadow: 0 10px 25px -6px rgba(244, 114, 182, 0.35);
+}
+
+body[data-theme="taipei-nocturne"] #playheadCursor {
+  background: linear-gradient(to bottom, rgba(244, 114, 182, 0.18), rgba(45, 212, 191, 0.12), rgba(45, 212, 191, 0.18));
+  border-color: rgba(244, 114, 182, 0.45);
+}
+
+body[data-theme="taipei-nocturne"] input[type="range"]::-webkit-slider-thumb {
+  background: #f472b6;
+  box-shadow: 0 0 10px rgba(244, 114, 182, 0.65);
+}

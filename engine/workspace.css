@@ -1,0 +1,423 @@
+/* =========================================================================
+   Open Piano Studio — Neutral Monochrome + Musical Semantic Color System
+   Modeled after:
+     • Light Mode: ChatGPT / Grok / DeepSeek / Zed (#ffffff, #f9f9f9, #e5e7eb, #0d0d0d)
+     • Dark Mode:  Gemini / Antigravity (#131314, #1b1b1e, #242528, #e8eaed)
+   Color is reserved strictly for musical meaning (RH Melody, LH Harmony, Pedal)
+   and calm interactive focus.
+   ========================================================================= */
+
+:root,
+body[data-ui-theme="dark"] {
+  --bg-app: #131314;
+  --bg-sidebar: #1b1b1e;
+  --bg-surface: #1e1f22;
+  --bg-well: #151619;
+  --bg-elevated: #28292e;
+  --bg-input: #1b1c20;
+  --bg-hover: rgba(255, 255, 255, 0.06);
+  --bg-active: rgba(255, 255, 255, 0.10);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text-primary: #e8eaed;
+  --text-secondary: #9aa0a6;
+  --text-muted: #70757e;
+
+  --accent-primary: #8ab4f8;
+  --accent-soft: rgba(138, 180, 248, 0.14);
+  --btn-primary-bg: #e8eaed;
+  --btn-primary-hover: #ffffff;
+  --btn-primary-text: #131314;
+
+  --bubble-user-bg: #282a2f;
+  --bubble-user-text: #e8eaed;
+  --splitter-hover: rgba(138, 180, 248, 0.55);
+  --shadow-composer: 0 8px 28px -8px rgba(0, 0, 0, 0.55);
+
+  /* Musical semantics (Dark) */
+  --rh-bg: rgba(245, 158, 11, 0.14);
+  --rh-bg-hover: rgba(245, 158, 11, 0.22);
+  --rh-bg-active: rgba(245, 158, 11, 0.32);
+  --rh-bg-strike: #f59e0b;
+  --rh-border: rgba(245, 158, 11, 0.34);
+  --rh-text: #fcd34d;
+  --rh-strike-text: #131314;
+
+  --lh-bg: rgba(96, 165, 250, 0.13);
+  --lh-bg-hover: rgba(96, 165, 250, 0.22);
+  --lh-bg-active: rgba(96, 165, 250, 0.30);
+  --lh-bg-strike: #60a5fa;
+  --lh-border: rgba(96, 165, 250, 0.34);
+  --lh-text: #93c5fd;
+  --lh-strike-text: #0b1220;
+
+  --pedal-text: #34d399;
+  --pedal-bg: rgba(52, 211, 153, 0.12);
+  --pedal-border: rgba(52, 211, 153, 0.32);
+
+  /* Standard Grand Staff engraving (Dark) */
+  --staff-ink: #e8eaed;
+  --staff-line: rgba(232, 234, 237, 0.28);
+  --staff-rh: #e8eaed;
+  --staff-lh: #c4c9d4;
+}
+
+body[data-ui-theme="light"] {
+  --bg-app: #ffffff;
+  --bg-sidebar: #f9f9f9;
+  --bg-surface: #ffffff;
+  --bg-well: #f4f4f5;
+  --bg-elevated: #f3f4f6;
+  --bg-input: #ffffff;
+  --bg-hover: rgba(13, 13, 13, 0.045);
+  --bg-active: rgba(13, 13, 13, 0.08);
+  --border-subtle: #e5e7eb;
+  --border-strong: #d1d5db;
+
+  --text-primary: #0d0d0d;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+
+  --accent-primary: #1a73e8;
+  --accent-soft: rgba(26, 115, 232, 0.10);
+  --btn-primary-bg: #0d0d0d;
+  --btn-primary-hover: #27272a;
+  --btn-primary-text: #ffffff;
+
+  --bubble-user-bg: #e8f0fe;
+  --bubble-user-text: #0d0d0d;
+  --splitter-hover: rgba(26, 115, 232, 0.45);
+  --shadow-composer: 0 4px 20px -4px rgba(0, 0, 0, 0.08);
+
+  /* Musical semantics (Light — crisp, high contrast on white/zinc) */
+  --rh-bg: #fffbeb;
+  --rh-bg-hover: #fef3c7;
+  --rh-bg-active: #fde68a;
+  --rh-bg-strike: #d97706;
+  --rh-border: #fcd34d;
+  --rh-text: #92400e;
+  --rh-strike-text: #ffffff;
+
+  --lh-bg: #eff6ff;
+  --lh-bg-hover: #dbeafe;
+  --lh-bg-active: #bfdbfe;
+  --lh-bg-strike: #2563eb;
+  --lh-border: #93c5fd;
+  --lh-text: #1e40af;
+  --lh-strike-text: #ffffff;
+
+  --pedal-text: #047857;
+  --pedal-bg: #ecfdf5;
+  --pedal-border: #a7f3d0;
+
+  /* Standard Grand Staff engraving (Light — classic black ink on white paper) */
+  --staff-ink: #111111;
+  --staff-line: rgba(17, 17, 17, 0.38);
+  --staff-rh: #111111;
+  --staff-lh: #27272a;
+}
+
+/* Crisp neutral workspace base */
+body.workspace-modern {
+  background-color: var(--bg-app);
+  background-image: none;
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}
+
+/* Keep Taipei Nocturne subtle and never clash with Light Mode */
+body.workspace-modern[data-theme="taipei-nocturne"][data-ui-theme="dark"] {
+  background-color: #141218;
+  background-image: none;
+}
+
+/* Semantic Surfaces */
+.ws-sidebar {
+  background-color: var(--bg-sidebar);
+  border-color: var(--border-subtle);
+  color: var(--text-primary);
+}
+.ws-topbar {
+  background-color: var(--bg-app);
+  border-color: var(--border-subtle);
+}
+.ws-chat-pane {
+  background-color: var(--bg-sidebar);
+  border-color: var(--border-subtle);
+  color: var(--text-primary);
+}
+.ws-card,
+body.workspace-modern .glass-panel {
+  background: var(--bg-surface);
+  backdrop-filter: none;
+  border: 1px solid var(--border-subtle);
+  box-shadow: none;
+  color: var(--text-primary);
+}
+.ws-well {
+  background-color: var(--bg-well);
+  border: 1px solid var(--border-subtle);
+}
+.ws-elevated {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+.ws-divider {
+  border-color: var(--border-subtle);
+}
+
+.ws-text-primary { color: var(--text-primary); }
+.ws-text-secondary { color: var(--text-secondary); }
+.ws-text-muted { color: var(--text-muted); }
+.ws-text-rh { color: var(--rh-text); }
+.ws-text-lh { color: var(--lh-text); }
+
+/* Primary Monochrome CTA (ChatGPT / Grok / Gemini style) */
+.ws-btn-primary {
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  transition: background-color 120ms ease, transform 80ms ease;
+  cursor: pointer;
+}
+.ws-btn-primary:hover {
+  background-color: var(--btn-primary-hover);
+}
+.ws-btn-secondary {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  transition: background-color 120ms ease, border-color 120ms ease;
+  cursor: pointer;
+}
+.ws-btn-secondary:hover {
+  background-color: var(--bg-hover);
+  border-color: var(--border-strong);
+}
+
+/* Active pill highlight (calm Gemini/Antigravity blue) */
+.ws-pill-active {
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+/* Musical Note Pills (Beat Ribbon) */
+.ws-pill-rh {
+  background-color: var(--rh-bg);
+  border-color: var(--rh-border);
+  color: var(--rh-text);
+}
+.ws-pill-rh:hover { background-color: var(--rh-bg-hover); }
+.ws-pill-rh.is-active { background-color: var(--rh-bg-active); }
+.ws-pill-rh.is-strike {
+  background-color: var(--rh-bg-strike);
+  border-color: var(--rh-bg-strike);
+  color: var(--rh-strike-text);
+  transform: scale(1.02);
+}
+
+.ws-pill-lh {
+  background-color: var(--lh-bg);
+  border-color: var(--lh-border);
+  color: var(--lh-text);
+}
+.ws-pill-lh:hover { background-color: var(--lh-bg-hover); }
+.ws-pill-lh.is-active { background-color: var(--lh-bg-active); }
+.ws-pill-lh.is-strike {
+  background-color: var(--lh-bg-strike);
+  border-color: var(--lh-bg-strike);
+  color: var(--lh-strike-text);
+  transform: scale(1.02);
+}
+
+.ws-badge-lh {
+  background-color: var(--lh-bg);
+  border: 1px solid var(--lh-border);
+  color: var(--lh-text);
+}
+.ws-badge-rh {
+  background-color: var(--rh-bg);
+  border: 1px solid var(--rh-border);
+  color: var(--rh-text);
+}
+.ws-rest-slot {
+  border-color: var(--border-subtle);
+  color: var(--text-muted);
+  opacity: 0.65;
+}
+
+/* Interactive Icon Buttons */
+.ws-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  border-radius: 0.5rem;
+  color: var(--text-secondary);
+  background: transparent;
+  transition: background-color 120ms ease, color 120ms ease;
+  cursor: pointer;
+}
+.ws-icon-btn:hover {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+}
+.ws-icon-btn.is-active {
+  background-color: var(--bg-active);
+  color: var(--text-primary);
+}
+
+/* Center Workspace Tabs (Zed / Antigravity style) */
+.ws-tab-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  border-radius: 0.5rem;
+  transition: background-color 120ms ease, color 120ms ease;
+  cursor: pointer;
+}
+.ws-tab-btn:hover {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+}
+.ws-tab-btn.is-active {
+  color: var(--text-primary);
+  background-color: var(--bg-active);
+}
+
+/* Resizable Pane Splitters */
+.ws-splitter {
+  width: 5px;
+  cursor: col-resize;
+  background: transparent;
+  position: relative;
+  flex-shrink: 0;
+  z-index: 20;
+}
+.ws-splitter::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 2px;
+  width: 1px;
+  background: var(--border-subtle);
+  transition: background-color 140ms ease, width 140ms ease;
+}
+.ws-splitter:hover::after,
+.ws-splitter.is-dragging::after {
+  background: var(--splitter-hover);
+  width: 2px;
+  left: 1.5px;
+}
+
+/* Floating Pill Chat Composer (ChatGPT / Grok / Gemini / DeepSeek) */
+.ws-composer {
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-strong);
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow-composer);
+  transition: border-color 150ms ease;
+}
+.ws-composer:focus-within {
+  border-color: var(--accent-primary);
+}
+
+.ws-user-bubble {
+  background-color: var(--bubble-user-bg);
+  color: var(--bubble-user-text);
+  border-radius: 1.1rem 1.1rem 0.25rem 1.1rem;
+}
+
+/* Sidebar Nav Item */
+.ws-nav-item {
+  border-radius: 0.55rem;
+  color: var(--text-secondary);
+  transition: background-color 120ms ease, color 120ms ease;
+}
+.ws-nav-item:hover {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+}
+.ws-nav-item.is-active {
+  background-color: var(--bg-active);
+  color: var(--text-primary);
+}
+
+/* Playhead & Range Slider harmonization */
+body.workspace-modern #playheadCursor {
+  background: var(--accent-soft);
+  border-color: var(--accent-primary);
+}
+body.workspace-modern input[type="range"] {
+  background: var(--border-strong);
+}
+body.workspace-modern input[type="range"]::-webkit-slider-thumb {
+  background: var(--btn-primary-bg);
+  border: 2px solid var(--bg-surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Piano Keyboard Frame */
+body.workspace-modern #pianoKeyboard {
+  background-color: #18181b;
+  border-top: 3px solid var(--border-strong);
+}
+
+/* Slim Scrollbars */
+.ws-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.ws-scroll::-webkit-scrollbar-track { background: transparent; }
+.ws-scroll::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+.ws-scroll::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+/* Print / PDF Sheet Music Mode (Clean black-on-white Grand Staff output) */
+@media print {
+  #songSidebar,
+  #sidebarSplitter,
+  #chatSplitter,
+  #historyPanel,
+  .ws-topbar,
+  #wsTabStage,
+  #wsTabComments,
+  #scorePrintBtn,
+  #scoreViewStaffBtn,
+  #scoreViewGridBtn {
+    display: none !important;
+  }
+  body,
+  #studioStagePane,
+  #wsTabScore,
+  .ws-card {
+    background: #ffffff !important;
+    color: #111111 !important;
+    border-color: transparent !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+  :root,
+  body[data-ui-theme="dark"],
+  body[data-ui-theme="light"] {
+    --staff-ink: #111111;
+    --staff-line: rgba(17, 17, 17, 0.45);
+    --staff-rh: #111111;
+    --staff-lh: #111111;
+    --accent-primary: #111111;
+    --bg-surface: #ffffff;
+  }
+  .staff-system-svg {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

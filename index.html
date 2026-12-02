@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open Piano Studio — AI Music Creator &amp; Practice Workspace</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            studio: {
+              bg: '#0d0f13',
+              panel: '#14171e',
+              card: '#1a1e28',
+              border: '#262b38',
+            },
+            lh: {
+              DEFAULT: '#38bdf8',
+              deep: '#6366f1',
+            },
+            rh: {
+              DEFAULT: '#fbbf24',
+              deep: '#f97316',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- STUDIO_CSS -->
+  <link rel="stylesheet" href="engine/studio.css" />
+  <link rel="stylesheet" href="engine/workspace.css" />
+  <!-- /STUDIO_CSS -->
+</head>
+<body class="workspace-modern min-h-screen antialiased selection:bg-amber-400/30 selection:text-amber-200" data-ui-theme="dark">
+
+  <!-- MODERN CONFIGURABLE 3-PANE WORKSPACE (Zed / Antigravity / ChatGPT Hybrid)
+       Default: Left Library Rail | Center Piano Roll & Score | Right AI Chatbox
+       Configurable: Chatbox docks Right or Left, Resizable Splitters, Dark / Light UI -->
+  <div class="w-full min-h-screen xl:h-screen flex flex-col xl:flex-row xl:overflow-hidden">
+
+    <!-- PANE 1: LEFT LIBRARY & CONVERSATIONS SIDEBAR (ChatGPT / Gemini / Antigravity style) -->
+    <aside id="songSidebar" class="ws-sidebar flex flex-col w-full xl:w-[260px] shrink-0 border-b xl:border-b-0 xl:border-r max-h-64 xl:max-h-none xl:h-screen transition-colors" style="order: 1;">
+      <!-- Brand + Collapse -->
+      <div class="h-12 px-3 flex items-center justify-between gap-2 shrink-0 border-b" style="border-color: var(--border-subtle);">
+        <div class="flex items-center gap-2 min-w-0">
+          <div class="w-7 h-7 rounded-lg bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center text-slate-950 shrink-0 shadow-sm">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+              <path d="M9 18V5l12-2v13"></path>
+              <circle cx="6" cy="18" r="3"></circle>
+              <circle cx="18" cy="16" r="3"></circle>
+            </svg>
+          </div>
+          <span class="text-sm font-bold tracking-tight truncate">Open Piano</span>
+        </div>
+        <button id="foldSidebarInsideBtn" type="button" class="ws-icon-btn p-1.5" title="Collapse sidebar">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- New Creation / Upload MIDI + Search -->
+      <div class="p-2.5 flex flex-col gap-2 shrink-0">
+        <button id="uploadMidiBtn" type="button" class="ws-card w-full px-3 py-2 rounded-xl hover:border-amber-400/50 text-xs font-semibold flex items-center justify-center gap-2 cursor-pointer transition shadow-xs" title="Upload any .mid file to start a new conversation &amp; generate 10 variations">
+          <svg class="w-3.5 h-3.5 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg>
+          <span>New Creation · Upload MIDI</span>
+        </button>
+        <input id="midiFileInput" type="file" accept=".mid,.midi" class="hidden" />
+
+        <div class="relative">
+          <svg class="w-3.5 h-3.5 ws-text-muted absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <input id="sidebarSearchInput" type="text" placeholder="Search songs &amp; sessions..." class="w-full pl-8 pr-2.5 py-1.5 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-amber-400/60" style="background: var(--bg-input); border: 1px solid var(--border-subtle); color: var(--text-primary);" />
+        </div>
+      </div>
+
+      <!-- Scrollable Conversations & Library List -->
+      <div id="songSidebarList" class="ws-scroll flex flex-col gap-0.5 flex-1 overflow-y-auto px-2 pb-2">
+        <!-- Populated dynamically by JS -->
+      </div>
+
+      <!-- Bottom Account & Workspace Settings Footer (Ready for future Accounts / Users) -->
+      <div class="p-2 border-t shrink-0 flex items-center justify-between gap-1" style="border-color: var(--border-subtle);">
+        <button id="accountProfileBtn" type="button" class="ws-nav-item flex-1 min-w-0 flex items-center gap-2.5 px-2 py-1.5 text-left cursor-pointer" title="Creator Profile &amp; Workspace Settings">
+          <div id="accountAvatarInitials" class="w-7 h-7 rounded-full bg-gradient-to-br from-amber-400/25 to-sky-500/25 border border-amber-400/40 text-amber-400 font-bold text-[11px] flex items-center justify-center shrink-0">GP</div>
+          <div class="min-w-0">
+            <div id="accountDisplayName" class="text-xs font-semibold truncate ws-text-primary">Guest Pianist</div>
+            <div id="accountSubLabel" class="text-[10px] ws-text-muted truncate">@creator · Local Studio</div>
+          </div>
+        </button>
+        <button id="workspaceSettingsBtn" type="button" class="ws-icon-btn p-2 shrink-0" title="Workspace Layout &amp; Appearance Settings">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          </svg>
+        </button>
+      </div>
+    </aside>
+
+    <!-- RESIZABLE SPLITTER: LEFT SIDEBAR <-> CENTER -->
+    <div id="sidebarSplitter" class="ws-splitter hidden xl:block" style="order: 1;" title="Drag to resize · Double-click to reset"></div>
+
+    <!-- PANE 2: CENTER WORKSPACE (Zed Style: Piano Roll, Score & Comments are ALWAYS Center) -->
+    <div id="studioStagePane" class="flex-1 min-w-0 flex flex-col xl:h-screen xl:overflow-hidden" style="order: 2;">
+
+      <!-- TOP WORKSPACE BAR (Antigravity / Zed Breadcrumb + Tabs + Quick Controls) -->
+      <header class="ws-topbar h-12 px-3 border-b flex items-center justify-between gap-2 shrink-0">
+        <!-- Left: Sidebar Toggle + Song Breadcrumb -->
+        <div class="flex items-center gap-2 min-w-0">
+          <button id="sidebarToggleBtn" type="button" class="ws-icon-btn p-1.5 shrink-0" title="Toggle Library Sidebar">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/>
+            </svg>
+          </button>
+
+          <label class="flex xl:hidden items-center gap-1 px-2 py-1 rounded-lg ws-elevated text-xs">
+            <select id="songSwitcher" class="bg-transparent text-amber-400 font-semibold focus:outline-none cursor-pointer max-w-[140px]"></select>
+          </label>
+
+          <div class="hidden sm:flex items-center gap-1.5 min-w-0">
+            <h1 class="text-sm font-semibold truncate ws-text-primary flex items-center gap-1.5">
+              <span id="songTitle">Piano Practice Studio</span>
+              <span id="songSubtitle" class="text-xs font-normal ws-text-muted hidden 2xl:inline"></span>
+            </h1>
+            <span id="songArtist" class="text-xs ws-text-muted hidden lg:inline truncate"></span>
+          </div>
+
+          <span class="hidden md:inline-flex items-center gap-1.5 text-[11px] font-semibold px-2.5 py-0.5 rounded-full ws-elevated ws-text-primary shrink-0">
+            <span class="w-1.5 h-1.5 rounded-full" style="background: var(--accent-primary);"></span>
+            <span id="keySigBadge">1 = G</span>
+          </span>
+          <button id="notationModeBtn" type="button" class="ws-pill-active px-2 py-0.5 rounded-full font-mono text-[11px] font-bold cursor-pointer transition shrink-0" title="Numbered Notation (1–7 relative to key) · Click for ABC">
+            1–7
+          </button>
+          <span id="colorShiftBadge" class="hidden inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-violet-500/15 text-violet-400 border border-violet-400/30 shrink-0">
+            ✦ Shift
+          </span>
+        </div>
+
+        <!-- Center: Zed/Antigravity Mode Tabs (Stage | Score | Comments) -->
+        <nav class="flex items-center gap-1 shrink-0" aria-label="Workspace Views">
+          <button type="button" data-ws-tab="stage" class="ws-tab-btn is-active">
+            <span>Stage</span>
+          </button>
+          <button type="button" data-ws-tab="score" class="ws-tab-btn">
+            <span>Score</span>
+          </button>
+          <button type="button" data-ws-tab="comments" class="ws-tab-btn">
+            <span>Comments</span>
+            <span id="commentsTabCount" class="hidden font-mono text-[10px] px-1.5 py-0.2 rounded-full bg-amber-500/20 text-amber-400">0</span>
+          </button>
+        </nav>
+
+        <!-- Right: Compact Telemetry + Theme + Chat Toggle -->
+        <div class="flex items-center gap-1.5 shrink-0">
+          <div class="hidden lg:flex items-center gap-2 px-2.5 py-1 rounded-lg ws-elevated text-[11px] font-mono">
+            <span class="ws-text-muted">Bar <b id="barCounter" class="ws-text-primary">01 / 01</b></span>
+            <span class="ws-text-muted">·</span>
+            <span id="dynamicBadge" class="font-serif italic font-bold text-amber-400">mf</span>
+            <span class="ws-text-muted">·</span>
+            <span class="ws-text-muted">B<b id="beatCounter" class="text-sky-400">1</b></span>
+            <span id="ritBadge" class="hidden text-amber-400 font-serif italic">rit.</span>
+          </div>
+
+          <button id="uiThemeToggleBtn" type="button" class="ws-icon-btn p-1.5" title="Toggle Dark / Light Appearance">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
+
+          <button id="historyToggleBtn" type="button" class="ws-icon-btn px-2.5 py-1.5 text-xs font-semibold border" style="border-color: var(--border-subtle);" title="Toggle AI Chatbox Sidebar">
+            <svg class="w-3.5 h-3.5 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span class="hidden sm:inline">AI Chat</span>
+            <span id="historyVersionBadge" class="font-mono text-[10px] px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-400">v1 / 1</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- SCROLLABLE CENTER CANVAS BODY -->
+      <div class="ws-scroll flex-1 overflow-y-auto">
+
+        <!-- TAB 1: PRACTICE STAGE (Piano Roll Beat Ribbon + Interactive Keyboard + Transport) -->
+        <div id="wsTabStage" class="w-full max-w-6xl mx-auto px-3 sm:px-4 py-3 flex flex-col gap-3">
+
+          <!-- 1. CLICKABLE SECTION SONG MAP -->
+          <nav class="glass-panel rounded-xl p-1.5" aria-label="Song Sections">
+            <div id="sectionMap" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+              <!-- Populated dynamically by JS -->
+            </div>
+          </nav>
+
+          <!-- MULTI-INSTRUMENT STEM MIXER (Auto-appears when MIDI has Strings / Guitar / Bass / Drums) -->
+          <div id="stemMixerBar" class="hidden glass-panel rounded-xl px-3 py-2 flex flex-wrap items-center justify-between gap-2">
+            <span class="text-[11px] font-semibold uppercase tracking-wider ws-text-muted">Instrument Stems</span>
+            <div id="stemMixerPills" class="flex flex-wrap items-center gap-1.5"></div>
+          </div>
+
+          <!-- 2. ANCHOR-STEP BEAT RIBBON (MAIN STAGE) -->
+          <main class="glass-panel rounded-2xl p-3 sm:p-4 flex flex-col gap-3">
+            <!-- Legend & Inspector Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="inline-flex items-center gap-1.5 text-amber-400 font-medium">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-gradient-to-r from-amber-400 to-orange-500"></span>
+                  RH Melody / Chords (↑ · ↓ · =)
+                </span>
+                <span class="inline-flex items-center gap-1.5 text-sky-400 font-medium">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-gradient-to-r from-sky-400 to-indigo-500"></span>
+                  LH Anchor (Arpeggio / Octaves)
+                </span>
+                <span class="inline-flex items-center gap-1.5 text-violet-400 font-medium">
+                  <span class="px-1.5 py-0.2 rounded bg-violet-500/20 border border-violet-400/35 text-[10px] font-bold">♯/♭</span>
+                  Black Key
+                </span>
+              </div>
+              <div id="noteInspector" class="text-[11px] sm:text-xs ws-text-secondary ws-elevated px-2.5 py-1 rounded-lg">
+                Tip: Click any note pill or piano key to audition &amp; inspect.
+              </div>
+            </div>
+
+            <!-- Current Bar + Next Bar (Lookahead) Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-3">
+              <!-- Current Bar -->
+              <section class="lg:col-span-7 ws-well rounded-xl p-3 flex flex-col gap-2.5 relative overflow-hidden">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="ws-badge-rh text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md">Now</span>
+                    <span id="currentBarLabel" class="text-xs font-semibold ws-text-primary">Bar 1</span>
+                  </div>
+                  <span id="currentLyricCue" class="text-xs ws-text-muted italic truncate max-w-[55%]"></span>
+                </div>
+
+                <!-- 8-Beat Timeline Container -->
+                <div class="ws-card relative rounded-xl p-2.5">
+                  <div id="playheadCursor" class="pointer-events-none absolute top-0 bottom-0 w-[12.5%] border-x rounded-lg transition-all duration-100 ease-out z-0" style="left: 0%;"></div>
+
+                  <div class="grid grid-cols-8 gap-1 text-center mb-2 relative z-10">
+                    <div class="beat-header font-mono text-xs font-bold ws-text-primary py-0.5 rounded" data-beat="0">1</div>
+                    <div class="beat-header font-mono text-[11px] ws-text-muted py-0.5 rounded" data-beat="1">&amp;</div>
+                    <div class="beat-header font-mono text-xs font-bold ws-text-primary py-0.5 rounded" data-beat="2">2</div>
+                    <div class="beat-header font-mono text-[11px] ws-text-muted py-0.5 rounded" data-beat="3">&amp;</div>
+                    <div class="beat-header font-mono text-xs font-bold ws-text-primary py-0.5 rounded" data-beat="4">3</div>
+                    <div class="beat-header font-mono text-[11px] ws-text-muted py-0.5 rounded" data-beat="5">&amp;</div>
+                    <div class="beat-header font-mono text-xs font-bold ws-text-primary py-0.5 rounded" data-beat="6">4</div>
+                    <div class="beat-header font-mono text-[11px] ws-text-muted py-0.5 rounded" data-beat="7">&amp;</div>
+                  </div>
+
+                  <div class="relative z-10 mb-2">
+                    <div class="text-[10px] font-semibold uppercase tracking-wider ws-text-rh mb-1 flex items-center justify-between">
+                      <span>Right Hand · Melody</span>
+                      <span id="rhMuteTag" class="hidden text-[10px] ws-text-muted font-normal">(Muted)</span>
+                    </div>
+                    <div id="currentRhLane" class="grid grid-cols-8 gap-1 min-h-[54px] items-center relative"></div>
+                  </div>
+
+                  <div class="border-t ws-divider my-1.5"></div>
+
+                  <div class="relative z-10">
+                    <div class="flex items-center justify-between mb-1">
+                      <div class="flex items-center gap-2">
+                        <span class="text-[10px] font-semibold uppercase tracking-wider ws-text-lh">Left Hand · Harmony</span>
+                        <span id="currentChordBadge" class="ws-badge-lh font-mono text-xs font-bold px-2 py-0.5 rounded-md">1</span>
+                        <span id="lhMuteTag" class="hidden text-[10px] ws-text-muted font-normal">(Muted)</span>
+                      </div>
+                      <span id="lhPatternTag" class="text-[10px] ws-text-muted font-medium truncate max-w-[55%]"></span>
+                    </div>
+                    <div id="currentLhLane" class="grid grid-cols-8 gap-1 min-h-[46px] items-center relative"></div>
+                  </div>
+                </div>
+
+                <!-- Live Sustain Pedal Bar -->
+                <div class="ws-card flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg">
+                  <div class="flex items-center gap-2">
+                    <span class="text-[10px] font-bold uppercase tracking-wider ws-text-muted">Sustain Pedal</span>
+                    <span id="pedalStatusText" class="text-xs font-medium" style="color: var(--pedal-text);">Clean Change · Hold Bar</span>
+                  </div>
+                  <div class="flex items-center gap-1.5 w-36 sm:w-44">
+                    <span class="text-[10px] font-mono ws-text-muted">Lift</span>
+                    <div class="flex-1 h-2 ws-elevated rounded-full overflow-hidden p-0.5">
+                      <div id="pedalVisualBar" class="h-full w-full rounded-full bg-emerald-500 origin-bottom transition-opacity duration-200"></div>
+                    </div>
+                    <span class="text-[10px] font-mono ws-text-muted">Hold</span>
+                  </div>
+                </div>
+              </section>
+
+              <!-- Next Bar (Lookahead) -->
+              <section class="lg:col-span-5 ws-well rounded-xl p-3 flex flex-col gap-2.5 opacity-85 hover:opacity-100 transition-opacity">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="ws-elevated text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md ws-text-secondary">Next</span>
+                    <span id="nextBarLabel" class="text-xs font-semibold ws-text-secondary">Bar 2</span>
+                  </div>
+                  <span id="nextChordBadge" class="ws-badge-lh font-mono text-xs font-bold px-2 py-0.5 rounded-md">4</span>
+                </div>
+
+                <div class="ws-card rounded-xl p-2.5 flex-1 flex flex-col justify-between">
+                  <div class="grid grid-cols-8 gap-1 text-center mb-2">
+                    <div class="font-mono text-[11px] font-semibold ws-text-secondary">1</div>
+                    <div class="font-mono text-[10px] ws-text-muted">&amp;</div>
+                    <div class="font-mono text-[11px] font-semibold ws-text-secondary">2</div>
+                    <div class="font-mono text-[10px] ws-text-muted">&amp;</div>
+                    <div class="font-mono text-[11px] font-semibold ws-text-secondary">3</div>
+                    <div class="font-mono text-[10px] ws-text-muted">&amp;</div>
+                    <div class="font-mono text-[11px] font-semibold ws-text-secondary">4</div>
+                    <div class="font-mono text-[10px] ws-text-muted">&amp;</div>
+                  </div>
+
+                  <div class="mb-2">
+                    <div class="text-[10px] font-medium uppercase tracking-wider ws-text-rh opacity-75 mb-1">RH Lookahead</div>
+                    <div id="nextRhLane" class="grid grid-cols-8 gap-1 min-h-[54px] items-center"></div>
+                  </div>
+
+                  <div class="border-t ws-divider my-1.5"></div>
+
+                  <div>
+                    <div class="text-[10px] font-medium uppercase tracking-wider ws-text-lh opacity-75 mb-1">LH Lookahead</div>
+                    <div id="nextLhLane" class="grid grid-cols-8 gap-1 min-h-[46px] items-center"></div>
+                  </div>
+                </div>
+
+                <div class="text-[11px] ws-text-muted flex items-center justify-between px-1">
+                  <span id="nextTipText" class="truncate"></span>
+                  <button id="jumpNextBtn" class="font-semibold shrink-0 ml-2 cursor-pointer" style="color: var(--accent-primary);">Jump →</button>
+                </div>
+              </section>
+            </div>
+          </main>
+
+          <!-- 3. INTERACTIVE DYNAMIC-RANGE PIANO KEYBOARD -->
+          <section class="glass-panel rounded-2xl p-3 sm:p-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <div class="flex items-center gap-2.5">
+                <span class="text-xs font-bold uppercase tracking-wider ws-text-secondary">Interactive Keyboard</span>
+                <span id="keyboardRangeLabel" class="text-[11px] ws-text-muted font-mono">A1 — A5</span>
+                <button id="jianpuToggleBtn" type="button" class="px-2.5 py-1 rounded-lg bg-slate-900/80 border border-slate-700/70 text-slate-400 hover:text-slate-200 text-[11px] font-semibold transition cursor-pointer">
+                  1-7 Jianpu: OFF
+                </button>
+              </div>
+              <div class="flex flex-wrap items-center gap-3 text-[11px] ws-text-muted">
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-violet-400 ring-2 ring-violet-400/30"></span>
+                  <span id="landmarkLegend">Key Signature Landmark</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-sky-400"></span>
+                  LH Active
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-amber-400"></span>
+                  RH Active
+                </span>
+              </div>
+            </div>
+
+            <div class="w-full overflow-x-auto pb-1">
+              <div id="pianoKeyboard" class="relative select-none mx-auto h-36 sm:h-40 min-w-[680px] w-full rounded-b-xl overflow-hidden bg-slate-950 p-1 pt-0 border-t-4 border-slate-800"></div>
+            </div>
+          </section>
+
+          <!-- 4. TRANSPORT & PRACTICE CONTROLS -->
+          <footer class="glass-panel rounded-2xl px-4 py-3 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <button id="playPauseBtn" class="ws-btn-primary inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl font-semibold text-sm active:scale-95 min-w-[104px]" title="Play / Pause (Spacebar)">
+                <svg id="playIcon" class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <svg id="pauseIcon" class="w-4 h-4 fill-current hidden" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                <span id="playBtnText">Play</span>
+              </button>
+
+              <button id="restartBtn" class="ws-btn-secondary p-2 rounded-xl active:scale-95" title="Restart Song">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>
+                </svg>
+              </button>
+
+              <div class="ws-elevated inline-flex items-center rounded-xl p-0.5">
+                <button id="stepBackBtn" class="ws-icon-btn px-3 py-1.5 text-xs font-semibold">← Step</button>
+                <div class="w-px h-4" style="background: var(--border-subtle);"></div>
+                <button id="stepFwdBtn" class="ws-icon-btn px-3 py-1.5 text-xs font-semibold">Step →</button>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="ws-elevated inline-flex items-center rounded-xl p-1 text-xs font-semibold" role="group" aria-label="Practice Mode">
+                <button data-mode="both" class="practice-mode-btn ws-tab-btn is-active">Both</button>
+                <button data-mode="lh" class="practice-mode-btn ws-tab-btn">LH</button>
+                <button data-mode="rh" class="practice-mode-btn ws-tab-btn">RH</button>
+              </div>
+
+              <button id="loopSectionBtn" class="ws-btn-secondary px-3 py-2 rounded-xl text-xs font-semibold flex items-center gap-1.5">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/>
+                  <path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/>
+                </svg>
+                <span>Loop</span>
+              </button>
+
+              <button id="pedalToggleBtn" class="px-3 py-2 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer" style="background: var(--pedal-bg); border: 1px solid var(--pedal-border); color: var(--pedal-text);">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                <span>Pedal: ON</span>
+              </button>
+            </div>
+
+            <div class="ws-elevated flex items-center gap-3 rounded-xl px-3 py-2">
+              <div class="flex flex-col">
+                <span class="text-[10px] uppercase tracking-wider ws-text-muted font-semibold leading-none">Tempo</span>
+                <span id="tempoReadout" class="font-mono text-xs font-bold ws-text-primary mt-0.5">100% · 72 BPM</span>
+              </div>
+              <input id="tempoSlider" type="range" min="40" max="125" step="5" value="100" class="w-24 sm:w-28" aria-label="Tempo percentage" />
+            </div>
+          </footer>
+        </div>
+
+        <!-- TAB 2: STANDARD GRAND STAFF SHEET MUSIC & BAR GRID -->
+        <div id="wsTabScore" class="hidden w-full max-w-6xl mx-auto px-3 sm:px-4 py-4 flex flex-col gap-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-sm font-bold ws-text-primary">Standard Piano Score (Grand Staff · 五线谱)</h2>
+              <p id="scoreEditorMeta" class="text-xs ws-text-muted mt-0.5">Click any measure to jump directly to it in Practice Stage.</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="ws-elevated inline-flex items-center rounded-lg p-0.5 text-xs font-semibold">
+                <button id="scoreViewStaffBtn" type="button" class="ws-tab-btn is-active">Grand Staff</button>
+                <button id="scoreViewGridBtn" type="button" class="ws-tab-btn">Bar Grid</button>
+              </div>
+              <button id="scorePrintBtn" type="button" class="ws-btn-secondary px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1.5" title="Print or Save as PDF Sheet Music">
+                <span>Print / PDF</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="scoreGrandStaffView" class="flex flex-col gap-3">
+            <!-- Populated dynamically by PianoStudio.staffRenderer -->
+          </div>
+
+          <div id="scoreBarsGrid" class="hidden grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5">
+            <!-- Populated dynamically by WorkspaceShell -->
+          </div>
+        </div>
+
+        <!-- TAB 3: COMMENTS & PRACTICE NOTES (Foundation for future Accounts & Community) -->
+        <div id="wsTabComments" class="hidden w-full max-w-3xl mx-auto px-3 sm:px-4 py-4 flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-sm font-bold ws-text-primary">Comments &amp; Practice Notes</h2>
+              <p id="commentContextHint" class="text-xs ws-text-muted mt-0.5">Leave bar-tagged fingering tips or arrangement feedback.</p>
+            </div>
+          </div>
+
+          <form id="commentForm" class="ws-composer p-3 flex flex-col gap-2">
+            <textarea id="commentInput" rows="2" placeholder="Write a practice note or comment for the current bar &amp; version..." class="w-full bg-transparent text-xs ws-text-primary placeholder:opacity-50 focus:outline-none resize-none"></textarea>
+            <div class="flex items-center justify-between pt-1 border-t" style="border-color: var(--border-subtle);">
+              <span class="text-[10px] ws-text-muted">Saved locally · Account-ready schema</span>
+              <button type="submit" class="px-3.5 py-1.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs cursor-pointer transition">Post Note</button>
+            </div>
+          </form>
+
+          <div id="commentsList" class="flex flex-col gap-2.5">
+            <!-- Populated dynamically by WorkspaceShell -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- RESIZABLE SPLITTER: CENTER <-> CHAT SIDEBAR -->
+    <div id="chatSplitter" class="ws-splitter hidden xl:block" style="order: 3;" title="Drag to resize · Double-click to reset"></div>
+
+    <!-- PANE 3: AI CONVERSATION & VERSION CHATBOX (Default Right Sidebar like Zed; Configurable Left!) -->
+    <aside id="historyPanel" class="ws-chat-pane w-full xl:w-[380px] shrink-0 border-t xl:border-t-0 xl:border-l flex flex-col max-h-[460px] xl:max-h-none xl:h-screen" style="order: 4;">
+      <!-- Chat Header -->
+      <div class="h-12 px-3.5 border-b flex items-center justify-between gap-2 shrink-0" style="border-color: var(--border-subtle);">
+        <div class="flex items-center gap-2 min-w-0">
+          <span class="w-2 h-2 rounded-full bg-amber-400 shrink-0"></span>
+          <h2 id="chatSongTitle" class="text-xs font-bold ws-text-primary truncate">Song Conversation</h2>
+        </div>
+        <div class="flex items-center gap-1 shrink-0">
+          <button id="observabilityBtn" type="button" class="ws-icon-btn px-2 py-1 text-[11px] font-medium" title="Music Compiler Observability &amp; Linter Report">
+            Report
+          </button>
+          <button id="exportSongHistoryBtn" type="button" class="ws-icon-btn px-2 py-1 text-[11px] font-medium" title="Download song .js with full version history">
+            Export
+          </button>
+          <button id="resetLocalHistoryBtn" type="button" class="ws-icon-btn px-2 py-1 text-[11px] font-medium" title="Reset local browser edits">
+            Reset
+          </button>
+          <button id="chatDockToggleBtn" type="button" class="ws-icon-btn px-2 py-1 text-[11px] font-medium border" style="border-color: var(--border-subtle);" title="Move Chat Sidebar Left or Right">
+            ⇤ Left
+          </button>
+        </div>
+      </div>
+
+      <!-- Scrollable Conversation Thread -->
+      <div id="historyThread" class="ws-scroll flex-1 overflow-y-auto p-3.5 flex flex-col gap-3.5">
+        <!-- Populated dynamically by JS -->
+      </div>
+
+      <!-- Floating Pill Chatbot Composer (ChatGPT / Grok / Gemini / Antigravity style) -->
+      <div class="p-3 shrink-0">
+        <form id="songChatForm" class="ws-composer p-2.5 flex flex-col gap-2">
+          <input id="historyPromptInput" type="text" placeholder="Ask AI to arrange, reharmonize, transpose, or create..." class="w-full bg-transparent px-1.5 py-1 text-[13px] ws-text-primary placeholder:opacity-50 focus:outline-none" />
+          <div class="flex items-center justify-between gap-2 pt-1">
+            <div class="flex items-center gap-1.5">
+              <button id="composerAttachMidiBtn" type="button" class="ws-icon-btn w-7 h-7 rounded-full border" style="border-color: var(--border-subtle);" title="Upload MIDI file">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <button id="byokSettingsBtn" type="button" class="px-2.5 py-1 rounded-full bg-amber-500/15 hover:bg-amber-500/25 border border-amber-400/40 text-amber-300 text-[11px] font-semibold cursor-pointer transition" title="Configure DeepSeek / OpenAI-Compatible API Key">
+                Set Key
+              </button>
+            </div>
+            <button id="chatSendBtn" type="submit" class="ws-btn-primary w-8 h-8 rounded-full font-bold text-xs flex items-center justify-center shrink-0" title="Send prompt">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- WORKSPACE SETTINGS & ACCOUNT PROFILE MODAL (Configurable Layout, Theme & Future Account Stub) -->
+  <div id="workspaceSettingsModal" class="hidden fixed inset-0 z-50 bg-black/65 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="ws-card rounded-2xl w-full max-w-md p-5 flex flex-col gap-4 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 class="text-sm font-bold ws-text-primary">Workspace &amp; Account Settings</h3>
+          <p class="text-[11px] ws-text-muted mt-0.5">Configure layout docks, theme, and your creator profile.</p>
+        </div>
+        <button id="wsSettingsCloseBtn" type="button" class="ws-icon-btn px-2 py-1 text-sm">✕</button>
+      </div>
+
+      <!-- Chat Dock Position -->
+      <div class="flex flex-col gap-1.5">
+        <span class="text-[11px] font-semibold uppercase tracking-wider ws-text-muted">AI Chat Sidebar Position</span>
+        <div class="grid grid-cols-2 gap-2">
+          <button id="wsDockRightOpt" type="button" class="p-2.5 rounded-xl border border-amber-400 bg-amber-500/10 text-left cursor-pointer transition">
+            <div class="text-xs font-semibold ws-text-primary">Right Sidebar (Default)</div>
+            <div class="text-[10px] ws-text-muted mt-0.5">Zed / Cursor style · Piano Roll center</div>
+          </button>
+          <button id="wsDockLeftOpt" type="button" class="p-2.5 rounded-xl border border-slate-700/70 text-left cursor-pointer transition">
+            <div class="text-xs font-semibold ws-text-primary">Left Sidebar</div>
+            <div class="text-[10px] ws-text-muted mt-0.5">Antigravity style · Chat beside library</div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Appearance -->
+      <div class="flex flex-col gap-1.5">
+        <span class="text-[11px] font-semibold uppercase tracking-wider ws-text-muted">Appearance</span>
+        <div class="grid grid-cols-2 gap-2">
+          <button id="wsThemeDarkOpt" type="button" class="p-2.5 rounded-xl border border-amber-400 bg-amber-500/10 text-left cursor-pointer transition">
+            <div class="text-xs font-semibold ws-text-primary">Dark Studio</div>
+            <div class="text-[10px] ws-text-muted mt-0.5">Antigravity / Gemini neutral dark</div>
+          </button>
+          <button id="wsThemeLightOpt" type="button" class="p-2.5 rounded-xl border border-slate-700/70 text-left cursor-pointer transition">
+            <div class="text-xs font-semibold ws-text-primary">Crisp Light</div>
+            <div class="text-[10px] ws-text-muted mt-0.5">ChatGPT / Grok / Zed daylight</div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Local Creator Profile (Ready for future Accounts & Comments) -->
+      <div class="flex flex-col gap-2 pt-2 border-t" style="border-color: var(--border-subtle);">
+        <span class="text-[11px] font-semibold uppercase tracking-wider ws-text-muted">Creator Profile (Local · Account-Ready)</span>
+        <div class="grid grid-cols-2 gap-2 text-xs">
+          <label class="flex flex-col gap-1">
+            <span class="text-[11px] ws-text-secondary">Display Name</span>
+            <input id="wsProfileNameInput" type="text" placeholder="Guest Pianist" class="rounded-lg px-2.5 py-1.5 focus:outline-none focus:ring-1 focus:ring-amber-400" style="background: var(--bg-input); border: 1px solid var(--border-strong); color: var(--text-primary);" />
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="text-[11px] ws-text-secondary">Handle</span>
+            <input id="wsProfileHandleInput" type="text" placeholder="@creator" class="rounded-lg px-2.5 py-1.5 font-mono focus:outline-none focus:ring-1 focus:ring-amber-400" style="background: var(--bg-input); border: 1px solid var(--border-strong); color: var(--text-primary);" />
+          </label>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-1.5 pt-2 border-t" style="border-color: var(--border-subtle);">
+        <span class="text-[11px] font-semibold uppercase tracking-wider ws-text-muted">Local Creations Backup (IndexedDB Safety)</span>
+        <div class="flex items-center gap-2">
+          <button id="wsExportBackupBtn" type="button" class="ws-btn-secondary flex-1 px-3 py-1.5 rounded-lg text-xs font-semibold">Export Backup (.json)</button>
+          <button id="wsImportBackupBtn" type="button" class="ws-btn-secondary flex-1 px-3 py-1.5 rounded-lg text-xs font-semibold">Import Backup</button>
+          <input id="wsImportBackupInput" type="file" accept=".json" class="hidden" />
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between gap-2 pt-2 border-t" style="border-color: var(--border-subtle);">
+        <button id="wsOpenByokBtn" type="button" class="ws-icon-btn px-3 py-1.5 text-xs font-semibold border" style="border-color: var(--border-subtle);">AI API Key Settings…</button>
+        <button id="wsSettingsSaveBtn" type="button" class="ws-btn-primary px-4 py-1.5 rounded-xl font-bold text-xs">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BYOK DEEPSEEK SETTINGS MODAL -->
+  <div id="byokModal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="ws-card rounded-2xl w-full max-w-md p-5 flex flex-col gap-3.5 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 class="text-sm font-bold ws-text-primary">Bring Your Own Key (DeepSeek / OpenAI-Compatible)</h3>
+          <p class="text-[11px] ws-text-muted mt-0.5">Stored locally in your browser only. Never sent to any third-party server.</p>
+        </div>
+        <button id="byokCloseBtn" type="button" class="ws-icon-btn px-2 py-1 text-sm">✕</button>
+      </div>
+      <div class="flex flex-col gap-2.5 text-xs">
+        <label class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold ws-text-secondary">DeepSeek API Key</span>
+          <input id="byokApiKeyInput" type="password" placeholder="sk-..." class="rounded-xl px-3 py-2 focus:outline-none focus:ring-1 focus:ring-amber-400" style="background: var(--bg-input); border: 1px solid var(--border-strong); color: var(--text-primary);" />
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold ws-text-secondary">API Base URL</span>
+          <input id="byokBaseUrlInput" type="text" placeholder="https://api.deepseek.com/v1" class="rounded-xl px-3 py-2 font-mono text-[11px] focus:outline-none focus:ring-1 focus:ring-amber-400" style="background: var(--bg-input); border: 1px solid var(--border-strong); color: var(--text-primary);" />
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold ws-text-secondary">Model</span>
+          <input id="byokModelInput" type="text" placeholder="deepseek-chat" class="rounded-xl px-3 py-2 font-mono text-[11px] focus:outline-none focus:ring-1 focus:ring-amber-400" style="background: var(--bg-input); border: 1px solid var(--border-strong); color: var(--text-primary);" />
+        </label>
+      </div>
+      <div class="flex items-center justify-end gap-2 pt-1">
+        <button id="byokClearBtn" type="button" class="ws-icon-btn px-3 py-1.5 text-xs font-semibold border" style="border-color: var(--border-subtle);">Clear Key</button>
+        <button id="byokSaveBtn" type="button" class="px-4 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs cursor-pointer transition">Save Key</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- OBSERVABILITY & MUSIC LINTER REPORT MODAL -->
+  <div id="observabilityModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5">
+    <div class="ws-card rounded-2xl w-full max-w-5xl max-h-[88vh] p-4 sm:p-5 flex flex-col gap-3 overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between gap-2 shrink-0">
+        <div>
+          <h3 class="text-sm font-bold ws-text-primary flex items-center gap-2">
+            <span>Music Compiler Observability Report</span>
+            <span id="obsAvgBadge" class="font-mono text-[11px] px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 border border-cyan-400/35">--/100</span>
+          </h3>
+          <p id="obsSubtitle" class="text-[11px] ws-text-muted mt-0.5">Deterministic Music Linter metrics + raw LLM Ops traces across all versions.</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="obsCopyMdBtn" type="button" class="px-3 py-1.5 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-400/40 text-cyan-300 text-xs font-semibold cursor-pointer transition">Copy Markdown</button>
+          <button id="obsCloseBtn" type="button" class="ws-icon-btn px-2 py-1 text-sm">✕</button>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto border rounded-xl shrink-0 max-h-56 overflow-y-auto" style="border-color: var(--border-subtle); background: var(--bg-input);">
+        <table class="w-full text-left text-[11px] font-mono">
+          <thead class="sticky top-0" style="background: var(--bg-elevated); color: var(--text-secondary);">
+            <tr>
+              <th class="px-2.5 py-2">Ver</th>
+              <th class="px-2.5 py-2">Label</th>
+              <th class="px-2.5 py-2">Source</th>
+              <th class="px-2.5 py-2 text-right">BPM</th>
+              <th class="px-2.5 py-2 text-right">Health</th>
+              <th class="px-2.5 py-2 text-right">Bass%</th>
+              <th class="px-2.5 py-2 text-right">Min3 Clash</th>
+              <th class="px-2.5 py-2 text-right">Mel Clash</th>
+              <th class="px-2.5 py-2 text-right">Span&gt;10th</th>
+              <th class="px-2.5 py-2 text-right">VL Jump</th>
+            </tr>
+          </thead>
+          <tbody id="obsTableBody" class="divide-y divide-slate-800/40"></tbody>
+        </table>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-3 flex-1 min-h-0 overflow-hidden">
+        <div class="rounded-xl border p-3 flex flex-col min-h-0" style="border-color: var(--border-subtle); background: var(--bg-input);">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-amber-400 mb-1.5 shrink-0" id="obsDiagTitle">Linter Diagnostics</div>
+          <div id="obsDiagContent" class="text-xs ws-text-secondary overflow-y-auto flex-1 space-y-1.5 font-mono leading-relaxed"></div>
+        </div>
+        <div class="rounded-xl border p-3 flex flex-col min-h-0" style="border-color: var(--border-subtle); background: var(--bg-input);">
+          <div class="flex items-center justify-between gap-2 mb-1.5 shrink-0">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-cyan-400 truncate" id="obsTraceTitle">Raw MusicIR / Ops Trace</div>
+            <div class="flex items-center gap-1">
+              <button id="obsTabTraceBtn" type="button" class="px-2 py-0.5 rounded bg-cyan-500/25 text-cyan-200 border border-cyan-400/40 text-[10px] font-semibold cursor-pointer">IR / Ops</button>
+              <button id="obsTabScoreBtn" type="button" class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 text-[10px] font-semibold cursor-pointer">All Rendered Bars</button>
+            </div>
+          </div>
+          <pre id="obsTraceContent" class="text-[11px] ws-text-secondary overflow-auto flex-1 font-mono leading-relaxed whitespace-pre"></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STUDIO_ENGINE -->
+  <script src="engine/music-theory.js"></script>
+  <script src="engine/music-ir.js"></script>
+  <script src="engine/music-linter.js"></script>
+  <script src="engine/audio-engine.js"></script>
+  <script src="engine/keyboard.js"></script>
+  <script src="engine/history-manager.js"></script>
+  <script src="engine/midi-parser-sota.js"></script>
+  <script src="engine/midi-browser-importer.js"></script>
+  <script src="engine/studio-mcp-tools.js"></script>
+  <script src="engine/deepseek-byok.js"></script>
+  <script src="engine/staff-renderer.js"></script>
+  <script src="engine/workspace-shell.js"></script>
+  <script src="engine/studio-app.js"></script>
+  <!-- /STUDIO_ENGINE -->
+
+  <!-- SONGS_START -->
+  <script src="songs/really-fell-in-love-with-you-10v.js"></script>
+  <script src="songs/dont-leave-you-alone-10v.js"></script>
+  <script src="songs/illusionary-hearing-10v.js"></script>
+  <script src="songs/anhe-bridge-10v.js"></script>
+  <script src="songs/hair-like-snow-10v.js"></script>
+  <script src="songs/longest-movie-10v.js"></script>
+  <script src="songs/once-a-youth-10v.js"></script>
+  <script src="songs/things-you-never-knew-8v.js"></script>
+  <script src="songs/aching-stone-8v.js"></script>
+  <script src="songs/dong-feng-po-evolution.js"></script>
+  <script src="songs/secret-evolution.js"></script>
+  <script src="songs/yi-zhi-hen-an-jing-accompany.js"></script>
+  <script src="songs/yi-zhi-hen-an-jing.js"></script>
+  <script src="songs/yi-zhi-hen-an-jing-variation.js"></script>
+  <script src="songs/jay-chou-style-nocturne.js"></script>
+  <script src="songs/louis-liao-f-major.js"></script>
+  <script src="songs/emotive-g-major.js"></script>
+  <script src="songs/how-have-you-been.js"></script>
+  <!-- SONGS_END -->
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      window.studioApp = new window.PianoStudio.App();
+      window.studioApp.init();
+    });
+  </script>
+</body>
+</html>
