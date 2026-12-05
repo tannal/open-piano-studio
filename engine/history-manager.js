@@ -48,7 +48,7 @@
         if (!t.id) t.id = `v${t.version}`;
       });
 
-      // Merge any user-created live conversation turns from localStorage
+      // Merge any user-created live conversation turns from localStorage (deduplicated by turn id)
       let savedUserTurns = [];
       try {
         const raw = global.localStorage.getItem(storageKey(song.id));
@@ -58,7 +58,10 @@
         }
       } catch (e) {}
 
-      this.turns = [...authoredTurns, ...savedUserTurns];
+      const seenIds = new Set(authoredTurns.map(t => t.id));
+      const uniqueLocalTurns = savedUserTurns.filter(t => t && t.id && !seenIds.has(t.id));
+
+      this.turns = [...authoredTurns, ...uniqueLocalTurns];
       this.activeIdx = 0; // Always default to v1 (Original MIDI)
       return this.getActiveTurn();
     }
@@ -161,12 +164,15 @@
   PianoStudio.SongHistoryManager = SongHistoryManager;
 
   /**
-   * Browser-native IndexedDB store for user-uploaded MIDI songs & their paid DeepSeek v1..v10 variants.
-   * Ensures refreshing the page NEVER loses uploaded songs, generated variants, or observability traces.
+   * Browser-native IndexedDB store for:
+   *  1. `uploadedSongs`: user-uploaded MIDI songs & built-in songs with paid DeepSeek variants.
+   *  2. `chatThreads`: per-song persistent DeepSeek AI conversation transcripts, tool call traces,
+   *     and token usage stats so refreshing or switching versions NEVER loses paid responses.
    */
   const DB_NAME = 'OpenPianoStudioDB';
-  const DB_VERSION = 1;
+  const DB_VERSION = 2;
   const STORE_NAME = 'uploadedSongs';
+  const CHAT_STORE_NAME = 'chatThreads';
 
   function openSongDb() {
     return new Promise((resolve, reject) => {
@@ -177,11 +183,122 @@
         if (!db.objectStoreNames.contains(STORE_NAME)) {
           db.createObjectStore(STORE_NAME, { keyPath: 'id' });
         }
+        if (!db.objectStoreNames.contains(CHAT_STORE_NAME)) {
+          db.createObjectStore(CHAT_STORE_NAME, { keyPath: 'songId' });
+        }
       };
       req.onsuccess = () => resolve(req.result);
       req.onerror = () => reject(req.error);
     });
   }
+
+  function chatFallbackKey(songId) {
+    return `pianoStudio.chatThread.v1.${songId}`;
+  }
+
+  PianoStudio.chatStore = {
+    async loadThread(songId) {
+      if (!songId) return [];
+      try {
+        const db = await openSongDb();
+        if (db) {
+          const rec = await new Promise((resolve, reject) => {
+            const tx = db.transaction(CHAT_STORE_NAME, 'readonly');
+            const req = tx.objectStore(CHAT_STORE_NAME).get(songId);
+            req.onsuccess = () => resolve(req.result || null);
+            req.onerror = () => reject(req.error);
+          });
+          if (rec && Array.isArray(rec.messages)) return rec.messages;
+        }
+      } catch (e) {
+        console.warn('[chatStore] IndexedDB loadThread failed:', e);
+      }
+      try {
+        const raw = global.localStorage.getItem(chatFallbackKey(songId));
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) return parsed;
+        }
+      } catch (e) {}
+      return [];
+    },
+
+    async saveThread(songId, messages) {
+      if (!songId) return false;
+      const clean = Array.isArray(messages) ? deepClone(messages) : [];
+      try {
+        const db = await openSongDb();
+        if (db) {
+          await new Promise((resolve, reject) => {
+            const tx = db.transaction(CHAT_STORE_NAME, 'readwrite');
+            tx.objectStore(CHAT_STORE_NAME).put({
+              songId,
+              messages: clean,
+              updatedAt: Date.now(),
+            });
+            tx.oncomplete = () => resolve();
+            tx.onerror = () => reject(tx.error);
+          });
+          return true;
+        }
+      } catch (e) {
+        console.warn('[chatStore] IndexedDB saveThread failed:', e);
+      }
+      try {
+        global.localStorage.setItem(chatFallbackKey(songId), JSON.stringify(clean.slice(-40)));
+        return true;
+      } catch (e) {
+        return false;
+      }
+    },
+
+    async appendMessage(songId, message) {
+      if (!songId || !message) return [];
+      const current = await this.loadThread(songId);
+      const entry = {
+        id: message.id || `msg-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+        ts: message.ts || Date.now(),
+        ...message,
+      };
+      current.push(entry);
+      await this.saveThread(songId, current);
+      return current;
+    },
+
+    async clearThread(songId) {
+      if (!songId) return;
+      try {
+        const db = await openSongDb();
+        if (db) {
+          await new Promise((resolve, reject) => {
+            const tx = db.transaction(CHAT_STORE_NAME, 'readwrite');
+            tx.objectStore(CHAT_STORE_NAME).delete(songId);
+            tx.oncomplete = () => resolve();
+            tx.onerror = () => reject(tx.error);
+          });
+        }
+      } catch (e) {
+        console.warn('[chatStore] clearThread failed:', e);
+      }
+      try { global.localStorage.removeItem(chatFallbackKey(songId)); } catch (e) {}
+    },
+
+    async loadAllThreads() {
+      try {
+        const db = await openSongDb();
+        if (!db) return [];
+        return await new Promise((resolve, reject) => {
+          const tx = db.transaction(CHAT_STORE_NAME, 'readonly');
+          const req = tx.objectStore(CHAT_STORE_NAME).getAll();
+          req.onsuccess = () => resolve(Array.isArray(req.result) ? req.result : []);
+          req.onerror = () => reject(req.error);
+        });
+      } catch (e) {
+        console.warn('[chatStore] loadAllThreads failed:', e);
+        return [];
+      }
+    },
+  };
 
   PianoStudio.songStore = {
     async saveSong(song) {

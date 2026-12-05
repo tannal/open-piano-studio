@@ -21,6 +21,7 @@
       this.keyboardView = null;
       this.song = null;
       this.sections = [];
+      this.chatMessagesBySong = new Map();
 
       this.state = {
         barIdx: 0,
@@ -216,6 +217,7 @@
       this._applySongMetaToDom();
       this._renderSongSidebar();
       this._renderHistoryPanel({ scrollMode: 'top' });
+      this._hydrateChatThreadForSong(songId);
       this._renderStemMixer(true);
 
       const select = document.getElementById('songSwitcher');
@@ -311,19 +313,77 @@
       if (this.workspaceShell) this.workspaceShell.onSongOrVersionChanged();
     }
 
+    _escapeHtml(str) {
+      return String(str == null ? '' : str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    getChatMessages(songId) {
+      const id = songId || (this.song && this.song.id);
+      if (!id) return [];
+      return this.chatMessagesBySong.get(id) || [];
+    }
+
+    async _hydrateChatThreadForSong(songId) {
+      if (!songId || !PianoStudio.chatStore) return;
+      try {
+        const msgs = await PianoStudio.chatStore.loadThread(songId);
+        this.chatMessagesBySong.set(songId, Array.isArray(msgs) ? msgs : []);
+        if (this.song && this.song.id === songId) {
+          this._renderHistoryPanel({ scrollMode: 'preserve' });
+        }
+      } catch (e) {
+        console.warn('[StudioApp] Failed to hydrate chat thread:', e);
+      }
+    }
+
+    async _appendPersistedChatMessage(songId, msg) {
+      if (!songId || !msg) return [];
+      const entry = {
+        id: msg.id || `msg-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+        ts: msg.ts || Date.now(),
+        ...msg,
+      };
+      const existing = this.chatMessagesBySong.get(songId) || [];
+      const updated = [...existing, entry];
+      this.chatMessagesBySong.set(songId, updated);
+      if (PianoStudio.chatStore) {
+        await PianoStudio.chatStore.saveThread(songId, updated);
+      }
+      return updated;
+    }
+
     async processChatCommand(rawPrompt) {
       if (!this.historyManager || !this.song) return;
       const text = (rawPrompt || '').trim();
       if (!text) return;
 
+      const songId = this.song.id;
+      const activeTurn = this.historyManager.getActiveTurn();
+      const activeVersionId = activeTurn ? activeTurn.id : 'v1';
+
       // 1. If BYOK DeepSeek API Key is configured, run the Skill + Browser MCP Tool Agent Loop!
       if (PianoStudio.byok && PianoStudio.byok.isConfigured() && PianoStudio.byok.runAgentTurnWithSkillAndTools) {
         const sendBtn = document.getElementById('chatSendBtn');
-        const thread = document.getElementById('historyThread');
         const origHtml = sendBtn ? sendBtn.innerHTML : '↑';
         if (sendBtn) { sendBtn.textContent = '…'; sendBtn.disabled = true; }
 
+        // Capture prior persisted chat history BEFORE appending the new user message
+        const priorChatHistory = [...this.getChatMessages(songId)];
+
+        // Persist user prompt immediately to IndexedDB so it is never lost
+        await this._appendPersistedChatMessage(songId, {
+          role: 'user',
+          content: text,
+          activeVersionId,
+        });
+        this._renderHistoryPanel({ scrollMode: 'bottom' });
+
         // Live agent progress bubble inside chatbox
+        const thread = document.getElementById('historyThread');
         let statusEl = null;
         if (thread) {
           statusEl = document.createElement('div');
@@ -334,7 +394,7 @@
         }
 
         try {
-          const { reply, toolLog } = await PianoStudio.byok.runAgentTurnWithSkillAndTools(
+          const result = await PianoStudio.byok.runAgentTurnWithSkillAndTools(
             this,
             text,
             (msg) => {
@@ -342,46 +402,51 @@
                 statusEl.textContent = msg;
                 if (thread) thread.scrollTop = thread.scrollHeight;
               }
-            }
+            },
+            priorChatHistory
           );
           if (statusEl) statusEl.remove();
 
-          const mutated = toolLog.some(t => t.tool === 'create_variant' || t.tool === 'create_new_song');
-          if (!mutated && thread && reply) {
-            const noteCard = document.createElement('div');
-            noteCard.className = 'ws-card rounded-2xl p-3 text-xs ws-text-primary leading-relaxed whitespace-pre-wrap';
-            noteCard.textContent = reply;
-            thread.appendChild(noteCard);
-            thread.scrollTop = thread.scrollHeight;
-          }
+          // ALWAYS persist the full assistant reply, tool call trace & token usage to IndexedDB!
+          await this._appendPersistedChatMessage(songId, {
+            role: 'assistant',
+            content: result.reply,
+            model: result.model,
+            rounds: result.rounds,
+            latencyMs: result.latencyMs,
+            usage: result.usage,
+            toolCalls: result.toolCalls || [],
+            createdVersionIds: result.createdVersionIds || [],
+            activeVersionId: (this.historyManager.getActiveTurn() && this.historyManager.getActiveTurn().id) || activeVersionId,
+          });
+          this._renderHistoryPanel({ scrollMode: 'bottom' });
           if (sendBtn) { sendBtn.innerHTML = origHtml; sendBtn.disabled = false; }
           return;
         } catch (err) {
           if (statusEl) statusEl.remove();
           if (sendBtn) { sendBtn.innerHTML = origHtml; sendBtn.disabled = false; }
-          const turn = this.historyManager.commit({
-            userPrompt: text,
-            assistantSummary: `DeepSeek Agent error (${err.message}). Check your API Key / Base URL in Key settings.`,
-            tags: ['api-error'],
-            bars: this.song.bars,
-            bpm: this.song.bpm,
-            theme: this.song.theme,
+          await this._appendPersistedChatMessage(songId, {
+            role: 'error',
+            content: `DeepSeek Agent error: ${err.message}. Check your API Key / Base URL in Key settings.`,
+            activeVersionId,
           });
-          this._applyHistoryTurn(turn);
+          this._renderHistoryPanel({ scrollMode: 'bottom' });
           return;
         }
       }
 
       // Prompt user to configure BYOK DeepSeek Key when none is set
-      const turn = this.historyManager.commit({
-        userPrompt: text,
-        assistantSummary: '请先点击上方 "Set Key" 配置你的 DeepSeek API Key，即可通过 MusicIR v0.1 流水线用自然语言编曲。',
-        tags: ['needs-key'],
-        bars: this.song.bars,
-        bpm: this.song.bpm,
-        theme: this.song.theme || 'studio-dark',
+      await this._appendPersistedChatMessage(songId, {
+        role: 'user',
+        content: text,
+        activeVersionId,
       });
-      this._applyHistoryTurn(turn);
+      await this._appendPersistedChatMessage(songId, {
+        role: 'error',
+        content: '请先点击上方 "Set Key" 配置你的 DeepSeek API Key，即可使用 Arranger Skill + MCP 工具对话编曲（所有对话与结果都会自动持久保存到 IndexedDB）。',
+        activeVersionId,
+      });
+      this._renderHistoryPanel({ scrollMode: 'bottom' });
     }
 
     _renderHistoryPanel({ scrollMode = 'preserve' } = {}) {
@@ -485,6 +550,115 @@
         }
         thread.appendChild(wrap);
       });
+
+      // Render persisted DeepSeek AI conversation messages for this song (NEVER lost on refresh or version switch!)
+      const chatMsgs = this.song ? this.getChatMessages(this.song.id) : [];
+      if (chatMsgs.length > 0) {
+        const divider = document.createElement('div');
+        divider.className = 'flex items-center justify-between gap-2 pt-3 pb-1 border-t ws-divider';
+        divider.innerHTML = `
+          <span class="text-[10px] font-bold uppercase tracking-wider ws-text-muted">✦ AI Conversation · ${chatMsgs.length} saved</span>
+          <button type="button" class="clear-chat-thread-btn text-[10px] ws-text-muted hover:text-rose-400 px-1.5 py-0.5 rounded cursor-pointer transition">Clear Chat</button>
+        `;
+        const clearBtn = divider.querySelector('.clear-chat-thread-btn');
+        if (clearBtn) {
+          clearBtn.addEventListener('click', async () => {
+            if (!this.song) return;
+            if (!window.confirm('Clear saved AI chat messages for this song? (Your piano versions will remain intact.)')) return;
+            this.chatMessagesBySong.set(this.song.id, []);
+            if (PianoStudio.chatStore) await PianoStudio.chatStore.clearThread(this.song.id);
+            this._renderHistoryPanel({ scrollMode: 'preserve' });
+          });
+        }
+        thread.appendChild(divider);
+
+        chatMsgs.forEach((msg) => {
+          const item = document.createElement('div');
+          item.className = 'flex flex-col gap-1';
+          const timeLabel = msg.ts ? new Date(msg.ts).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) : '';
+
+          if (msg.role === 'user') {
+            item.innerHTML = `
+              <div class="flex justify-end">
+                <div class="ws-user-bubble max-w-[92%] px-3.5 py-2 text-[12.5px] leading-relaxed whitespace-pre-wrap">${this._escapeHtml(msg.content)}</div>
+              </div>
+              <div class="flex justify-end pr-1">
+                <span class="text-[10px] ws-text-muted font-mono">${this._escapeHtml(msg.activeVersionId || '')}${timeLabel ? ' · ' + timeLabel : ''}</span>
+              </div>
+            `;
+          } else if (msg.role === 'error') {
+            item.innerHTML = `
+              <div class="rounded-2xl p-3 text-xs leading-relaxed whitespace-pre-wrap bg-rose-500/10 border border-rose-500/30 text-rose-300">
+                ${this._escapeHtml(msg.content)}
+              </div>
+            `;
+          } else {
+            const u = msg.usage || {};
+            const totalTok = Number(u.totalTokens || 0);
+            const cachePct = u.promptTokens > 0 && u.cacheHitTokens > 0
+              ? ` · ${Math.round((u.cacheHitTokens / u.promptTokens) * 100)}% cache`
+              : '';
+            const latStr = msg.latencyMs ? `${(msg.latencyMs / 1000).toFixed(1)}s` : '';
+            const metaBits = [
+              msg.model || 'deepseek',
+              latStr,
+              totalTok > 0 ? `${totalTok.toLocaleString()} tok${cachePct}` : '',
+              timeLabel,
+            ].filter(Boolean).join(' · ');
+
+            const tcs = Array.isArray(msg.toolCalls) ? msg.toolCalls : [];
+            const toolDetailsHtml = tcs.length > 0
+              ? `<details class="mt-2 rounded-xl ws-elevated border ws-divider px-2.5 py-1.5 text-[11px]">
+                   <summary class="cursor-pointer font-mono ws-text-secondary select-none">🔧 Tool Calls (${tcs.length}) · ${tcs.map(t => this._escapeHtml(t.tool)).join(', ')}</summary>
+                   <div class="mt-2 space-y-1.5 font-mono text-[10px] max-h-56 overflow-y-auto">
+                     ${tcs.map(t => `
+                       <div class="rounded-lg p-1.5 border ws-divider bg-black/10">
+                         <div class="flex items-center justify-between gap-2">
+                           <span class="font-bold ${t.ok ? 'text-emerald-400' : 'text-rose-400'}">${t.ok ? '✓' : '✕'} ${this._escapeHtml(t.tool)}${t.label ? ` (${this._escapeHtml(t.label)})` : ''}</span>
+                           <span class="ws-text-muted">${t.durationMs != null ? t.durationMs + 'ms' : ''}${t.saved ? ' · IndexedDB ✓' : ''}</span>
+                         </div>
+                         <div class="mt-1 ws-text-muted break-all">args: ${this._escapeHtml(JSON.stringify(t.args || {}).slice(0, 260))}</div>
+                         <div class="mt-0.5 ws-text-secondary break-all">res: ${this._escapeHtml(t.resultSummary || '')}</div>
+                       </div>
+                     `).join('')}
+                   </div>
+                 </details>`
+              : '';
+
+            const verIds = Array.isArray(msg.createdVersionIds) ? [...new Set(msg.createdVersionIds)] : [];
+            const verButtonsHtml = verIds.length > 0
+              ? `<div class="flex flex-wrap gap-1 mt-2">${verIds.map(vid =>
+                  `<button type="button" data-jump-vid="${this._escapeHtml(vid)}" class="jump-created-ver-btn font-mono text-[10px] px-2 py-0.5 rounded-md bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-400 border border-emerald-400/35 cursor-pointer">Load ${this._escapeHtml(vid)}</button>`
+                ).join('')}</div>`
+              : '';
+
+            item.innerHTML = `
+              <div class="ws-card rounded-2xl p-3">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="font-mono text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-sky-500/15 text-sky-400 border border-sky-400/30">DeepSeek</span>
+                  <span class="text-[10px] ws-text-muted font-mono truncate">${this._escapeHtml(metaBits)}</span>
+                </div>
+                <div class="text-[12.5px] ws-text-primary leading-relaxed whitespace-pre-wrap">${this._escapeHtml(msg.content)}</div>
+                ${verButtonsHtml}
+                ${toolDetailsHtml}
+              </div>
+            `;
+
+            item.querySelectorAll('.jump-created-ver-btn').forEach(btn => {
+              btn.addEventListener('click', () => {
+                const vid = btn.getAttribute('data-jump-vid');
+                const targetIdx = turns.findIndex(t => t.id === vid);
+                if (targetIdx >= 0) {
+                  const t = this.historyManager.checkout(targetIdx);
+                  this._applyHistoryTurn(t);
+                }
+              });
+            });
+          }
+
+          thread.appendChild(item);
+        });
+      }
 
       // Keep focus on clicked version instead of jumping to bottom!
       if (scrollMode === 'bottom') {

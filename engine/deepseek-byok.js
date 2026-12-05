@@ -498,10 +498,11 @@ RULES:
 
   /**
    * Skill + Browser-Native MCP Tool-Calling Agent Loop for DeepSeek (BYOK).
-   * Replaces brittle one-shot compiler prompts with an interactive tool loop:
-   *   Inspect -> Compose/Arrange -> Lint -> Fix -> Persist to IndexedDB.
+   * - Sends REAL persisted chat history (not version summaries) + live active song state
+   * - Tracks cumulative token usage (including DeepSeek prompt_cache_hit_tokens)
+   * - Records full structured tool call traces (args, result, duration, saved state)
    */
-  async function runAgentTurnWithSkillAndTools(app, userPrompt, onStatus) {
+  async function runAgentTurnWithSkillAndTools(app, userPrompt, onStatus, chatHistory = []) {
     const cfg = getConfig();
     if (!cfg.apiKey) {
       throw new Error('Please configure your DeepSeek API Key first.');
@@ -510,28 +511,64 @@ RULES:
       throw new Error('Studio MCP tools module is not loaded.');
     }
 
+    const t0 = Date.now();
+    const modelName = cfg.model || 'deepseek-chat';
     const endpoint = `${cfg.baseUrl.replace(/\/$/, '')}/chat/completions`;
     const tools = PianoStudio.mcpTools.getToolDefinitions();
+
+    // Compact live studio context appended to system prompt
+    const song = app && app.song ? app.song : null;
+    const turns = app && app.historyManager ? app.historyManager.getTurns() : [];
+    const activeTurn = app && app.historyManager ? app.historyManager.getActiveTurn() : null;
+    const liveContextLine = song
+      ? `\n\n## Current Live Studio Context\n- Song: "${song.title}" (${song.artist || 'Unknown'})\n- Key: ${(song.keySignature && song.keySignature.label) || 'C Major'} | BPM: ${song.bpm} | Total Bars: ${(song.bars || []).length}\n- Active Version: ${activeTurn ? `${activeTurn.id} (${activeTurn.timestamp || ''})` : 'v1'} | Total Versions: ${turns.length}`
+      : '';
+
     const messages = [
-      { role: 'system', content: PianoStudio.mcpTools.ARRANGER_SKILL_PROMPT },
+      { role: 'system', content: PianoStudio.mcpTools.ARRANGER_SKILL_PROMPT + liveContextLine },
     ];
 
-    // Include compact recent chat turns for multi-turn continuity
-    const turns = app && app.historyManager ? app.historyManager.getTurns() : [];
-    turns.slice(-6).forEach(t => {
-      if (t.userPrompt) messages.push({ role: 'user', content: String(t.userPrompt).slice(0, 300) });
-      if (t.assistantSummary) {
-        messages.push({ role: 'assistant', content: `[${t.id} · ${t.timestamp || ''}] ${String(t.assistantSummary).slice(0, 300)}` });
-      }
-    });
+    // Include REAL recent chat turns (last 10 non-error messages) for true multi-turn memory
+    const recentChat = (Array.isArray(chatHistory) ? chatHistory : [])
+      .filter(m => m && (m.role === 'user' || m.role === 'assistant') && m.content)
+      .slice(-10);
+    for (const m of recentChat) {
+      const toolNote = Array.isArray(m.toolCalls) && m.toolCalls.length > 0
+        ? `\n[Tools executed: ${m.toolCalls.map(tc => `${tc.tool}(${tc.ok ? 'ok' : 'err'})`).join(', ')}]`
+        : '';
+      messages.push({
+        role: m.role,
+        content: String(m.content).slice(0, 1800) + toolNote,
+      });
+    }
     messages.push({ role: 'user', content: userPrompt });
 
     const toolLog = [];
+    const toolCallsTrace = [];
+    const createdVersionIds = [];
+    const usage = {
+      promptTokens: 0,
+      completionTokens: 0,
+      totalTokens: 0,
+      cacheHitTokens: 0,
+    };
+
     let finalReply = '';
+    let rounds = 0;
     const MAX_ROUNDS = 14;
 
+    const compactResultForTrace = (res) => {
+      try {
+        const s = JSON.stringify(res);
+        return s.length > 600 ? s.slice(0, 600) + '…' : s;
+      } catch (e) {
+        return String(res);
+      }
+    };
+
     for (let round = 0; round < MAX_ROUNDS; round++) {
-      if (onStatus) onStatus(round === 0 ? 'Thinking with Arranger Skill…' : `Tool step ${round + 1}…`);
+      rounds = round + 1;
+      if (onStatus) onStatus(round === 0 ? `Thinking (${modelName})…` : `Tool step ${round + 1}…`);
 
       const res = await fetch(endpoint, {
         method: 'POST',
@@ -540,7 +577,7 @@ RULES:
           'Authorization': `Bearer ${cfg.apiKey}`,
         },
         body: JSON.stringify({
-          model: cfg.model || 'deepseek-chat',
+          model: modelName,
           temperature: 0.45,
           tools,
           tool_choice: 'auto',
@@ -554,6 +591,17 @@ RULES:
       }
 
       const data = await res.json();
+      if (data && data.usage) {
+        usage.promptTokens += Number(data.usage.prompt_tokens || 0);
+        usage.completionTokens += Number(data.usage.completion_tokens || 0);
+        usage.totalTokens += Number(data.usage.total_tokens || 0);
+        usage.cacheHitTokens += Number(
+          data.usage.prompt_cache_hit_tokens ||
+          (data.usage.prompt_tokens_details && data.usage.prompt_tokens_details.cached_tokens) ||
+          0
+        );
+      }
+
       const msg = data.choices && data.choices[0] && data.choices[0].message;
       if (!msg) throw new Error('Empty response from DeepSeek API.');
 
@@ -577,8 +625,24 @@ RULES:
         const labelHint = parsedArgs.label || parsedArgs.title || parsedArgs.versionId || '';
         if (onStatus) onStatus(`🔧 ${fnName}${labelHint ? ` (${labelHint})` : ''}…`);
 
+        const toolT0 = Date.now();
         const result = await PianoStudio.mcpTools.executeTool(app, fnName, parsedArgs);
+        const durationMs = Date.now() - toolT0;
+
+        if (result && result.ok && result.versionId) {
+          createdVersionIds.push(result.versionId);
+        }
+
         toolLog.push({ tool: fnName, label: labelHint, ok: !!result.ok, saved: !!result.savedToIndexedDB });
+        toolCallsTrace.push({
+          tool: fnName,
+          label: labelHint,
+          args: parsedArgs,
+          resultSummary: compactResultForTrace(result),
+          ok: !!result.ok,
+          saved: !!result.savedToIndexedDB,
+          durationMs,
+        });
 
         messages.push({
           role: 'tool',
@@ -591,6 +655,12 @@ RULES:
     return {
       reply: finalReply || 'Done! All changes have been applied and saved to IndexedDB.',
       toolLog,
+      toolCalls: toolCallsTrace,
+      usage,
+      model: modelName,
+      rounds,
+      latencyMs: Date.now() - t0,
+      createdVersionIds,
     };
   }
 

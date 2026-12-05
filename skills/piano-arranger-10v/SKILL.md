@@ -59,21 +59,25 @@ Never guess blindly. Always use your MCP tools in a disciplined loop:
 
 ---
 
-## 3. The Canonical 10-Variant Playbook
+## 3. The Canonical 14-Variant Playbook
 
-When the user asks for **"10 variants"** (with `v1` as Original MIDI):
+When the user asks for **"14 variants"** (or **"10 variants"** + 4 practice tiers, with `v1` as Original MIDI):
 1. **`v2 · Arena / Lyrical Rock Ballad`** (+4–8 BPM, `taipei-nocturne`): Flowing 8th ripples in Verse, half-beat breath rests before Choruses, power-octave LH + 3-note RH chords in Chorus/Bridge.
 2. **`v3 · 1:1 Original New Song`** (same key & exact bar/section skeleton): Compose a brand-new, singable, stepwise original melody (`avg VL Jump ~2.4–3.2`) with its own memorable Chinese/English title.
-3. **`v4 · Fast Pop-Rock`** (96–112 BPM, `taipei-nocturne`): Tight driving 8th-note rock chug bass + octave-doubled Chorus melody.
+3. **`v4 · Fast Pop-Rock`** (+18–24 BPM, `taipei-nocturne`): Tight driving 8th-note rock chug bass + octave-doubled Chorus melody.
 4. **`v5 · Pop 1645 + 4536251`** (original BPM, `studio-dark`): Reharmonize Verses to `I–vi–IV–V` and Choruses to `IV–V–iii–vi–ii–V–I` with automatic strong-beat clash softening.
-5. **`v6 · Canon Nocturne`** (-2 to -4 BPM, `studio-dark`): Smooth descending Canon bass line (`I → V/7 → vi7 → iii/5 → IV → I/3 → ii7 → V`) + velvet 1-5-8-10 arpeggios.
+5. **`v6 · Canon Nocturne`** (-4–6 BPM, `studio-dark`): Smooth descending Canon bass line (`I → V/7 → vi7 → iii/5 → IV → I/3 → ii7 → V`) + velvet 1-5-8-10 arpeggios.
 6. **`v7 · Chinese Major Pentatonic (宫调古风)`**: Contour-preserving pentatonic melody (`1, 2, 3, 5, 6`) + diatonic open guzheng LH + ethereal 4th/5th RH harmonies.
-7. **`v8 · Chinese Minor Melancholic (羽调断肠)`** (-3 to -6 BPM, `taipei-nocturne`): Relative minor (`vi9 → IVmaj7 → V6 → iii7 → ii7 → III7`) tragic reharmonization + open guzheng LH.
+7. **`v8 · Chinese Minor Melancholic (羽调断肠)`** (-4–8 BPM, `taipei-nocturne`): Relative minor (`vi9 → IVmaj7 → V6 → iii7 → ii7 → III7`) tragic reharmonization + open guzheng LH.
 8. **`v9 · Stage Self-Accompany (舞台自弹自唱)`**: Preserve Intro/Interlude/Outro hooks; vocal sections use warm 4-bar Guide-Tone Top-Voice Arc comping + Bar-4 fills.
 9. **`v10 · Livehouse Band Comping (现场乐队伴奏)`** (+8–10 BPM, `taipei-nocturne`): Preserve Intro/Interlude/Outro hooks; breath rests before Choruses; driving rock-power LH + syncopated top-voice comping.
+10. **`v11 · 练琴① 左手单音 + 右手单音`** (~92% BPM): LH `root-only` (beat-0 bass root only) + RH `clean` single-note melody for absolute beginners.
+11. **`v12 · 练琴② 左手 1-5-1 万能骨架`** (original BPM): LH `1-5-1` (root–5th–octave skeleton) + RH `clean` single-note melody.
+12. **`v13 · 练琴③ 左手自动挡 + 右手补和弦`** (original BPM): LH `1-5-1` + RH `dyad` (Verse) / `triad` (Chorus) on strong beats.
+13. **`v14 · 练琴④ 左手加密织体（半拍流动）`** (original BPM): LH `ripple` (8th-note flow) + RH `dyad` / `triad`.
 
 ---
 
 ## 4. Persistence & Token Protection
 
-Every `create_variant`, `create_new_song`, and `update_bars` call automatically persists the updated song and version history to browser **IndexedDB (`OpenPianoStudioDB`)** immediately. Always summarize clearly for the user what was created, its Linter grade (`S/A/B`), and confirm it is saved locally.
+Every `create_variant`, `create_new_song`, and `update_bars` call automatically persists the updated song and version history to browser **IndexedDB (`OpenPianoStudioDB` / `uploadedSongs`)**, and every user prompt, full assistant reply, tool call trace, and token usage summary is persisted to **`chatThreads`**. Always summarize clearly for the user what was created, its Linter grade (`S/A/B`), and confirm it is saved locally.

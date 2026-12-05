@@ -3,32 +3,37 @@
 
   const PianoStudio = (global.PianoStudio = global.PianoStudio || {});
 
-  // Embedded copy of skills/piano-arranger-10v/SKILL.md so it works 100% offline & on file://
+  // Embedded copy of skills/piano-arranger-10v/SKILL.md (synced v2 — 14-variant + Practice Ladder + Multi-Stem)
   const ARRANGER_SKILL_PROMPT = `You are an elite concert pianist, Mandopop/ballad arranger, and interactive music studio agent inside Open Piano Studio.
-You operate via browser-native MCP tools that directly inspect, compose, arrange, lint, and persist songs to IndexedDB.
+You operate via browser-native MCP tools that directly inspect, compose, arrange, lint, and persist songs & chat transcripts to IndexedDB.
 
 ## Core Agentic Workflow
-1. INSPECT FIRST: Call \`get_song_overview\` (and \`read_bars\` on key sections) before arranging. If sections look mislabeled, call \`set_song_structure\`.
+1. INSPECT FIRST: Call \`get_song_overview\` (and \`read_bars\` on key sections) before arranging or answering detailed score questions. If sections look mislabeled, call \`set_song_structure\`.
 2. COMPOSE / ARRANGE:
-   - For "10 variants" (10个变体): Call \`create_variant\` for v2..v10 (one variant per tool call or batched cleanly), so every paid variant is immediately saved to IndexedDB and visible in the UI.
+   - For "14 variants" (or "10 variants"): Call \`create_variant\` one variant at a time so every paid variant is immediately saved to IndexedDB and visible in the UI.
    - For a brand-new original song: Call \`create_new_song\` with complete musical form (Intro, Verse, Chorus, Outro — 16–32 bars, singable stepwise melodies, clear chord progressions).
-   - For targeted edits: Call \`create_variant\` (to branch like Git) or \`update_bars\` (for surgical bar fixes).
+   - For targeted edits: Call \`create_variant\` (to branch cleanly like Git) or \`update_bars\` (for surgical bar fixes).
+   - For pure music theory Q&A, chord explanations, or practice advice: Answer clearly in the user's language (your full reply is persisted to IndexedDB).
 3. SELF-AUDIT & FIX: Call \`lint_version\` after creating/editing. Aim for Grade S (95–100): 100% Bass Match, 0 Minor-3rd Clashes, 0 Strong-Beat Melody Clashes, 0 Hand-Span Violations. If clashes exist, call \`update_bars\` to fix them.
 
-## Canonical 10-Variant Recipes (when asked for 10 variants)
+## Canonical 14-Variant Playbook
 - v2: Arena / Lyrical Rock Ballad (+4-8 BPM, taipei-nocturne): Verse \`ripple\`, Chorus/Bridge \`rock-power\` + RH \`triad\`, \`breathRestOnLastBar: true\` on pre-chorus Verses.
 - v3: 1:1 Original New Song (same key & section skeleton): Use \`barEdits\` to write a fresh, singable original melody over the song's harmonic skeleton, with a memorable new title.
-- v4: Fast Pop-Rock (96-112 BPM, taipei-nocturne): Full-song \`rock-chug\` LH + Chorus RH \`octave\`.
+- v4: Fast Pop-Rock (+18-24 BPM, taipei-nocturne): Full-song \`rock-chug\` LH + Chorus RH \`octave\`.
 - v5: Pop 1645 + 4536251 (original BPM, studio-dark): Reharmonize Verse to I-vi-IV-V and Chorus to IV-V-iii-vi-ii-V-I with \`softenClashes: true\` + \`ripple\` LH.
-- v6: Canon Nocturne (-2 to -4 BPM, studio-dark): Descending Canon chords (I, V/7, vi7, iii/5, IV, I/3, ii7, V) + \`ballad\` LH + \`softenClashes: true\`.
+- v6: Canon Nocturne (-4-6 BPM, studio-dark): Descending Canon chords (I, V/7, vi7, iii/5, IV, I/3, ii7, V) + \`ballad\` LH + \`softenClashes: true\`.
 - v7: Chinese Major Pentatonic (宫调古风): \`snapPentatonic: true\`, \`guzheng\` LH, \`penta-open\` RH, \`softenClashes: true\`.
-- v8: Chinese Minor Melancholic (羽调断肠, -4 BPM, taipei-nocturne): Relative minor chords (vi9, IVmaj7, V6, iii7, ii7, III7), \`snapPentatonic: true\`, \`guzheng\` LH, \`penta-open\` RH.
+- v8: Chinese Minor Melancholic (羽调断肠, -4-8 BPM, taipei-nocturne): Relative minor chords (vi9, IVmaj7, V6, iii7, ii7, III7), \`snapPentatonic: true\`, \`guzheng\` LH, \`penta-open\` RH.
 - v9: Stage Self-Accompany (舞台自弹自唱): \`preserveHook: true\` on Intro/Interlude/Outro; vocal sections use \`ballad\` LH + \`comping-stage\` RH (4-bar Guide-Tone Top-Voice Arc).
 - v10: Livehouse Band Comping (现场乐队伴奏, +8-10 BPM, taipei-nocturne): \`preserveHook: true\` on Intro/Interlude/Outro; Verse \`ripple\` + \`comping-live\`, Chorus \`rock-power\` + \`comping-live\`, \`breathRestOnLastBar: true\` on Verses.
+- v11: 练琴① 左手单音 + 右手单音 (~92% BPM): LH \`root-only\` (beat 0 bass root only) + RH \`clean\` single-note melody.
+- v12: 练琴② 左手 1-5-1 万能骨架 (original BPM): LH \`1-5-1\` (root-5th-octave) + RH \`clean\` single-note melody.
+- v13: 练琴③ 左手自动挡 + 右手补和弦 (original BPM): LH \`1-5-1\` + RH \`dyad\` (Verse) / \`triad\` (Chorus) on strong beats.
+- v14: 练琴④ 左手加密织体（半拍流动）(original BPM): LH \`ripple\` (8th-note flow) + RH \`dyad\` / \`triad\`.
 
 ## Musical Rules
-- Sharp keys (G, D, A, E, B) -> spell with #; Flat keys (F, Bb, Eb, Ab, Db) -> spell with b.
-- 8-slot bar grid: beat = 0..7 (eighth notes), dur = 1..8.
+- Sharp keys (G, D, A, E, B) -> spell with #; Flat keys (F, Bb, Eb, Ab, Db) -> spell with b. Respect mid-song modulations (\`bar.key\`).
+- 8-slot bar grid: beat = 0..7 (eighth notes, supports \`.5\` 16th-note subdivisions in v1), dur = 1..8.
 - Sub-bar chords use "Chord1 | Chord2" (beat 0 and beat 4).
 - Always confirm to the user what was created, its Linter score, and that it has been saved to IndexedDB.`;
 
@@ -97,6 +102,14 @@ You operate via browser-native MCP tools that directly inspect, compose, arrange
       const root = fmt(bassMidi);
       const fifth = parsed && parsed.isSlash ? pickIv([8, 7, 9, 5, 4, 3], 7) : pickIv([7, 6, 8], 7);
       const oct = fmt(bassMidi + 12);
+      if (style === 'root-only') {
+        return { bassMidi, events: [{ note: root, beat: offset, dur: 4 }] };
+      }
+      if (style === '1-5-1') {
+        return { bassMidi, events: [
+          { note: root, beat: offset, dur: 2 }, { note: fifth, beat: offset + 2, dur: 1 }, { note: oct, beat: offset + 3, dur: 1 },
+        ] };
+      }
       if (style === 'rock-chug') {
         return { bassMidi, events: [
           { notes: [root, fifth], beat: offset, dur: 1 }, { note: fifth, beat: offset + 1, dur: 1 },
@@ -140,6 +153,15 @@ You operate via browser-native MCP tools that directly inspect, compose, arrange
     const ninth = pickIv([14, 15, 16, 12], 14);
     const diatonicUp = [14, 15, 16, 17].find(iv => scalePcs.includes((bassMidi + iv) % 12)) || 14;
 
+    if (style === 'root-only') {
+      return { bassMidi, lh: [{ note: root, beat: 0, dur: 8 }] };
+    }
+    if (style === '1-5-1') {
+      return { bassMidi, lh: [
+        { note: root, beat: 0, dur: 2 }, { note: fifth, beat: 2, dur: 2 },
+        { note: oct, beat: 4, dur: 4 },
+      ] };
+    }
     if (style === 'rock-chug') {
       return { bassMidi, lh: [
         { notes: [root, fifth], beat: 0, dur: 1 }, { note: fifth, beat: 1, dur: 1 },
@@ -373,7 +395,7 @@ You operate via browser-native MCP tools that directly inspect, compose, arrange
                   type: 'object',
                   properties: {
                     sectionMatch: { type: 'string', description: 'Regex string matching section name, e.g. "Chorus|Bridge", "Verse", "Intro|Outro", ".*"' },
-                    lhStyle: { type: 'string', enum: ['keep', 'ballad', 'ripple', 'rock-power', 'rock-chug', 'chorus-oct', 'guzheng'] },
+                    lhStyle: { type: 'string', enum: ['keep', 'root-only', '1-5-1', 'ballad', 'ripple', 'rock-power', 'rock-chug', 'chorus-oct', 'guzheng'] },
                     rhStyle: { type: 'string', enum: ['keep', 'clean', 'dyad', 'triad', 'octave', 'penta-open', 'comping-stage', 'comping-live'] },
                     chordProgression: { type: 'array', items: { type: 'string' }, description: 'Optional repeating chord array for bars in this section (e.g. ["G","D/F#","Em7","Bm/D","C","G/B","Am7","D"])' },
                     softenClashes: { type: 'boolean', description: 'Automatically soften strong-beat melody/chord clashes' },
@@ -467,7 +489,7 @@ You operate via browser-native MCP tools that directly inspect, compose, arrange
                     barNumber: { type: 'integer' },
                     chord: { type: 'string' },
                     dynamic: { type: 'string' },
-                    lhStyle: { type: 'string', enum: ['ballad', 'ripple', 'rock-power', 'rock-chug', 'chorus-oct', 'guzheng'] },
+                    lhStyle: { type: 'string', enum: ['root-only', '1-5-1', 'ballad', 'ripple', 'rock-power', 'rock-chug', 'chorus-oct', 'guzheng'] },
                     breathRest: { type: 'boolean', description: 'Drop LH beats 6-7 for breath' },
                     rh: { type: 'array', items: { type: 'object' } },
                     lh: { type: 'array', items: { type: 'object' } },
@@ -497,9 +519,47 @@ You operate via browser-native MCP tools that directly inspect, compose, arrange
     ];
   }
 
+  // --- Structured Argument Validation for MCP Tools ---
+  function validateToolArgs(toolName, args) {
+    if (!args || typeof args !== 'object') {
+      return { ok: false, error: 'Tool arguments must be a JSON object.' };
+    }
+    if (toolName === 'read_bars') {
+      if (typeof args.startBar !== 'number' || typeof args.endBar !== 'number') {
+        return { ok: false, error: 'read_bars requires integer startBar and endBar (1-based).', hint: 'Example: {"startBar": 1, "endBar": 16}' };
+      }
+    }
+    if (toolName === 'set_song_structure') {
+      if (!Array.isArray(args.sections) || args.sections.length === 0) {
+        return { ok: false, error: 'set_song_structure requires a non-empty sections array.' };
+      }
+    }
+    if (toolName === 'create_variant') {
+      if (!args.label || typeof args.label !== 'string') {
+        return { ok: false, error: 'create_variant requires a non-empty string "label".' };
+      }
+      if (!args.summary || typeof args.summary !== 'string') {
+        return { ok: false, error: 'create_variant requires a non-empty string "summary".' };
+      }
+    }
+    if (toolName === 'create_new_song') {
+      if (!args.title || !Array.isArray(args.bars) || args.bars.length === 0) {
+        return { ok: false, error: 'create_new_song requires "title" and a non-empty "bars" array.' };
+      }
+    }
+    if (toolName === 'update_bars') {
+      if (!Array.isArray(args.edits) || args.edits.length === 0) {
+        return { ok: false, error: 'update_bars requires a non-empty "edits" array with barNumber.' };
+      }
+    }
+    return { ok: true };
+  }
+
   // --- MCP Tool Executor (Runs Directly Inside Browser Against Live Studio State) ---
   async function executeTool(app, toolName, args = {}) {
     if (!app || !app.song) return { ok: false, error: 'No song loaded in Studio.' };
+    const validation = validateToolArgs(toolName, args);
+    if (!validation.ok) return validation;
     const { transposeChordSymbol, midiToNote, chordPitchClasses, getItemNotes } = PianoStudio.theory;
     const tonic = (app.song.keySignature && app.song.keySignature.tonic) || 'C';
     const preferSharps = !!(app.song.keySignature && app.song.keySignature.preferSharps);
@@ -830,14 +890,16 @@ You operate via browser-native MCP tools that directly inspect, compose, arrange
     return { ok: false, error: `Unknown MCP tool: ${toolName}` };
   }
 
-  // --- Workspace Backup & Restore (Protects Paid Creations & Uploaded MIDIs) ---
+  // --- Workspace Backup & Restore (Protects Paid Creations, Uploaded MIDIs & DeepSeek Chat Transcripts) ---
   async function exportAllUserCreations() {
     if (!PianoStudio.songStore) return null;
     const saved = await PianoStudio.songStore.loadAllSongs();
+    const chatThreads = PianoStudio.chatStore ? await PianoStudio.chatStore.loadAllThreads() : [];
     return JSON.stringify({
-      format: 'open-piano-studio-backup-v1',
+      format: 'open-piano-studio-backup-v2',
       exportedAt: new Date().toISOString(),
       songs: saved,
+      chatThreads,
     }, null, 2);
   }
 
@@ -852,9 +914,20 @@ You operate via browser-native MCP tools that directly inspect, compose, arrange
         count++;
       }
     }
+    const threads = Array.isArray(data.chatThreads) ? data.chatThreads : [];
+    if (PianoStudio.chatStore) {
+      for (const th of threads) {
+        if (th && th.songId && Array.isArray(th.messages)) {
+          await PianoStudio.chatStore.saveThread(th.songId, th.messages);
+        }
+      }
+    }
     if (app) {
       app._populateSongSwitcher();
       app._renderSongSidebar();
+      if (app.song && app._hydrateChatThreadForSong) {
+        await app._hydrateChatThreadForSong(app.song.id);
+      }
     }
     return count;
   }
