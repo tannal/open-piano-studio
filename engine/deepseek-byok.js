@@ -10,19 +10,42 @@
     model: 'deepseek-chat',
   };
 
+  /**
+   * Strips whitespace, zero-width spaces, BOM, and non-ASCII/non-ISO-8859-1 characters
+   * (e.g. Chinese punctuation or accidental notes pasted on mobile) that cause Chrome
+   * fetch() to throw "String contains non ISO-8859-1 code point" in Authorization headers.
+   */
+  function sanitizeAsciiToken(raw) {
+    return String(raw || '')
+      .replace(/[\u200B-\u200D\uFEFF\u00A0\u3000\s]+/g, '')
+      .replace(/[^\x21-\x7E]/g, '');
+  }
+
+  function sanitizeBaseUrl(raw) {
+    const cleaned = sanitizeAsciiToken(raw).replace(/\/+$/, '');
+    return cleaned || DEFAULT_CONFIG.baseUrl;
+  }
+
   function getConfig() {
     try {
       const raw = global.localStorage.getItem(STORAGE_KEY);
-      if (raw) return { ...DEFAULT_CONFIG, ...JSON.parse(raw) };
+      if (raw) {
+        const parsed = { ...DEFAULT_CONFIG, ...JSON.parse(raw) };
+        return {
+          baseUrl: sanitizeBaseUrl(parsed.baseUrl),
+          apiKey: sanitizeAsciiToken(parsed.apiKey),
+          model: sanitizeAsciiToken(parsed.model) || DEFAULT_CONFIG.model,
+        };
+      }
     } catch (e) {}
     return { ...DEFAULT_CONFIG };
   }
 
   function saveConfig(cfg) {
     const merged = {
-      baseUrl: (cfg.baseUrl || DEFAULT_CONFIG.baseUrl).replace(/\/+$/, ''),
-      apiKey: (cfg.apiKey || '').trim(),
-      model: (cfg.model || DEFAULT_CONFIG.model).trim(),
+      baseUrl: sanitizeBaseUrl(cfg.baseUrl),
+      apiKey: sanitizeAsciiToken(cfg.apiKey),
+      model: sanitizeAsciiToken(cfg.model) || DEFAULT_CONFIG.model,
     };
     try {
       global.localStorage.setItem(STORAGE_KEY, JSON.stringify(merged));
@@ -505,7 +528,7 @@ RULES:
   async function runAgentTurnWithSkillAndTools(app, userPrompt, onStatus, chatHistory = []) {
     const cfg = getConfig();
     if (!cfg.apiKey) {
-      throw new Error('Please configure your DeepSeek API Key first.');
+      throw new Error('API Key 为空或包含非英文字符，请在 Set Key 中重新粘贴纯英文/数字的 DeepSeek API Key (sk-...)。');
     }
     if (!PianoStudio.mcpTools) {
       throw new Error('Studio MCP tools module is not loaded.');

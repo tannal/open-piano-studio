@@ -175,20 +175,31 @@
   const CHAT_STORE_NAME = 'chatThreads';
 
   function openSongDb() {
-    return new Promise((resolve, reject) => {
+    return new Promise((resolve) => {
       if (!global.indexedDB) return resolve(null);
-      const req = global.indexedDB.open(DB_NAME, DB_VERSION);
-      req.onupgradeneeded = () => {
-        const db = req.result;
-        if (!db.objectStoreNames.contains(STORE_NAME)) {
-          db.createObjectStore(STORE_NAME, { keyPath: 'id' });
-        }
-        if (!db.objectStoreNames.contains(CHAT_STORE_NAME)) {
-          db.createObjectStore(CHAT_STORE_NAME, { keyPath: 'songId' });
-        }
+      let settled = false;
+      const done = (val) => {
+        if (!settled) { settled = true; resolve(val); }
       };
-      req.onsuccess = () => resolve(req.result);
-      req.onerror = () => reject(req.error);
+      const timer = setTimeout(() => done(null), 1500);
+      try {
+        const req = global.indexedDB.open(DB_NAME, DB_VERSION);
+        req.onupgradeneeded = () => {
+          const db = req.result;
+          if (!db.objectStoreNames.contains(STORE_NAME)) {
+            db.createObjectStore(STORE_NAME, { keyPath: 'id' });
+          }
+          if (!db.objectStoreNames.contains(CHAT_STORE_NAME)) {
+            db.createObjectStore(CHAT_STORE_NAME, { keyPath: 'songId' });
+          }
+        };
+        req.onblocked = () => { clearTimeout(timer); done(null); };
+        req.onsuccess = () => { clearTimeout(timer); done(req.result); };
+        req.onerror = () => { clearTimeout(timer); done(null); };
+      } catch (e) {
+        clearTimeout(timer);
+        done(null);
+      }
     });
   }
 
@@ -197,22 +208,8 @@
   }
 
   PianoStudio.chatStore = {
-    async loadThread(songId) {
+    loadThreadSync(songId) {
       if (!songId) return [];
-      try {
-        const db = await openSongDb();
-        if (db) {
-          const rec = await new Promise((resolve, reject) => {
-            const tx = db.transaction(CHAT_STORE_NAME, 'readonly');
-            const req = tx.objectStore(CHAT_STORE_NAME).get(songId);
-            req.onsuccess = () => resolve(req.result || null);
-            req.onerror = () => reject(req.error);
-          });
-          if (rec && Array.isArray(rec.messages)) return rec.messages;
-        }
-      } catch (e) {
-        console.warn('[chatStore] IndexedDB loadThread failed:', e);
-      }
       try {
         const raw = global.localStorage.getItem(chatFallbackKey(songId));
         if (raw) {
@@ -223,12 +220,41 @@
       return [];
     },
 
+    async loadThread(songId) {
+      if (!songId) return [];
+      const localMsgs = this.loadThreadSync(songId);
+      try {
+        const db = await openSongDb();
+        if (db && db.objectStoreNames.contains(CHAT_STORE_NAME)) {
+          const rec = await new Promise((resolve, reject) => {
+            const tx = db.transaction(CHAT_STORE_NAME, 'readonly');
+            const req = tx.objectStore(CHAT_STORE_NAME).get(songId);
+            req.onsuccess = () => resolve(req.result || null);
+            req.onerror = () => reject(req.error);
+          });
+          if (rec && Array.isArray(rec.messages) && rec.messages.length >= localMsgs.length) {
+            return rec.messages;
+          }
+        }
+      } catch (e) {
+        console.warn('[chatStore] IndexedDB loadThread failed:', e);
+      }
+      return localMsgs;
+    },
+
     async saveThread(songId, messages) {
       if (!songId) return false;
       const clean = Array.isArray(messages) ? deepClone(messages) : [];
+      // 1. Synchronous instant write to localStorage (survives immediate mobile refresh!)
+      let savedLocal = false;
+      try {
+        global.localStorage.setItem(chatFallbackKey(songId), JSON.stringify(clean.slice(-40)));
+        savedLocal = true;
+      } catch (e) {}
+      // 2. Full unlimited-capacity write to IndexedDB
       try {
         const db = await openSongDb();
-        if (db) {
+        if (db && db.objectStoreNames.contains(CHAT_STORE_NAME)) {
           await new Promise((resolve, reject) => {
             const tx = db.transaction(CHAT_STORE_NAME, 'readwrite');
             tx.objectStore(CHAT_STORE_NAME).put({
@@ -244,12 +270,7 @@
       } catch (e) {
         console.warn('[chatStore] IndexedDB saveThread failed:', e);
       }
-      try {
-        global.localStorage.setItem(chatFallbackKey(songId), JSON.stringify(clean.slice(-40)));
-        return true;
-      } catch (e) {
-        return false;
-      }
+      return savedLocal;
     },
 
     async appendMessage(songId, message) {

@@ -213,6 +213,12 @@
       this.state.activeLhMidis.clear();
       this.state.activeRhMidis.clear();
 
+      // Synchronously pre-load saved AI chat messages so they appear immediately on frame 0
+      if (PianoStudio.chatStore && PianoStudio.chatStore.loadThreadSync) {
+        const syncMsgs = PianoStudio.chatStore.loadThreadSync(songId);
+        if (syncMsgs.length > 0) this.chatMessagesBySong.set(songId, syncMsgs);
+      }
+
       this._rebuildSections();
       this._applySongMetaToDom();
       this._renderSongSidebar();
@@ -469,6 +475,20 @@
 
       const prevScrollTop = thread.scrollTop;
       thread.innerHTML = '';
+
+      // If this song has saved AI chat messages, show a 1-tap jump pill at the top (especially helpful on mobile!)
+      const chatMsgs = this.song ? this.getChatMessages(this.song.id) : [];
+      if (chatMsgs.length > 0) {
+        const jumpBar = document.createElement('button');
+        jumpBar.type = 'button';
+        jumpBar.className = 'w-full flex items-center justify-between gap-2 px-3 py-1.5 rounded-xl bg-sky-500/10 hover:bg-sky-500/20 border border-sky-400/30 text-sky-400 text-[11px] font-medium cursor-pointer transition';
+        jumpBar.innerHTML = `<span>✦ 已保存 ${chatMsgs.length} 条 DeepSeek 对话</span><span class="font-mono text-[10px]">直达底部 ↓</span>`;
+        jumpBar.addEventListener('click', () => {
+          thread.scrollTo({ top: thread.scrollHeight, behavior: 'smooth' });
+        });
+        thread.appendChild(jumpBar);
+      }
+
       let activeCardEl = null;
       turns.forEach((turn, idx) => {
         const isActive = idx === activeIdx;
@@ -552,7 +572,6 @@
       });
 
       // Render persisted DeepSeek AI conversation messages for this song (NEVER lost on refresh or version switch!)
-      const chatMsgs = this.song ? this.getChatMessages(this.song.id) : [];
       if (chatMsgs.length > 0) {
         const divider = document.createElement('div');
         divider.className = 'flex items-center justify-between gap-2 pt-3 pb-1 border-t ws-divider';
